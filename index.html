@@ -120,6 +120,38 @@ body.tv .birthday-car{width:68px;height:53px}
 .movie-card .mc-banner{background:var(--sage-soft);padding:22px 18px;display:flex;align-items:center;gap:12px}
 .movie-card .mc-banner svg{width:34px;height:34px;flex:0 0 34px}
 .movie-card.datenight-card .mc-banner{background:var(--brass-soft)}
+.movie-card .mc-poster{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:top center;display:block;background:#14181f}
+.movie-card .mc-photo{width:100%;height:190px;object-fit:cover;display:block}
+.gdot{display:inline-block;width:11px;height:11px;border-radius:50%;background:#35a852;box-shadow:0 0 0 2px var(--paper),0 1px 4px rgba(0,0,0,.3);flex:0 0 11px;vertical-align:baseline;margin-right:7px}
+.day .day-gdot{position:absolute;bottom:3px;right:4px;width:9px;height:9px;border-radius:50%;background:#35a852;box-shadow:0 0 0 1.5px var(--paper),0 1px 3px rgba(0,0,0,.3);z-index:3}
+.note-line .note-gdot{flex:0 0 10px;width:10px;height:10px;border-radius:50%;background:#35a852;box-shadow:0 0 0 1.5px var(--paper),0 1px 3px rgba(0,0,0,.25);margin-top:5px}
+.fund-box{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--card-shadow);margin:22px 0 6px;text-align:left}
+.fund-box h3{margin:0 0 2px;font-size:1.6rem;font-weight:600}
+.fund-amt{font-family:'Cormorant Garamond',serif;font-size:2.3rem;font-weight:700;color:var(--sage-deep);line-height:1.05}
+@media (prefers-color-scheme: dark){.fund-amt{color:var(--ink)}}
+.fund-amt small{font-size:1.15rem;color:var(--ink-soft);font-weight:600}
+.fund-bar{height:16px;border-radius:999px;background:var(--sage-soft);overflow:hidden;margin:12px 0 6px}
+.fund-fill{height:100%;background:linear-gradient(90deg,var(--sage),#35a852);border-radius:999px;transition:width .35s ease;min-width:0}
+.fund-row{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between}
+.fund-edit{display:flex;align-items:center;gap:8px;font-size:.92rem;color:var(--ink-soft)}
+.fund-edit input{width:110px;font:inherit;font-size:1.05rem;font-weight:600;color:var(--ink);background:var(--paper2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-height:2.25rem}
+.fund-edit input:focus{outline:2px solid var(--sage);outline-offset:1px}
+.fund-stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.fund-stat{background:var(--paper2);border:1px solid var(--line);border-radius:12px;padding:9px 14px;font-size:.9rem}
+.fund-stat b{color:var(--sage-deep)}
+@media (prefers-color-scheme: dark){.fund-stat b{color:#cfe0c2}}
+.fund-legend{margin-top:12px;font-size:.95rem;color:var(--ink-soft);display:flex;gap:8px;align-items:center}
+.vtag{display:inline-block;font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:4px 11px;margin-top:10px;line-height:1.35}
+.vtag-vac{background:var(--sage-deep);color:#f2efe3}
+.vtag-wknd{background:var(--sage-soft);color:var(--sage-deep)}
+@media (prefers-color-scheme: dark){.vtag-wknd{color:#d7e4cd}}
+.vtag-warn{background:var(--brass-soft);color:#8a5a28;border:1px dashed var(--brass);text-transform:none;letter-spacing:.02em;font-size:.78rem}
+@media (prefers-color-scheme: dark){.vtag-warn{color:#e8c491}}
+.vac-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;margin-top:12px}
+.vac-slot{background:var(--paper2);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.vac-slot small{display:block;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);font-weight:600;margin-bottom:3px}
+.vac-slot b{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;line-height:1.15;display:block}
+.vac-slot span{font-size:.88rem;color:var(--ink-soft)}
 .day .mini-note{display:block;font-family:'Caveat',cursive;font-size:.72rem;line-height:.95;color:var(--brass);font-weight:600;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .month-notes{margin-top:8px;border-top:1px dashed var(--line);padding-top:8px;display:grid;gap:5px}
 .month-notes .note-line{font-family:'Caveat',cursive;font-size:1.12rem;color:var(--ink-soft);display:flex;gap:7px;align-items:flex-start;line-height:1.15}
@@ -197,6 +229,10 @@ footer .hand{font-size:1.35rem;color:var(--brass)}
 #planView{display:none}
 .plan-cta{display:inline-block;background:var(--sage-deep);color:#fff;border:none;border-radius:999px;padding:12px 24px;font-family:'Jost',sans-serif;font-weight:600;font-size:.95rem;cursor:pointer;box-shadow:var(--card-shadow);transition:background .18s}
 .plan-cta:hover{background:var(--sage)}
+.hero-plan-row{display:flex;gap:18px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:16px}
+.hero-fund{display:inline-flex;flex-direction:column;gap:4px;font-family:'Caveat',cursive;font-size:1.32rem;font-weight:600;color:var(--brass);transform:rotate(-1.6deg);line-height:1.05;text-align:left}
+.hero-fund-bar{display:block;width:134px;height:8px;border-radius:999px;background:var(--sage-soft);border:1px solid var(--line);overflow:hidden}
+.hero-fund-fill{display:block;height:100%;background:linear-gradient(90deg,var(--sage),#35a852);border-radius:999px;transition:width .35s ease;min-width:0}
 .plan-intro{font-family:'Caveat',cursive;font-size:1.55rem;color:var(--brass);line-height:1.3;max-width:660px;margin:12px auto 0;transform:rotate(-.6deg)}
 .timeline{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:24px 0 4px}
 .timeline .tl-step{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.85rem;font-weight:500}
@@ -293,7 +329,7 @@ body.tv .fact-row{grid-template-columns:repeat(4,1fr)}
           <span class="fam-pill">Home base: Forest, Virginia</span>
         </div>
         <div class="hero-note hand">plan · pin · pack · go →</div>
-        <div style="margin-top:16px"><button class="plan-cta" data-plan="1">The Plan — how the trips get paid for →</button></div>
+        <div class="hero-plan-row"><button class="plan-cta" data-plan="1">The Plan — how the trips get paid for →</button><span class="hero-fund" id="fundHeroNote" role="img" aria-label="Entertainment fund: $750 of $12,000 saved"><span>✎ $<span id="fundSavedHero">750</span> / $12,000 saved</span><span class="hero-fund-bar" aria-hidden="true"><span class="hero-fund-fill" id="fundFillHero" style="width:6.25%"></span></span></span></div>
       </div>
       <div class="hero-collage">
         <figure class="tall"><img src="assets/disney.jpg" alt="Cinderella Castle at Magic Kingdom, Orlando"><figcaption>the big one — Disney, Dec 5!</figcaption></figure>
@@ -344,10 +380,39 @@ body.tv .fact-row{grid-template-columns:repeat(4,1fr)}
       <p class="hand" style="font-size:1.3rem;color:var(--brass);margin:14px auto 0;max-width:660px;transform:rotate(-.6deg)">✎ planner note — the Amex is handled separately; it's not part of this fund.</p>
     </div>
 
+    <section class="fund-box" aria-label="Entertainment fund tracker">
+      <span class="phase-tag">The Fund · Saved So Far</span>
+      <h3>In the bank now</h3>
+      <div class="fund-row">
+        <div class="fund-amt">$<span id="fundSavedBig">750</span> <small>of $12,000</small></div>
+        <label class="fund-edit">Saved so far&nbsp;$<input id="fundInput" type="number" inputmode="numeric" min="0" max="12000" step="5" value="750" aria-label="Saved so far, in dollars — tap to update"></label>
+      </div>
+      <div class="fund-bar" role="progressbar" aria-label="Entertainment fund progress" aria-valuemin="0" aria-valuemax="12000" aria-valuenow="750" id="fundBar"><div class="fund-fill" id="fundFill" style="width:6.25%"></div></div>
+      <div style="font-size:.88rem;color:var(--ink-soft)"><span id="fundPct">6%</span> of the $12,000 year is in the bank.</div>
+      <div class="fund-stats">
+        <span class="fund-stat">Still to save for the full year: <b id="fundToGo">$11,250</b></span>
+        <span class="fund-stat">Still to save to cover the committed year (~$7,910): <b id="fundToCommitted">$7,160</b></span>
+        <span class="fund-stat">Doable today: <b id="fundDoable">24 board items</b></span>
+      </div>
+      <div class="fund-legend"><span class="gdot" style="margin-right:0"></span><span><b>Green dot = doable today</b> — the item's full cost fits inside what's saved. Dots on the cards and calendar update the moment the saved amount changes.</span></div>
+    </section>
+
+    <div class="plan-wide" style="margin-top:22px">
+      <span class="phase-tag">Vacation Time · 2 Weeks for the Year</span>
+      <h3>Two weeks off — everything else is a weekend</h3>
+      <p>Elias gets <b>2 weeks of vacation</b> for 2027, and he works Monday–Saturday — so a full week away costs about <b>6 days off</b>, and the year holds roughly <b>12 days off</b> in total. Only <b>two full trips</b> may spend them. Everything else on the board fits inside a Saturday–Sunday weekend — heading out Friday night after work is fine, no time off needed.</p>
+      <div class="vac-grid">
+        <div class="vac-slot"><small>Vacation Week 1 · Spoken for</small><b>San Antonio — Jan 17–24</b><span>The family week with Julie's sister-in-law · ~6 days off</span></div>
+        <div class="vac-slot"><small>Vacation Week 2 · The Big-Trip Slot</small><b>Disney — Dec 5–9</b><span>~4 days off (Mon–Thu) · or Universal, late Jan — 5 days off. One slot, one trip.</span></div>
+        <div class="vac-slot"><small>The Rest of the Board</small><b>Weekends only</b><span>Couples getaways, birthday weekends, the anniversary, Busch Gardens — all Friday-night-to-Sunday, no days off.</span></div>
+      </div>
+      <p style="margin-top:12px">The dream-board weeks — <b>El Paso</b> (Sep 12–19), <b>San Diego</b> (Jan 24–31), and the <b>Caribbean week</b> (Sep 7–11) — are full weeks too. Each is tagged on its card: <i>"Dream board — needs a vacation week (both are spoken for)."</i> One of them can only go if it swaps with San Antonio or the big trip.</p>
+    </div>
+
     <div class="timeline" aria-label="Plan timeline">
       <span class="tl-step"><b>$12,000</b> · the year's entertainment budget</span><span class="tl-arrow">→</span>
-      <span class="tl-step"><b>~$5,950</b> · committed year</span><span class="tl-arrow">→</span>
-      <span class="tl-step"><b>~$6,050</b> · headroom for the dream board</span><span class="tl-arrow">→</span>
+      <span class="tl-step"><b>~$5,330</b> · committed year</span><span class="tl-arrow">→</span>
+      <span class="tl-step"><b>~$6,670</b> · headroom for the dream board</span><span class="tl-arrow">→</span>
       <span class="tl-step"><b>All year</b> · trips · concerts · movies</span>
     </div>
 
@@ -362,29 +427,29 @@ body.tv .fact-row{grid-template-columns:repeat(4,1fr)}
       <section class="phase-card">
         <span class="phase-tag">Committed Year</span>
         <h3>One Big Trip + Two Couples Getaways</h3>
-        <div class="phase-amt">~$5,950 of the $12,000</div>
-        <p><button class="plan-open" data-open="disney">Disney World at Christmas</button> (Dec 5–9, ~$4,100) is the big trip, and the couples pair — <button class="plan-open" data-open="couples-asheville">Asheville</button> in winter and <button class="plan-open" data-open="couples-greenville">Greenville</button> in spring — runs ~$1,845 together. That's the year, committed.</p>
+        <div class="phase-amt">~$5,330 of the $12,000</div>
+        <p><button class="plan-open" data-open="disney">Disney World at Christmas</button> (Dec 5–9, ~$4,100) is the big trip, and the couples pair — <button class="plan-open" data-open="couples-asheville">Asheville</button> in winter and <button class="plan-open" data-open="couples-greenville">Greenville</button> in spring — runs ~$1,230 together as 2-night weekends. That's the year, committed.</p>
         <span class="hand">the year we promised ourselves</span>
       </section>
       <section class="phase-card">
         <span class="phase-tag">Headroom</span>
-        <h3>~$6,050 Still Open</h3>
-        <div class="phase-amt">~$6,050 of dream-board room</div>
+        <h3>~$6,670 Still Open</h3>
+        <div class="phase-amt">~$6,670 of dream-board room</div>
         <p>What's left after the committed year is dream-board money: <button class="plan-open" data-open="jamaica-ocean">Jamaica</button> in September (~$3,580), the <button class="plan-open" data-open="forrest-frank">Forrest Frank + Phil Wickham</button> concert night in Raleigh, <button class="plan-open" data-open="busch">Busch Gardens</button> anytime (~$890), and movie nights with the kids — all drawn from the same fund.</p>
         <span class="hand">room to say yes ♡</span>
       </section>
     </div>
 
     <div class="plan-wide">
-      <span class="phase-tag">The Headroom · ~$6,050</span>
+      <span class="phase-tag">The Headroom · ~$6,670</span>
       <h3>Where the rest of the $12,000 can go</h3>
-      <p>The committed year leaves about $6,050 of the fund open. Nothing here is booked — it's the menu the headroom can cover, one pick at a time:</p>
+      <p>The committed year leaves about $6,670 of the fund open. Nothing here is booked — it's the menu the headroom can cover, one pick at a time:</p>
       <ul class="trim-list">
         <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Jamaica in September</b> — <button class="plan-open" data-open="jamaica-ocean">Sep 7–11</button> (~$3,580), the big dream-board trip, fits the headroom on its own.</span></li>
         <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Concert night</b> — <button class="plan-open" data-open="forrest-frank">Forrest Frank + Phil Wickham</button>, Tue Jun 9 at Carter-Finley Stadium, Raleigh. Tickets to be priced.</span></li>
         <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Busch Gardens</b> — <button class="plan-open" data-open="busch">Williamsburg</button> runs ~$890 with Fun Cards. Anytime the family wants it.</span></li>
         <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Movies</b> — family movie nights with the kids, drawn from the same fund. About <b>$70 for the family</b> per trip (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited — prices are estimates). The 2027 slate, pinned on the calendar: Mar 19 — Sonic the Hedgehog 4 · Apr 9 — Adventures in Odyssey: The Movie · Jun 11 — How to Train Your Dragon 2 · Jun 18 — Spider-Man: Beyond the Spider-Verse · Jun 30 — Shrek 5 · Aug 6 — The Bluey Movie · Nov 24 — Frozen III (Thanksgiving week).<br><span style="font-size:.85rem;color:var(--ink-soft)">Studio release dates checked Dec 2026 — dates can move.</span></span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Date Nights</b> — one restaurant date night a month for Elias + Julie, on the second Friday, at a different nice Lynchburg spot each time, dinner for two <b>under $100</b>: The Dahlia (Jan) · Isabella's Italian Trattoria (Feb) · RA Bistro (Mar) · Waterstone Pizza (Apr) · Bentley's on Bedford (May) · Truss Restaurant (Jun) · Skyline, The Virginian rooftop (Jul) · The Crown's Ember (Aug) · El Jefe Taqueria (Sep) · The Neighbors Place (Oct) · Dish (Nov) · Bootleggers (Dec). Plus two movie date nights at about <b>$45 each</b> (1 ticket + $30 concessions; Julie's ticket is free with Regal Unlimited — prices are estimates): Jul 9 — Man of Tomorrow · Dec 17 — Avengers: Secret Wars.<br><span style="font-size:.85rem;color:var(--ink-soft)">Pen note: William &amp; Henry and Shoemakers were left out of the restaurant rotation — two steakhouse dinners there typically run over $100. Studio release dates checked Dec 2026 — dates can move.</span></span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Date Nights</b> — one restaurant date night a month for Elias + Julie, on the Saturday of the third weekend (if that weekend is busy, it slides to the following Friday night), at a different nice Lynchburg spot each time, dinner for two <b>under $100</b>: The Dahlia (Jan) · Isabella's Italian Trattoria (Feb) · Waterstone Pizza (Apr) · Truss Restaurant (Jun) · Skyline, The Virginian rooftop (Jul) · The Crown's Ember (Aug) · El Jefe Taqueria (Sep) · The Neighbors Place (Oct) · Dish (Nov) · Bootleggers (Dec). In March and May there is no restaurant night — the birthday getaways are those months' date nights. RA Bistro and Bentley's on Bedford stay on the list as alternates. Plus two movie date nights at about <b>$45 each</b> (1 ticket + $30 concessions; Julie's ticket is free with Regal Unlimited — prices are estimates): Jul 9 — Man of Tomorrow · Dec 17 — Avengers: Secret Wars.<br><span style="font-size:.85rem;color:var(--ink-soft)">Pen note: William &amp; Henry and Shoemakers were left out of the restaurant rotation — two steakhouse dinners there typically run over $100. Studio release dates checked Dec 2026 — dates can move.</span></span></li>
       </ul>
     </div>
 
@@ -393,13 +458,13 @@ body.tv .fact-row{grid-template-columns:repeat(4,1fr)}
       <h3>What the nights out cost in 2027</h3>
       <p>Julie has <b>Regal Unlimited</b>, so her ticket is free every time. All prices below are estimates.</p>
       <ul class="trim-list">
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Restaurant date nights — up to $1,200 for the year.</b> One a month, on the second Friday, at a different nice Lynchburg restaurant each time, dinner for two under $100: <b>12 date nights × up to $100 = up to $1,200</b>. The rotation: The Dahlia, Isabella's Italian Trattoria, RA Bistro, Waterstone Pizza, Bentley's on Bedford, Truss Restaurant, Skyline (The Virginian rooftop), The Crown's Ember, El Jefe Taqueria, The Neighbors Place, Dish, and Bootleggers. William &amp; Henry and Shoemakers were left out — two steakhouse dinners there typically run over $100.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Restaurant date nights — up to $1,000 for the year.</b> On the Saturday of the third weekend each month — sliding to the following Friday night if that weekend is busy — at a different nice Lynchburg restaurant each time, dinner for two under $100: <b>10 date nights × up to $100 = up to $1,000</b>. March and May have no restaurant night — the birthday getaways are those months' date nights, so the year still holds 12 date nights in all. The rotation: The Dahlia, Isabella's Italian Trattoria, Waterstone Pizza, Truss Restaurant, Skyline (The Virginian rooftop), The Crown's Ember, El Jefe Taqueria, The Neighbors Place, Dish, and Bootleggers. RA Bistro and Bentley's on Bedford stay on the list as alternates. William &amp; Henry and Shoemakers were left out — two steakhouse dinners there typically run over $100.</span></li>
         <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Family movies (Movies category) — about $70 each.</b> Tickets for 3 of us: Elias adult ~$15 + Rosie child ~$12 + Ezra child ~$12 = ~$39, plus $30 in concessions = about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited). <b>7 family movies × ~$70 = ~$490</b> for the year: Sonic the Hedgehog 4, Adventures in Odyssey: The Movie, How to Train Your Dragon 2, Spider-Man: Beyond the Spider-Verse, Shrek 5, The Bluey Movie, and Frozen III.</span></li>
         <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Date nights (Date Nights category) — about $45 each.</b> Just Elias + Julie: 1 adult ticket ~$15 (Julie's ticket is free with Regal Unlimited) + $30 in concessions = about $45 per date night. <b>2 date nights × ~$45 = ~$90</b> for the year: Man of Tomorrow (Jul 9) and Avengers: Secret Wars (Dec 17).</span></li>
         <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>All 2027 movies together: about $580</b> (~$490 + ~$90) — drawn from the $12,000 Vacation Travel, Concerts &amp; Movies budget.</span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Birthday getaways — $1,000 for the year.</b> Elias's birthday (Thu Mar 25) and Julie's birthday (Sat May 15) each become a <b>$500 birthday getaway</b> — just the two of them, in the Couples category, separate from the monthly date nights. Julie's is the <b>for KING + COUNTRY weekend in Wilmington</b>: Fri May 7 – Sun May 9, built around the concert at Live Oak Bank Pavilion on Sun May 9 — the weekend before her birthday. Tickets are announced but not yet on sale. Aiming for Wilmington for now — Julie may want something different when it gets closer. <b>2 × $500 = $1,000</b>.</span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Committed trips — ~$5,950.</b> Disney World at Christmas (~$4,100) plus the Asheville winter + Greenville spring couples pair (~$1,845), as above.</span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>The running total against the $12,000 budget:</b> committed trips ~$5,950 + restaurant date nights up to $1,200 + birthday getaways $1,000 + family movies ~$490 + movie date nights ~$90 = <b>~$8,730 of $12,000</b> — about <b>$3,270 of headroom left</b> for the dream board (Jamaica, the Raleigh concert night, Busch Gardens), with the <b>anniversary weekend (Jul 30 – Aug 1) still to price</b> once a city is picked from the couples list.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Birthday getaways — $1,000 for the year.</b> Elias's birthday (Thu Mar 25) and Julie's birthday (Sat May 15) each become a <b>$500 birthday getaway</b> — just the two of them, in the Couples category, and each one <b>is that month's date night</b> (March and May have no separate restaurant night). Julie's is the <b>for KING + COUNTRY weekend in Wilmington</b>: Fri May 7 – Sun May 9, built around the concert at Live Oak Bank Pavilion on Sun May 9 — the weekend before her birthday. Tickets are announced but not yet on sale. Aiming for Wilmington for now — Julie may want something different when it gets closer. <b>2 × $500 = $1,000</b>.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Committed trips — ~$5,330.</b> Disney World at Christmas (~$4,100) plus the Asheville winter + Greenville spring couples pair (~$1,230 as 2-night weekends), as above.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>The running total against the $12,000 budget:</b> committed trips ~$5,330 + restaurant date nights up to $1,000 + birthday getaways $1,000 + family movies ~$490 + movie date nights ~$90 = <b>~$7,910 of $12,000</b> — about <b>$4,090 of headroom left</b> for the dream board (Jamaica, the Raleigh concert night, Busch Gardens), with the <b>anniversary weekend (Jul 30 – Aug 1) still to price</b> once a city is picked from the couples list.</span></li>
       </ul>
     </div>
 
@@ -413,7 +478,7 @@ body.tv .fact-row{grid-template-columns:repeat(4,1fr)}
     <div class="fork-box">
       <span class="phase-tag">Planner Note · September</span>
       <h3>September: Jamaica fits the headroom</h3>
-      <p><button class="plan-open" data-open="jamaica-ocean">Jamaica</button> (Sep 7–11, ~$3,580) fits inside the ~$6,050 headroom with room to spare for concert and movie nights. <button class="plan-open" data-open="elpaso">El Paso</button> (Sep 12–19, ~$2,829) is September's other dream — both together would run past the headroom, so at this budget September is a pick-one.</p>
+      <p><button class="plan-open" data-open="jamaica-ocean">Jamaica</button> (Sep 7–11, ~$3,580) fits inside the ~$6,670 headroom with room to spare for concert and movie nights. <button class="plan-open" data-open="elpaso">El Paso</button> (Sep 12–19, ~$2,829) is September's other dream — both together would run past the headroom, so at this budget September is a pick-one.</p>
       <span class="hand">✎ headroom covers one September trip — pick the pin</span>
     </div>
 
@@ -433,7 +498,7 @@ body.tv .fact-row{grid-template-columns:repeat(4,1fr)}
     <div class="slow-box">
       <span class="hand">pen note — the order of things</span>
       <h3>Committed first, headroom second</h3>
-      <p>The committed year (~$5,950) is what the fund guarantees. Everything in the headroom — Jamaica, the Raleigh concert night, Busch Gardens, movie nights — is the gravy: if a month runs tight, headroom picks slide, never the committed trips, and nothing goes on a card.</p>
+      <p>The committed year (~$5,330) is what the fund guarantees. Everything in the headroom — Jamaica, the Raleigh concert night, Busch Gardens, movie nights — is the gravy: if a month runs tight, headroom picks slide, never the committed trips, and nothing goes on a card.</p>
     </div>
 
     <button class="backlink" data-back="1">← Back to the calendar</button>
@@ -475,19 +540,72 @@ var MOVIES=[
   {m:7,d:6,title:"The Bluey Movie",short:"Bluey",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$70",costNote:"about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate"},
   {m:10,d:24,title:"Frozen III",short:"Frozen III",note:"(Thanksgiving week)",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$70",costNote:"about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate"},
   {m:11,d:17,title:"Avengers: Secret Wars",short:"Secret Wars",cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"~$45",costNote:"about $45 per date night (1 ticket + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate"},
-  {m:0,d:8,title:"The Dahlia",short:"The Dahlia",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:1,d:12,title:"Isabella's Italian Trattoria",short:"Isabella's",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:2,d:12,title:"RA Bistro",short:"RA Bistro",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:3,d:9,title:"Waterstone Pizza",short:"Waterstone",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:4,d:14,title:"Bentley's on Bedford",short:"Bentley's",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:5,d:11,title:"Truss Restaurant",short:"Truss",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:6,d:9,title:"Skyline (The Virginian rooftop)",short:"Skyline",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:7,d:13,title:"The Crown's Ember",short:"Crown's Ember",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:8,d:10,title:"El Jefe Taqueria",short:"El Jefe",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:9,d:8,title:"The Neighbors Place",short:"Neighbors Place",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:10,d:12,title:"Dish",short:"Dish",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:11,d:10,title:"Bootleggers",short:"Bootleggers",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"}
+  {m:0,d:16,title:"The Dahlia",short:"The Dahlia",dinner:true,flag:"Night before San Antonio — early and local.",cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
+  {m:1,d:20,title:"Isabella's Italian Trattoria",short:"Isabella's",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
+  {m:3,d:17,title:"Waterstone Pizza",short:"Waterstone",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
+  {m:5,d:19,title:"Truss Restaurant",short:"Truss",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
+  {m:6,d:17,title:"Skyline (The Virginian rooftop)",short:"Skyline",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
+  {m:7,d:21,title:"The Crown's Ember",short:"Crown's Ember",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
+  {m:8,d:18,title:"El Jefe Taqueria",short:"El Jefe",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
+  {m:9,d:16,title:"The Neighbors Place",short:"Neighbors Place",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
+  {m:10,d:20,title:"Dish",short:"Dish",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
+  {m:11,d:18,title:"Bootleggers",short:"Bootleggers",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"}
 ];
+var POSTERS={
+  "Sonic the Hedgehog 4":"assets/posters/poster-sonic4.jpg",
+  "Adventures in Odyssey: The Movie":"assets/posters/poster-odyssey.jpg",
+  "How to Train Your Dragon 2":"assets/posters/poster-dragon2.webp",
+  "Spider-Man: Beyond the Spider-Verse":"assets/posters/poster-spiderverse.jpg",
+  "Shrek 5":"assets/posters/poster-shrek5.webp",
+  "The Bluey Movie":"assets/posters/poster-bluey.jpg",
+  "Frozen III":"assets/posters/poster-frozen3.jpg",
+  "Man of Tomorrow":"assets/posters/poster-man-of-tomorrow.webp",
+  "Avengers: Secret Wars":"assets/posters/poster-secret-wars.jpg"
+};
+var DN_PHOTOS={
+  "The Dahlia":"assets/food/dn-dahlia.jpg",
+  "Isabella's Italian Trattoria":"assets/food/dn-isabellas.jpg",
+  "RA Bistro":"assets/food/dn-ra-bistro.jpg",
+  "Waterstone Pizza":"assets/food/dn-waterstone.jpg",
+  "Bentley's on Bedford":"assets/food/dn-bentleys.webp",
+  "Truss Restaurant":"assets/food/dn-truss.jpg",
+  "Skyline (The Virginian rooftop)":"assets/food/dn-skyline.jpg",
+  "The Crown's Ember":"assets/food/dn-crowns-ember.jpg",
+  "El Jefe Taqueria":"assets/food/dn-el-jefe.jpg",
+  "The Neighbors Place":"assets/food/dn-neighbors.jpg",
+  "Dish":"assets/food/dn-dish.jpg",
+  "Bootleggers":"assets/food/dn-bootleggers.jpg"
+};
+var VTAGS={
+  "san-antonio":{full:"Vacation Week 1",short:"Vacation Week 1",cls:"vac"},
+  "disney":{full:"Vacation Week 2",short:"Vacation Week 2",cls:"vac"},
+  "universal":{full:"Vacation Week 2 · alternate for the slot",short:"Vacation Week 2 alt",cls:"vac"},
+  "couples-greenville":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
+  "couples-charlotte":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
+  "couples-asheville":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
+  "couples-raleigh":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
+  "couples-dc":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
+  "bday-elias":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
+  "bday-julie":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
+  "anniversary":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
+  "busch":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
+  "elpaso":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
+  "elpaso-runnerup":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
+  "san-diego":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
+  "jamaica-ocean":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
+  "jamaica-royalton":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
+  "puntacana":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
+  "bahamas":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
+  "grenada-trueblue":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
+  "grenada-coyaba":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
+  "forrest-frank":{full:"Weeknight show — needs an early-out or a swap, not a weekend",short:"weeknight show",cls:"warn"}
+};
+function vtagCard(t){ var v=VTAGS[t.id]; return v?'<span class="vtag vtag-'+v.cls+'" style="display:inline-block">'+v.full+'</span>':''; }
+var FUND_GOAL=12000, FUND_COMMITTED=7910, SAVED_FUND=750, curFilter='all';
+function costNum(s){ if(!s) return null; var m=String(s).replace(/,/g,'').match(/\$(\d+(?:\.\d+)?)/); return m?parseFloat(m[1]):null; }
+function affordable(costStr){ var n=costNum(costStr); return n!==null && n<=SAVED_FUND; }
+function gdotHTML(){ return '<span class="gdot" title="Doable today — fits inside what\'s saved" aria-label="Doable today"></span>'; }
+function money(n){ return '$'+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,','); }
 function movieMatchesFilter(mv,filter){ if(!filter||filter==='all') return true; return mv.cat===filter; }
 function moviesFor(m,d,filter){ var out=[]; for(var i=0;i<MOVIES.length;i++) if(MOVIES[i].m===m&&MOVIES[i].d===d&&movieMatchesFilter(MOVIES[i],filter)) out.push(MOVIES[i]); return out; }
 function moviesInMonth(m,filter){ var out=[]; for(var i=0;i<MOVIES.length;i++) if(MOVIES[i].m===m&&movieMatchesFilter(MOVIES[i],filter)) out.push(MOVIES[i]); out.sort(function(a,b){return a.d-b.d;}); return out; }
@@ -534,75 +652,75 @@ var TRIPS = [
  extra:"Special 3-Day ticket: 1 Epic Universe day + 2 park-to-park days ($1,521 for 4, tax in). Same Allegiant Roanoke → Sanford flight play as Disney."},
 
 {id:"couples-greenville", name:"Greenville", dest:"Greenville, South Carolina", cat:"couples", catLabel:"Couples Getaway — Elias + Julie",
- dates:"Winter Jan 28–31 · Spring Apr 15–18, 2027 · 3 nights", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
- cost:"$776 / $851", costNote:"3-night hotel total · winter / spring",
+ dates:"Fri–Sun weekend · 2 nights · Winter late Jan or Spring mid-Apr, 2027", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
+ cost:"$517 / $567", costNote:"2-night weekend estimate · winter / spring",
  hotel:"Hotel Hartness", hotelNote:"Spa H on site — 6 treatment rooms & couples suites, on a 180-acre nature preserve. 9.8/10, opened 2023, free parking. Best value on the whole couples list.",
  link:"https://www.expedia.com/Greenville-Hotels-Hotel-Hartness.h89689223.Hotel-Information",
  img:"assets/greenville.jpg", imgAlt:"Falls Park waterfall at dawn in downtown Greenville, South Carolina", room:"assets/bedroom1.webp",
- note:"our top couples pick!", pins:[{m:0,d:28},{m:3,d:15}], badge:"Best Value",
+ note:"our top couples pick!", pins:[{m:0,d:29},{m:0,d:30},{m:0,d:31},{m:3,d:16},{m:3,d:17},{m:3,d:18}], badge:"Best Value",
  attractions:["Falls Park on the Reedy — a waterfall in the middle of downtown","Main Street shopping — boutiques & the Liberty Bridge stroll","Furman University Golf Club — Kris Spence renovation","The Preserve at Verdae — former Nationwide Tour course","Haywood Mall — the Upstate's biggest shopping"],
- extra:"Drive ~4 hrs 40 from Forest, VA. Grand Bohemian Lodge Greenville (on the falls itself) is the scenic splurge: $1,362 winter / $1,862 spring."},
+ extra:"Drive ~4 hrs 40 from Forest, VA. Grand Bohemian Lodge Greenville (on the falls itself) is the scenic splurge: $908 winter / $1,241 spring (2-night estimates)."},
 
 {id:"couples-charlotte", name:"Charlotte", dest:"Charlotte, North Carolina", cat:"couples", catLabel:"Couples Getaway — Elias + Julie",
- dates:"Winter Jan 28–31 · Spring Apr 15–18, 2027 · 3 nights", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
- cost:"$1,340 / $1,392", costNote:"3-night hotel total · winter / spring",
+ dates:"Fri–Sun weekend · 2 nights · Winter late Jan or Spring mid-Apr, 2027", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
+ cost:"$893 / $928", costNote:"2-night weekend estimate · winter / spring",
  hotel:"JW Marriott Charlotte", hotelNote:"Spa by JW on site with a couples room, rooftop pool, opened 2021 in Uptown. 9.4/10 — the most season-proof pricing on the list.",
  link:"https://www.expedia.com/Charlotte-Hotels-JW-Marriott-Charlotte.h59177778.Hotel-Information",
  img:"assets/charlotte.webp", imgAlt:"Charlotte, North Carolina skyline at dusk", room:"assets/bedroom2.webp",
- note:"city + spa weekend", pins:[{m:0,d:28},{m:3,d:15}],
+ note:"city + spa weekend", pins:[{m:0,d:29},{m:0,d:30},{m:0,d:31},{m:3,d:16},{m:3,d:17},{m:3,d:18}],
  attractions:["SouthPark Mall — Charlotte's luxury shopping row","NASCAR Hall of Fame — Uptown, an easy afternoon","Uptown museums — Mint Museum & Bechtler","Golf at Ballantyne — resort golf just south of the city","Dean's Italian Steakhouse — dinner at the hotel"],
- extra:"Drive ~3 hrs 10. Spring twist: the Grand Bohemian Charlotte drops to $1,249 in spring — cheaper than the JW, with a rooftop bar."},
+ extra:"Drive ~3 hrs 10. Spring twist: the Grand Bohemian Charlotte drops to $833 in spring (2-night estimate) — cheaper than the JW, with a rooftop bar."},
 
 {id:"couples-asheville", name:"Asheville", dest:"Asheville, North Carolina", cat:"couples", catLabel:"Couples Getaway — Elias + Julie",
- dates:"Winter Jan 28–31 · Spring Apr 15–18, 2027 · 3 nights", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
- cost:"$994 / $1,708", costNote:"3-night hotel total · winter / spring",
+ dates:"Fri–Sun weekend · 2 nights · Winter late Jan or Spring mid-Apr, 2027", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
+ cost:"$663 / $1,139", costNote:"2-night weekend estimate · winter / spring",
  hotel:"The Restoration Asheville", hotelNote:"Suite-style rooms downtown, opened 2023 — 9.8/10, the highest guest score on this whole board. Rooftop terrace & a speakeasy bowling bar in the basement.",
  link:"https://www.expedia.com/Asheville-Hotels-The-Restoration-Asheville.h75600240.Hotel-Information",
  img:"assets/asheville.jpg", imgAlt:"Biltmore Estate in Asheville, North Carolina", room:"assets/bedroom1.webp",
- note:"mountains & Biltmore", pins:[{m:0,d:28},{m:3,d:15}],
+ note:"mountains & Biltmore", pins:[{m:0,d:29},{m:0,d:30},{m:0,d:31},{m:3,d:16},{m:3,d:17},{m:3,d:18}],
  attractions:["Biltmore Estate — the house, gardens & winery","Blue Ridge Parkway — pull-offs & short hikes","Biltmore Village shopping — at the estate gates","Grove Park Inn golf course — 1926 Donald Ross design","Downtown Asheville — galleries, Grove Arcade, great food"],
- extra:"Drive ~4 hrs 10. Winter is the value play; for spring, the Grand Bohemian Lodge Asheville ($1,390) beats The Restoration and has the full spa."},
+ extra:"Drive ~4 hrs 10. Winter is the value play; for spring, the Grand Bohemian Lodge Asheville ($927, 2-night estimate) beats The Restoration and has the full spa."},
 
 {id:"couples-raleigh", name:"Raleigh", dest:"Raleigh, North Carolina", cat:"couples", catLabel:"Couples Getaway — Elias + Julie",
- dates:"Winter Jan 28–31 · Spring Apr 15–18, 2027 · 3 nights", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
- cost:"$934 / $1,177", costNote:"3-night hotel total · winter / spring",
+ dates:"Fri–Sun weekend · 2 nights · Winter late Jan or Spring mid-Apr, 2027", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
+ cost:"$623 / $785", costNote:"2-night weekend estimate · winter / spring",
  hotel:"The Casso, Raleigh — Tribute Portfolio", hotelNote:"Design-forward boutique at the edge of downtown, opened 2020. Cheapest parking on the couples list ($20/night). Spa day trip: The Umstead Spa in Cary, ~25 min.",
  link:"https://www.expedia.com/Raleigh-Hotels-Origin-Raleigh.h45620959.Hotel-Information",
  img:"assets/raleigh.webp", imgAlt:"Downtown Raleigh, North Carolina skyline at dusk", room:"assets/bedroom2.webp",
- note:"shortest drive of all!", pins:[{m:0,d:28},{m:3,d:15}],
+ note:"shortest drive of all!", pins:[{m:0,d:29},{m:0,d:30},{m:0,d:31},{m:3,d:16},{m:3,d:17},{m:3,d:18}],
  attractions:["North Hills shopping — Midtown's open-air luxury district","NC Museum of Art — free, with a sculpture park","Pullen Park — carousel & a slow afternoon","Lonnie Poole Golf Course — Arnold Palmer design at NC State","Crabtree Valley Mall — 10 minutes away"],
- extra:"Drive ~2 hrs 30 — the closest getaway on the board. The Umstead Hotel & Spa is the splurge alternative ($2,669 winter / $1,910 spring, free parking)."},
+ extra:"Drive ~2 hrs 30 — the closest getaway on the board. The Umstead Hotel & Spa is the splurge alternative ($1,779 winter / $1,273 spring, 2-night estimates, free parking)."},
 
 {id:"couples-dc", name:"Washington, DC", dest:"Washington, DC — The Wharf", cat:"couples", catLabel:"Couples Getaway — Elias + Julie",
- dates:"Winter Jan 28–31 · Spring Apr 15–18, 2027 · 3 nights", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
- cost:"$1,402 / $2,895", costNote:"3-night hotel total · winter / spring — winter is the value play",
+ dates:"Fri–Sun weekend · 2 nights · Winter late Jan or Spring mid-Apr, 2027", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
+ cost:"$935 / $1,930", costNote:"2-night weekend estimate · winter / spring — winter is the value play",
  hotel:"Pendry Washington DC — The Wharf", hotelNote:"Spa Pendry on site — one of only three Forbes Four-Star spas in DC. Opened 2022 on the District Wharf waterfront. 9.2/10.",
  link:"https://www.expedia.com/Washington-Hotels-Pendry-Washington-Dc-The-Wharf.h78793229.Hotel-Information",
  img:"assets/dc.jpg", imgAlt:"The Wharf waterfront in Washington, DC at sunset", room:"assets/bedroom1.webp",
- note:"go in winter — trust us", pins:[{m:0,d:28},{m:3,d:15}],
+ note:"go in winter — trust us", pins:[{m:0,d:29},{m:0,d:30},{m:0,d:31},{m:3,d:16},{m:3,d:17},{m:3,d:18}],
  attractions:["The Wharf — waterfront dining & shops at your door","National Mall museums — free, endless, pick two","Tysons Galleria shopping — DC's luxury mall run","Georgetown — cobblestones, cupcakes & the canal","CityCenterDC — Gucci, Dior & the downtown row"],
- extra:"Drive ~3 hrs 30. Spring cherry-blossom season doubles the Pendry and quadruples the Waldorf Astoria ($7,997!) — DC is a winter trip. Golf: East Potomac Golf Links, ~10 min."},
+ extra:"Drive ~3 hrs 30. Spring cherry-blossom season doubles the Pendry and quadruples the Waldorf Astoria (~$5,331 for a 2-night weekend!) — DC is a winter trip. Golf: East Potomac Golf Links, ~10 min."},
 
 {id:"bday-elias", name:"Elias's Birthday Getaway", dest:"A short getaway — pick the spot", cat:"couples", catLabel:"Couples Getaway — Birthday",
  dates:"Thu Mar 25, 2027 · getaway that weekend (Mar 26–28)", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
  cost:"$500", costNote:"birthday getaway budget",
  hotel:"A short weekend away — pick from the couples list, or somewhere new",
- hotelNote:"Elias's birthday falls on a Thursday, so the getaway runs that weekend — out Friday, back Sunday, on a $500 budget. Separate from the monthly restaurant date nights.",
+ hotelNote:"Elias's birthday falls on a Thursday, so the getaway runs that weekend — out Friday, back Sunday, on a $500 budget. This getaway is March's date night — no separate restaurant night that month.",
  img:"assets/charlotte.webp", imgAlt:"Charlotte, North Carolina skyline at dusk", room:"assets/bedroom2.webp",
- note:"Elias's birthday getaway ♡", plan:"Birthday getaway — $500 budget", pins:[{m:2,d:25}],
+ note:"Elias's birthday getaway ♡", plan:"Birthday getaway — $500 budget · This month's date night", pins:[{m:2,d:25}],
  attractions:["A weekend away, just the two of us","A birthday dinner out to celebrate","Back home Sunday, rested"],
- extra:"Mar 25, 2027 is Elias's birthday (a Thursday). The getaway takes the weekend right after it, Fri–Sun Mar 26–28, on a $500 budget — its own line in the $12,000 entertainment fund, separate from the monthly date nights."},
+ extra:"Mar 25, 2027 is Elias's birthday (a Thursday). The getaway takes the weekend right after it, Fri–Sun Mar 26–28, on a $500 budget — its own line in the $12,000 entertainment fund, and it counts as March's date night, so there's no separate restaurant date night in March."},
 
 {id:"bday-julie", name:"Julie's Birthday Getaway", dest:"Wilmington, North Carolina", cat:"couples", catLabel:"Couples Getaway — Birthday",
  dates:"Fri May 7 – Sun May 9, 2027 · the weekend before her birthday", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
  cost:"$500", costNote:"birthday getaway budget",
  hotel:"Live Oak Bank Pavilion — for KING + COUNTRY, Sun May 9",
- hotelNote:"The weekend is built around the concert: for KING + COUNTRY's “The Most Beautiful Colours” 2027 Arena Tour at Live Oak Bank Pavilion on Sunday, May 9. Tickets are announced but not yet on sale, so there are no prices yet. Around the show: two nights in Wilmington on the $500 birthday-getaway budget. Separate from the monthly restaurant date nights.",
+ hotelNote:"The weekend is built around the concert: for KING + COUNTRY's “The Most Beautiful Colours” 2027 Arena Tour at Live Oak Bank Pavilion on Sunday, May 9. Tickets are announced but not yet on sale, so there are no prices yet. Around the show: two nights in Wilmington on the $500 birthday-getaway budget. This getaway is May's date night — no separate restaurant night that month.",
  link:"https://www.ticketmaster.com/for-king-country-the-most-beautiful-wilmington-north-carolina-05-09-2027/event/2D006581A47288BD",
  img:"assets/wilmington.jpg", imgAlt:"The Wilmington, North Carolina Riverwalk along the Cape Fear River at golden hour", room:"assets/bedroom1.webp",
- note:"for KING + COUNTRY in Wilmington!", plan:"Birthday getaway — $500 budget", pins:[{m:4,d:7},{m:4,d:8},{m:4,d:9},{m:4,d:15}],
+ note:"for KING + COUNTRY in Wilmington!", plan:"Birthday getaway — $500 budget · This month's date night", pins:[{m:4,d:7},{m:4,d:8},{m:4,d:9},{m:4,d:15}],
  attractions:["for KING + COUNTRY — “The Most Beautiful Colours” tour, Live Oak Bank Pavilion, Sun May 9","The Riverwalk — a slow stroll along the Cape Fear River","Wrightsville Beach — a beach morning, about 20 minutes away","A birthday dinner downtown to celebrate Julie","Her birthday itself: Saturday, May 15, back home"],
- extra:"Julie's birthday is Saturday, May 15, 2027 — but the getaway takes the weekend before it, Fri–Sun May 7–9, because that's when for KING + COUNTRY plays Wilmington. Concert tickets are announced but not yet on sale. Aiming for Wilmington for now — Julie may want something different when it gets closer. The $500 budget is its own line in the $12,000 entertainment fund, separate from the monthly date nights."},
+ extra:"Julie's birthday is Saturday, May 15, 2027 — but the getaway takes the weekend before it, Fri–Sun May 7–9, because that's when for KING + COUNTRY plays Wilmington. Concert tickets are announced but not yet on sale. Aiming for Wilmington for now — Julie may want something different when it gets closer. The $500 budget is its own line in the $12,000 entertainment fund, and the getaway counts as May's date night — no separate restaurant night that month."},
 
 {id:"anniversary", name:"Anniversary Weekend", dest:"Couples getaway — pick from the couples list", cat:"couples", catLabel:"Couples Getaway — Anniversary",
  dates:"Fri Jul 30 – Sun Aug 1, 2027 · 2 nights", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
@@ -765,7 +883,7 @@ var EMPTY_NOTES = {
  11:"nothing pinned yet — dreaming of Christmas lights"
 };
 var SHARED_NOTES = {
- "0-28":"couples window — pick one of five ↓", "3-15":"couples spring window — pick one ↓",
+ "0-29":"couples weekend — pick one of five ↓", "3-16":"couples spring weekend — pick one ↓",
  "8-7":"Caribbean week — pick one island ↓"
 };
 
@@ -780,7 +898,7 @@ function pinsFor(m,d,filter){
   }
   return out;
 }
-var SHARED_NOTE_CAT = { "0-28":"couples", "3-15":"couples", "8-7":"caribbean" };
+var SHARED_NOTE_CAT = { "0-29":"couples", "3-16":"couples", "8-7":"caribbean" };
 function sharedNoteVisible(key,filter){
   if(!filter || filter==='all') return true;
   return SHARED_NOTE_CAT[key]===filter;
@@ -815,10 +933,11 @@ function buildCalendar(filter){
         var label = pins.length===1 ? pins[0].name : ((SHARED_NOTES[m+'-'+d] && sharedNoteVisible(m+'-'+d,filter)) ? pins.length+' trips' : pins[0].name+'+');
         var shortNote = pins.length===1 ? pins[0].note : '';
         var pinMovieIcon = dayMovies.length ? (dayMovies[0].cat==='date-nights' ? '<span class="datenight-dot">'+HEART_SM_SVG+'</span>' : '<span class="movie-dot">'+FILM_SVG+'</span>') : '';
-        html+='<div class="day has-pin" role="button" tabindex="0" data-open="'+targetId(pins[0])+'" aria-label="'+MONTHS[m]+' '+d+': '+label+'"><span class="pin-dot">'+PIN_SVG+'</span>'+pinMovieIcon+'<span class="dnum">'+d+'</span>'+(shortNote?'<span class="mini-note">'+shortNote.split('!')[0]+'</span>':'')+'</div>';
+        var pinAfford=false; for(var pa=0;pa<pins.length;pa++) if(affordable(pins[pa].cost)) pinAfford=true; for(var pm=0;pm<dayMovies.length;pm++) if(affordable(dayMovies[pm].cost)) pinAfford=true;
+        html+='<div class="day has-pin" role="button" tabindex="0" data-open="'+targetId(pins[0])+'" aria-label="'+MONTHS[m]+' '+d+': '+label+'"><span class="pin-dot">'+PIN_SVG+'</span>'+pinMovieIcon+'<span class="dnum">'+d+'</span>'+(shortNote?'<span class="mini-note">'+shortNote.split('!')[0]+'</span>':'')+(pinAfford?'<span class="day-gdot" title="Doable today"></span>':'')+'</div>';
       } else if(dayMovies.length){
         var dm0=dayMovies[0]; var isDN=dm0.cat==='date-nights';
-        html+='<div class="day '+(isDN?'has-datenight':'has-movie')+'" aria-label="'+MONTHS[m]+' '+d+': '+(isDN?'date night':'movie night')+' — '+dm0.title+' · '+dm0.costNote+'"><span class="'+(isDN?'datenight-dot':'movie-dot')+'">'+(isDN?HEART_SM_SVG:FILM_SVG)+'</span><span class="dnum">'+d+'</span><span class="mini-note '+(isDN?'datenight-note':'movie-note')+'">'+dm0.short+'</span></div>';
+        html+='<div class="day '+(isDN?'has-datenight':'has-movie')+'" aria-label="'+MONTHS[m]+' '+d+': '+(isDN?'date night':'movie night')+' — '+dm0.title+' · '+dm0.costNote+'"><span class="'+(isDN?'datenight-dot':'movie-dot')+'">'+(isDN?HEART_SM_SVG:FILM_SVG)+'</span><span class="dnum">'+d+'</span><span class="mini-note '+(isDN?'datenight-note':'movie-note')+'">'+dm0.short+'</span>'+(affordable(dm0.cost)?'<span class="day-gdot" title="Doable today"></span>':'')+'</div>';
       } else {
         html+='<div class="day"><span class="dnum">'+d+'</span></div>';
       }
@@ -829,13 +948,13 @@ function buildCalendar(filter){
       var seen={};
       for(var k in monthTrips){ var tt=monthTrips[k]; if(seen[tt.id]) continue; seen[tt.id]=1;
         var pinDay=tt.pins.filter(function(p){return p.m===m;})[0];
-        html+='<div class="note-line"><span class="npin">'+PIN_SVG+'</span><span>'+MONTHS[m].slice(0,3)+' '+pinDay.d+' — <button data-open="'+targetId(tt)+'">'+tt.name+'</button> · '+tt.note+'</span></div>';
+        html+='<div class="note-line"><span class="npin">'+PIN_SVG+'</span>'+(affordable(tt.cost)?'<span class="note-gdot" title="Doable today"></span>':'')+'<span>'+MONTHS[m].slice(0,3)+' '+pinDay.d+' — <button data-open="'+targetId(tt)+'">'+tt.name+'</button> · '+tt.note+(VTAGS[tt.id]?' · '+VTAGS[tt.id].short:'')+'</span></div>';
       }
       var sharedDone={};
       for(var s in SHARED_NOTES){ var parts=s.split('-'); if(+parts[0]===m && !sharedDone[s] && sharedNoteVisible(s,filter)){ sharedDone[s]=1;
         html+='<div class="note-line"><span class="npin">'+PIN_SVG+'</span><span>'+SHARED_NOTES[s]+'</span></div>'; } }
       if(m===1 && (!filter || filter==='all' || filter==='just-us')) html+='<div class="note-line"><span class="npin">'+PIN_SVG+'</span><span>Busch Gardens Fun Cards run Feb 12 – Sep 6 — go anytime!</span></div>';
-      for(var mi=0;mi<monthMovies.length;mi++){ var mv=monthMovies[mi]; var isDN2=mv.cat==='date-nights'; html+='<div class="note-line movie-line">'+(isDN2?'<span class="mheart">'+HEART_SM_SVG+'</span>':'<span class="mfilm">'+FILM_SVG+'</span>')+'<span>'+MONTHS[m].slice(0,3)+' '+mv.d+' — '+(isDN2?'date night':'movie night')+' · '+mv.catLabel+': '+mv.title+(mv.note?' '+mv.note:'')+' — '+mv.costNote+'</span></div>'; }
+      for(var mi=0;mi<monthMovies.length;mi++){ var mv=monthMovies[mi]; var isDN2=mv.cat==='date-nights'; html+='<div class="note-line movie-line">'+(isDN2?'<span class="mheart">'+HEART_SM_SVG+'</span>':'<span class="mfilm">'+FILM_SVG+'</span>')+(affordable(mv.cost)?'<span class="note-gdot" title="Doable today"></span>':'')+'<span>'+MONTHS[m].slice(0,3)+' '+mv.d+' — '+(isDN2?'date night':'movie night')+' · '+mv.catLabel+': '+mv.title+(mv.note?' '+mv.note:'')+(mv.flag?' — '+mv.flag:'')+' — '+mv.costNote+'</span></div>'; }
     } else {
       html+='<div class="empty-note">'+(EMPTY_NOTES[m]||'nothing pinned yet — dreaming')+'</div>';
     }
@@ -852,20 +971,22 @@ function buildCards(filter){
     html+='<button class="trip-card" data-open="'+t.id+'">'
       +'<span class="imgwrap" style="display:block">'+(t.badge?'<span class="badge">'+t.badge+'</span>':'')+'<img src="'+t.img+'" alt="'+t.imgAlt+'" loading="lazy"></span>'
       +'<span class="tc-body" style="display:block"><span class="cat-tag">'+t.catLabel+'</span>'
-      +'<h3>'+t.name+'</h3><span class="tc-dates">'+t.dates.split('·')[0]+'</span>'
+      +'<h3>'+(affordable(t.cost)?gdotHTML():'')+t.name+'</h3><span class="tc-dates">'+t.dates.split('·')[0]+'</span>'
       +'<span class="tc-hotel" style="display:block">'+t.hotel+'</span>'
       +'<span class="tc-row"><span class="tc-cost">'+t.cost+'<small>est. total · '+t.travelersShort+'</small></span><span class="tc-note">'+t.note+'</span></span>'
       +(t.plan?'<span class="plan-badge">'+PIN_SVG+'<span>'+t.plan+'</span></span>':'')
+      +vtagCard(t)
       +'</span></button>';
   }
   for(var mi2=0;mi2<MOVIES.length;mi2++){ var mv2=MOVIES[mi2];
     if(!movieMatchesFilter(mv2,filter)) continue;
     var isDNc=mv2.cat==='date-nights';
-    var detail = mv2.dinner ? 'Monthly date night — the second Friday of the month, just Elias + Julie at a nice Lynchburg table. Budget: dinner for two under $100.' : (isDNc ? 'Just Elias + Julie. Tickets: Elias ~$15, Julie free with Regal Unlimited, plus $30 in concessions. Prices are estimates.' : 'Family of 4 at the movies. Tickets: Elias ~$15 + Rosie ~$12 + Ezra ~$12 = ~$39, plus $30 in concessions. Julie\'s ticket is free with Regal Unlimited. Prices are estimates.');
+    var detail = mv2.dinner ? ('Monthly date night — the Saturday of the third weekend, just Elias + Julie at a nice Lynchburg table. Budget: dinner for two under $100.' + (mv2.flag ? ' ' + mv2.flag : '')) : (isDNc ? 'Just Elias + Julie. Tickets: Elias ~$15, Julie free with Regal Unlimited, plus $30 in concessions. Prices are estimates.' : 'Family of 4 at the movies. Tickets: Elias ~$15 + Rosie ~$12 + Ezra ~$12 = ~$39, plus $30 in concessions. Julie\'s ticket is free with Regal Unlimited. Prices are estimates.');
+    var posterImg = mv2.dinner ? (DN_PHOTOS[mv2.title]?'<img class="mc-photo" src="'+DN_PHOTOS[mv2.title]+'" alt="'+mv2.title+' — Lynchburg restaurant photo" loading="lazy">':'') : (POSTERS[mv2.title]?'<img class="mc-poster" src="'+POSTERS[mv2.title]+'" alt="'+mv2.title+' — official movie poster" loading="lazy">':'');
     html+='<div class="movie-card'+(isDNc?' datenight-card':'')+'">'
-      +'<div class="mc-banner">'+(isDNc?HEART_SM_SVG:FILM_SVG)+'<span style="font-family:Caveat,cursive;font-size:1.35rem;color:var(--brass)">'+(mv2.dinner?'date night — dinner for two ♡':(isDNc?'date night ♡':'family movie night'))+'</span></div>'
+      +(posterImg || ('<div class="mc-banner">'+(isDNc?HEART_SM_SVG:FILM_SVG)+'<span style="font-family:Caveat,cursive;font-size:1.35rem;color:var(--brass)">'+(mv2.dinner?'date night — dinner for two ♡':(isDNc?'date night ♡':'family movie night'))+'</span></div>'))
       +'<div class="mc-body"><span class="cat-tag">'+mv2.catLabel+'</span>'
-      +'<h3>'+mv2.title+'</h3><span class="tc-dates">'+MONTHS[mv2.m]+' '+mv2.d+', 2027</span>'
+      +'<h3>'+(affordable(mv2.cost)?gdotHTML():'')+mv2.title+'</h3><span class="tc-dates">'+MONTHS[mv2.m]+' '+mv2.d+', 2027</span>'
       +'<div class="mc-detail">'+detail+'</div>'
       +'<div class="tc-row"><span class="mc-cost">'+mv2.cost+'<small>est. total · '+(isDNc?'Elias + Julie':'Family of 4')+'</small></span><span class="tc-note">'+mv2.costNote+'</span></div>'
       +'<span class="plan-badge">'+PIN_SVG+'<span>From the $12k entertainment budget</span></span>'
@@ -878,7 +999,7 @@ function showTrip(id){
   var t=tripById(id); if(!t) return;
   var also='';
   if(t.id==='elpaso') also='<div class="alt-box"><span class="hand">pen note — the runner-up week</span>Feb 21–28, 2027 prices at $2,772 — $58 cheaper, but the flight home lands at 11:25 PM with a 2-hour drive. September stays the pick.</div>';
-  if(t.id.indexOf('couples-')===0) also='<div class="alt-box"><span class="hand">two windows, one pick</span>Winter: Jan 28–31, 2027 · Spring: Apr 15–18, 2027. All five couples cities share these windows — pick one city per window. 4-night totals run a little higher; ask the planner for the sheet.</div>';
+  if(t.id.indexOf('couples-')===0) also='<div class="alt-box"><span class="hand">weekends only — no time off</span>Any Friday-night-to-Sunday weekend works; the penciled windows are winter (Fri Jan 29 – Sun Jan 31, 2027) and spring (Fri Apr 16 – Sun Apr 18, 2027). All five couples cities share the rule — pick one city per weekend. Prices are 2-night weekend estimates.</div>';
   if(t.cat==='caribbean') also='<div class="alt-box"><span class="hand">Caribbean week — Sep 7–11, 2027</span>Six stays, one island to pick: Jamaica ×2, Punta Cana, Bahamas, Grenada ×2. Passports for all four travelers are the longest lead-time item — start them early. September is hurricane season everywhere in the Caribbean: flexible rates + travel insurance.</div>';
   var attrs='';
   for(var i=0;i<t.attractions.length;i++) attrs+='<li><span class="apin">'+PIN_SVG+'</span><span>'+t.attractions[i]+'</span></li>';
@@ -886,12 +1007,13 @@ function showTrip(id){
     '<button class="backlink" data-back="1">← Back to the calendar</button>'
     +'<div class="detail-hero"><img src="'+t.img+'" alt="'+t.imgAlt+'"><div class="dh-overlay">'
     +'<span class="cat-tag" style="background:rgba(253,251,244,.92)">'+t.catLabel+'</span>'
+    +(VTAGS[t.id]?'<span class="vtag vtag-'+VTAGS[t.id].cls+'" style="align-self:flex-start">'+VTAGS[t.id].full+'</span>':'')
     +'<div class="dh-dates">'+t.dates+'</div><h2>'+t.name+'</h2><div class="hand">'+t.note+'</div></div></div>'
     +'<div class="fact-row">'
     +'<div class="fact"><small>Destination</small><b>'+t.dest+'</b></div>'
     +'<div class="fact"><small>Dates</small><b style="font-size:1.05rem;font-family:Jost,sans-serif;font-weight:600">'+t.dates+'</b></div>'
     +'<div class="fact"><small>Travelers</small><b style="font-size:1.05rem;font-family:Jost,sans-serif;font-weight:600">'+t.travelers+'</b></div>'
-    +'<div class="fact"><small>Total trip cost</small><b>'+t.cost+'</b><span>'+t.costNote+'</span></div>'
+    +'<div class="fact"><small>Total trip cost</small><b>'+t.cost+'</b><span>'+t.costNote+(affordable(t.cost)?' · <span class="gdot" style="margin-right:4px"></span>doable today with what\'s saved':'')+'</span></div>'
     +'</div>'
     +'<div class="detail-cols"><div class="panel"><h3>'+((t.id==='forrest-frank'||t.id==='bday-julie')?'The venue':'Where we\'d stay')+'</h3><div class="hand">'+t.hotel+'</div>'
     +'<p style="color:var(--ink-soft);line-height:1.55">'+t.hotelNote+'</p>'
@@ -928,15 +1050,43 @@ document.addEventListener('keydown',function(e){
 document.getElementById('filters').addEventListener('click',function(e){
   var btn=e.target.closest('[data-filter]'); if(!btn) return;
   var all=this.querySelectorAll('.chipbtn'); for(var i=0;i<all.length;i++) all[i].classList.remove('active');
-  btn.classList.add('active'); var f=btn.getAttribute('data-filter'); buildCalendar(f); buildCards(f);
+  btn.classList.add('active'); var f=btn.getAttribute('data-filter'); curFilter=f; buildCalendar(f); buildCards(f);
 });
 document.getElementById('tvBtn').addEventListener('click',function(){
   var on=document.body.classList.toggle('tv');
   this.classList.toggle('active',on);
   this.setAttribute('aria-pressed',on?'true':'false');
 });
+function doableCount(){
+  var n=0;
+  for(var i=0;i<TRIPS.length;i++){ if(TRIPS[i].id==='elpaso-runnerup') continue; if(affordable(TRIPS[i].cost)) n++; }
+  for(var j=0;j<MOVIES.length;j++) if(affordable(MOVIES[j].cost)) n++;
+  return n;
+}
+function updateFund(fromInput){
+  var inp=document.getElementById('fundInput');
+  var v=parseFloat(inp.value);
+  if(isNaN(v)||v<0) v=0;
+  if(v>FUND_GOAL) v=FUND_GOAL;
+  SAVED_FUND=v;
+  document.getElementById('fundSavedBig').textContent=Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,',');
+  document.getElementById('fundFill').style.width=(v/FUND_GOAL*100)+'%';
+  var fh=document.getElementById('fundFillHero'); if(fh) fh.style.width=(v/FUND_GOAL*100)+'%';
+  var sh=document.getElementById('fundSavedHero'); if(sh) sh.textContent=Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,',');
+  var hn=document.getElementById('fundHeroNote'); if(hn) hn.setAttribute('aria-label','Entertainment fund: $'+Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,',')+' of $12,000 saved');
+  document.getElementById('fundBar').setAttribute('aria-valuenow',Math.round(v));
+  document.getElementById('fundPct').textContent=Math.round(v/FUND_GOAL*100)+'%';
+  document.getElementById('fundToGo').textContent=money(Math.max(0,FUND_GOAL-v));
+  document.getElementById('fundToCommitted').textContent=money(Math.max(0,FUND_COMMITTED-v));
+  var dc=doableCount();
+  document.getElementById('fundDoable').textContent=dc+(dc===1?' board item':' board items');
+  buildCalendar(curFilter); buildCards(curFilter);
+}
+document.getElementById('fundInput').addEventListener('input',function(){ updateFund(true); });
+document.getElementById('fundInput').addEventListener('change',function(){ updateFund(true); });
 buildCalendar();
 buildCards('all');
+updateFund(false);
 </script>
 </body>
 </html>
