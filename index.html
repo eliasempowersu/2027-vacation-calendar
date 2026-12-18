@@ -229,9 +229,9 @@ footer .hand{font-size:1.35rem;color:var(--brass)}
 #planView{display:none}
 .plan-cta{display:inline-block;background:var(--sage-deep);color:#fff;border:none;border-radius:999px;padding:12px 24px;font-family:'Jost',sans-serif;font-weight:600;font-size:.95rem;cursor:pointer;box-shadow:var(--card-shadow);transition:background .18s}
 .plan-cta:hover{background:var(--sage)}
-.hero-plan-row{display:flex;gap:18px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:16px}
-.hero-fund{display:inline-flex;flex-direction:column;gap:4px;font-family:'Caveat',cursive;font-size:1.32rem;font-weight:600;color:var(--brass);transform:rotate(-1.6deg);line-height:1.05;text-align:left}
-.hero-fund-bar{display:block;width:134px;height:8px;border-radius:999px;background:var(--sage-soft);border:1px solid var(--line);overflow:hidden}
+.hero-plan-row{display:flex;flex-direction:column;gap:12px;justify-content:center;align-items:center;margin-top:16px}
+.hero-fund{display:flex;flex-direction:column;gap:5px;width:min(720px,94vw);font-family:'Caveat',cursive;font-size:1.32rem;font-weight:600;color:var(--brass);transform:rotate(-1.2deg);line-height:1.05;text-align:left}
+.hero-fund-bar{display:block;width:100%;height:10px;border-radius:999px;background:var(--sage-soft);border:1px solid var(--line);overflow:hidden}
 .hero-fund-fill{display:block;height:100%;background:linear-gradient(90deg,var(--sage),#35a852);border-radius:999px;transition:width .35s ease;min-width:0}
 .plan-intro{font-family:'Caveat',cursive;font-size:1.55rem;color:var(--brass);line-height:1.3;max-width:660px;margin:12px auto 0;transform:rotate(-.6deg)}
 .timeline{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:24px 0 4px}
@@ -613,13 +613,13 @@ function moviesInMonth(m,filter){ var out=[]; for(var i=0;i<MOVIES.length;i++) i
 var TRIPS = [
 {id:"disney", name:"Disney World", dest:"Orlando, Florida", cat:"just-us", catLabel:"Just-Us Family Vacation",
  dates:"Dec 5–9, 2027 · 4 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
- cost:"~$3,095", costNote:"estimated total · park tickets included",
+ cost:"~$4,100", costNote:"estimated total before food · park tickets included",
  hotel:"Disney's All-Star Movies Resort", hotelNote:"Refurbished rooms — queen bed + pull-down bed, free park transport & Early Entry. Alt pick: Drury Plaza Hotel Orlando (opened 2022, free breakfast).",
  link:"https://www.expedia.co.uk/Orlando-Hotels-Disneys-All-Star-Movies-Resort.h200707.Hotel-Information",
  img:"assets/disney.jpg", imgAlt:"Cinderella Castle at Magic Kingdom, Orlando", room:"assets/bedroom1.webp",
  note:"Disney at Christmas — a whole year to save for it", plan:"Committed year — from the $12k entertainment budget", pins:[{m:11,d:5}], badge:"Big-Trip Finalist",
  attractions:["Magic Kingdom — castle day, fireworks night","EPCOT — eat around the world","Hollywood Studios — Star Wars: Galaxy's Edge","Animal Kingdom — safari at rope drop","Disney Springs — a no-ticket rest day with shopping & treats"],
- extra:"Moved to early December — value-season prices, the parks dressed for Christmas, and time to save all year. Lean plan: 3 park days + 1 resort day, base tickets (no Park Hopper). Flights on Allegiant Roanoke → Orlando Sanford nonstop make the math work. In-park food isn't in the total — budget ~$75–$125/day."},
+ extra:"Moved to early December — value-season prices, the parks dressed for Christmas, and time to save all year. Lean plan: 3 park days + 1 resort day, base tickets (no Park Hopper). The ~$4,100 breaks down like this: All-Star Movies room ~$1,040 (4 nights, tax included), 3-day base tickets ~$2,226 for the 4 of us (tax included), and transport ~$834. That transport line is Allegiant flights Roanoke → Orlando Sanford ~$360 + bags ~$200 + rental car & parking ~$275 — the rental car is included in this number. Uber version: Disney's own buses are free between All-Star Movies and the parks, so you could skip the rental and Uber from Orlando Sanford airport instead (~$60–80 each way) — saves roughly $135 but you lose the car for groceries and off-site food. In-park food isn't in the total — budget ~$75–$125/day."},
 
 {id:"san-antonio", name:"San Antonio", dest:"San Antonio, Texas", cat:"family-visit", catLabel:"Family Visit — Julie's sister-in-law",
  dates:"Jan 17–24, 2027 · 7 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
@@ -642,14 +642,14 @@ var TRIPS = [
  extra:"Cheapest true total flies Richmond → San Diego (~$351/person). Book the Saturday-night red-eye home so the 2-hour drive lands Sunday morning. Charlottesville departure is the no-compromise option at $2,644."},
 
 {id:"universal", name:"Universal Orlando", dest:"Orlando, Florida", cat:"just-us", catLabel:"Just-Us Family Vacation",
- dates:"Late Jan 2027 · 4 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
- cost:"~$3,095", costNote:"estimated total · park tickets included",
+ dates:"Jan 25–29, 2027 · 4 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
+ cost:"~$2,800", costNote:"estimated total before food · base tickets included",
  hotel:"Universal Terra Luna Resort", hotelNote:"Brand new — opened 2025 next to Epic Universe. Early park admission included, ~$170/night off-season.",
  link:"https://www.expedia.co.kr/en/Orlando-Hotels-Universal-Terra-Luna-Resort.h101636958.Hotel-Information",
  img:"assets/universal.jpg", imgAlt:"Entrance portal of Universal Epic Universe, Orlando", room:"assets/bedroom2.webp",
  note:"brand-new park energy!", plan:"Big-trip finalist — alternate for the big-trip slot", pins:[{m:0,d:26}], badge:"Big-Trip Finalist",
  attractions:["Epic Universe — a whole new park, one full day","Islands of Adventure — Hogsmeade & Jurassic World","Universal Studios — Diagon Alley & the classics","CityWalk — dinner & mini-golf after the parks"],
- extra:"Special 3-Day ticket: 1 Epic Universe day + 2 park-to-park days ($1,521 for 4, tax in). Same Allegiant Roanoke → Sanford flight play as Disney."},
+ extra:"The base build, Jan 25–29: Terra Luna room ~$698 (tax included), Special 3-Day base tickets $1,265 for 4 — one Epic Universe day plus 2 more park days, 1 park per day, no hopping — and transport ~$837 (Allegiant flights ~$340 + bags $200 + rental car & parking ~$297). Want Park-to-Park hopping instead? That version runs ~$3,059 total. Same Roanoke → Sanford flight play as Disney."},
 
 {id:"couples-greenville", name:"Greenville", dest:"Greenville, South Carolina", cat:"couples", catLabel:"Couples Getaway — Elias + Julie",
  dates:"Fri–Sun weekend · 2 nights · Winter late Jan or Spring mid-Apr, 2027", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
@@ -706,7 +706,7 @@ var TRIPS = [
  cost:"$500", costNote:"birthday getaway budget",
  hotel:"A short weekend away — pick from the couples list, or somewhere new",
  hotelNote:"Elias's birthday falls on a Thursday, so the getaway runs that weekend — out Friday, back Sunday, on a $500 budget. This getaway is March's date night — no separate restaurant night that month.",
- img:"assets/charlotte.webp", imgAlt:"Charlotte, North Carolina skyline at dusk", room:"assets/bedroom2.webp",
+ img:"assets/peaks-of-otter.jpg", imgAlt:"Peaks of Otter Lodge on Abbott Lake, Blue Ridge Parkway, Virginia — one idea for the birthday weekend", room:"assets/bedroom2.webp",
  note:"Elias's birthday getaway ♡", plan:"Birthday getaway — $500 budget · This month's date night", pins:[{m:2,d:25}],
  attractions:["A weekend away, just the two of us","A birthday dinner out to celebrate","Back home Sunday, rested"],
  extra:"Mar 25, 2027 is Elias's birthday (a Thursday). The getaway takes the weekend right after it, Fri–Sun Mar 26–28, on a $500 budget — its own line in the $12,000 entertainment fund, and it counts as March's date night, so there's no separate restaurant date night in March."},
@@ -727,7 +727,7 @@ var TRIPS = [
  cost:"Weekend getaway", costNote:"pick from the couples list — price to be set",
  hotel:"Pick from the couples list — Asheville, Greenville, Raleigh, Charlotte or DC",
  hotelNote:"Out Friday night, all day Saturday away, back home Sunday. The anniversary itself is Monday, Aug 2 — this weekend right before it is the celebration.",
- img:"assets/dc.jpg", imgAlt:"The Wharf waterfront in Washington, DC at sunset", room:"assets/bedroom1.webp",
+ img:"assets/anniversary-dinner.jpg", imgAlt:"A candlelit anniversary dinner for two", room:"assets/bedroom1.webp",
  note:"our anniversary weekend ♡", plan:"Anniversary — from the $12k entertainment budget", pins:[{m:6,d:30},{m:6,d:31},{m:7,d:1}],
  attractions:["Out Friday night — dinner to open the weekend","Saturday away — the whole day, just the two of us","Back home Sunday, Aug 1","Anniversary day itself: Monday, Aug 2"],
  extra:"The anniversary is Monday, Aug 2, 2027, so the getaway takes the weekend right before it: out Friday night Jul 30, Saturday away, home Sunday Aug 1. Pick the city from the couples list — the price is still to be set."},
@@ -767,7 +767,7 @@ var TRIPS = [
  cost:"~$3,880", costNote:"estimated total · all-inclusive",
  hotel:"Royalton Blue Waters Montego Bay — All Inclusive", hotelNote:"Reopened Sep 2026 after Hurricane Melissa with redesigned rooms — effectively the newest rooms in Jamaica. 11 restaurants, including a dedicated West Indian restaurant.",
  link:"https://www.expedia.com/Montego-Bay-Hotels-Royalton-Blue-Waters-Resort-Spa-All-Inclusive.h15437215.Hotel-Information",
- img:"assets/jamaica.jpg", imgAlt:"Resort coast near Falmouth, Jamaica", room:"assets/bedroom1.webp",
+ img:"assets/jamaica-royalton.jpg", imgAlt:"Royalton Blue Waters — the lazy river, pools and beach at Falmouth, Jamaica", room:"assets/bedroom1.webp",
  note:"freshly rebuilt — our pick!", plan:"Dream board — fits the $12k headroom", pins:[{m:8,d:7}], badge:"Top Pick",
  attractions:["Dunn's River Falls — climb the terraced falls","Martha Brae rafting — bamboo raft, jungle river","Scotchies jerk pit — pimento-wood jerk, the real thing","Luminous Lagoon — glowing water night trip","West Indian restaurant on site — curry goat without leaving"],
  extra:"Our Caribbean pick for this family: freshly rebuilt rooms, the best food story (curry goat & jerk are the national cuisine), Level 2 advisory, and still in the $2–4k target. 5-night version ~$4,400."},
@@ -807,7 +807,7 @@ var TRIPS = [
  cost:"~$4,790–$4,990", costNote:"estimated total · all-inclusive",
  hotel:"Coyaba Beach Resort", hotelNote:"True all-inclusive in gardens right on Grand Anse beach. The AI where the food is actually Grenadian — curried chicken, roti & local breakfasts. Kitchen rebuilt in a 2026 expansion.",
  link:"https://www.coyaba.com",
- img:"assets/grenada.jpg", imgAlt:"Grand Anse Beach, Grenada", room:"assets/bedroom1.webp",
+ img:"assets/grenada-coyaba.jpg", imgAlt:"Coyaba Beach Resort on Grand Anse Beach, Grenada", room:"assets/bedroom1.webp",
  note:"AI + real Grenadian food", pins:[{m:8,d:7}],
  attractions:["Grand Anse Beach — step from breakfast onto the sand","Underwater Sculpture Park — snorkel the statues","Spice plantation tour — nutmeg country up close","Annandale Falls — swim under the falls","St. George's Market Square — spices to bring home","Fort George — sunset over the harbor"],
  extra:"Book the 2027 promo rate ($179/adult + $77/child per night) if it holds — and pack light: two checked bags (~$140) can tip this one over the $5,000 ceiling."},
@@ -827,7 +827,7 @@ var TRIPS = [
  cost:"Tickets to be priced", costNote:"tickets not yet priced — see Ticketmaster for the on-sale",
  hotel:"Carter-Finley Stadium, Raleigh", hotelNote:"The Jesus Generation World Tour — one big open-air stadium night, about 150 miles from home. Drive up for the show; head home after, or make it a Raleigh overnight.",
  link:"https://www.ticketmaster.com/search?q=Forrest+Frank+Phil+Wickham+Carter-Finley+Stadium+Raleigh",
- img:"assets/raleigh.webp", imgAlt:"Downtown Raleigh, North Carolina skyline at dusk", room:"assets/bedroom2.webp",
+ img:"assets/carter-finley.jpg", imgAlt:"Carter-Finley Stadium in Raleigh, North Carolina", room:"assets/bedroom2.webp",
  note:"Raleigh stadium night!", plan:"Concert night — from the $12k entertainment fund", pins:[{m:5,d:9}], badge:"Concert Night",
  attractions:["Forrest Frank + Phil Wickham — live, one stage","The Jesus Generation World Tour — Carter-Finley Stadium","A stadium night under the lights with Rosie & Ezra","~150-mile drive from Forest, VA — an easy concert road trip"],
  extra:"Tickets aren't priced yet — when the on-sale posts, seats come out of the $12,000 Vacation Travel, Concerts & Movies fund, same as the trips and the movie nights. Carter-Finley Stadium is NC State's open-air stadium in Raleigh."}
@@ -848,11 +848,11 @@ var SIGHTS={
 "busch":[["attr-busch1.jpg","Busch Gardens — Pantheon"],["attr-busch2.jpg","Colonial Williamsburg — Governor's Palace"],["attr-busch3.jpg","Water Country USA"]],
 "elpaso":[["attr-elpaso1.jpg","Franklin Mountains State Park"],["attr-elpaso2.jpg","Ysleta Mission"],["attr-elpaso3.jpg","Wyler Aerial Tramway"]],
 "jamaica-ocean":[["attr-jamaica1.jpg","Dunn's River Falls"],["attr-jamaica2.jpg","Martha Brae rafting"],["attr-jamaica3.jpg","Luminous Lagoon"]],
-"jamaica-royalton":[["attr-jamaica1.jpg","Dunn's River Falls"],["attr-jamaica2.jpg","Martha Brae rafting"],["attr-jamaica3.jpg","Luminous Lagoon"]],
+"jamaica-royalton":[["attr-jamaica-royalton1.jpg","Dunn's River Falls"],["attr-jamaica-royalton2.jpg","Martha Brae rafting"],["attr-jamaica-royalton3.jpg","Luminous Lagoon"]],
 "puntacana":[["attr-puntacana1.jpg","Saona Island"],["attr-puntacana2.jpg","Hoyo Azul cenote"],["attr-puntacana3.jpg","Scape Park"]],
 "bahamas":[["attr-bahamas1.jpg","Atlantis Aquaventure — Leap of Faith"],["attr-bahamas2.jpg","Queen's Staircase"],["attr-bahamas3.jpg","Ardastra Gardens — the flamingos"]],
 "grenada-trueblue":[["attr-grenada1.jpg","Grand Anse Beach"],["attr-grenada2.jpg","Underwater Sculpture Park"],["attr-grenada3.jpg","Annandale Falls"]],
-"grenada-coyaba":[["attr-grenada1.jpg","Grand Anse Beach"],["attr-grenada2.jpg","Underwater Sculpture Park"],["attr-grenada3.jpg","Annandale Falls"]]};
+"grenada-coyaba":[["attr-grenada-coyaba1.jpg","Grand Anse Beach"],["attr-grenada-coyaba2.jpg","Underwater Sculpture Park"],["attr-grenada-coyaba3.jpg","Annandale Falls"]]};
 function galleryHTML(t){
   var gid=t.id==='elpaso-runnerup'?'elpaso':t.id;
   var g=GALLERY[gid]; if(!g) return '';
@@ -998,6 +998,7 @@ function buildCards(filter){
 function showTrip(id){
   var t=tripById(id); if(!t) return;
   var also='';
+  if(t.id==='disney') also='<div class="alt-box"><span class="hand">pen note — the same trip, other windows</span>January 24–28, 2027 runs ~$3,675 (room $657 · tickets ~$2,181 · transport ~$837). September 12–16, 2027 runs ~$3,385 (room $817 · tickets ~$1,734 · transport ~$834) — it ends on Rosie\'s Sep 16 birthday, but mid-September is peak hurricane season. December stays the pick: Christmas in the parks, and a whole year to save for it.</div>';
   if(t.id==='elpaso') also='<div class="alt-box"><span class="hand">pen note — the runner-up week</span>Feb 21–28, 2027 prices at $2,772 — $58 cheaper, but the flight home lands at 11:25 PM with a 2-hour drive. September stays the pick.</div>';
   if(t.id.indexOf('couples-')===0) also='<div class="alt-box"><span class="hand">weekends only — no time off</span>Any Friday-night-to-Sunday weekend works; the penciled windows are winter (Fri Jan 29 – Sun Jan 31, 2027) and spring (Fri Apr 16 – Sun Apr 18, 2027). All five couples cities share the rule — pick one city per weekend. Prices are 2-night weekend estimates.</div>';
   if(t.cat==='caribbean') also='<div class="alt-box"><span class="hand">Caribbean week — Sep 7–11, 2027</span>Six stays, one island to pick: Jamaica ×2, Punta Cana, Bahamas, Grenada ×2. Passports for all four travelers are the longest lead-time item — start them early. September is hurricane season everywhere in the Caribbean: flexible rates + travel insurance.</div>';
