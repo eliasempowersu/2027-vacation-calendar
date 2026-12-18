@@ -339,15 +339,26 @@ body.tv .polaroid-rail .polaroid{width:min(15.5vw,320px)}
   .polaroid-strip .polaroid figcaption{font-size:1.12rem;padding-bottom:10px}
 }
 @media(max-width:480px){.polaroid-strip .polaroid{width:calc(33.333% - 12px);min-width:102px}}
-/* ---------- UNIFORM CARD SIZE ---------- */
+/* ---------- UNIFORM CARD SIZE — tall image stage, posters shown whole ---------- */
+/* Every card in the grid shares one image-stage height, so rows line up.
+   Landscape trip / restaurant photos fill the stage (cover). Portrait movie
+   posters (2:3) are shown WHOLE inside the same stage (contain, centred on a
+   dark cinema backdrop) — never cropped into a thin strip. */
+:root{--card-img-h:340px}
 .trip-grid{align-items:stretch}
 .trip-card,.movie-card{height:100%;display:flex;flex-direction:column}
-.trip-card img,.movie-card .mc-photo,.movie-card .mc-poster{height:190px;width:100%;object-fit:cover}
-.movie-card .mc-poster{aspect-ratio:auto;object-position:top center}
-.movie-card .mc-banner{height:190px;box-sizing:border-box}
-.trip-card .tc-body,.movie-card .mc-body{flex:1;display:flex;flex-direction:column}
+.trip-card .imgwrap{display:block;height:var(--card-img-h);flex:0 0 var(--card-img-h);overflow:hidden;background:var(--paper2)}
+.trip-card img{height:100%;width:100%;object-fit:cover;object-position:center;display:block}
+.movie-card .mc-photo{height:var(--card-img-h);width:100%;object-fit:cover;object-position:center;display:block;flex:0 0 var(--card-img-h)}
+.movie-card .mc-poster{height:var(--card-img-h);width:100%;object-fit:contain;object-position:center;aspect-ratio:auto;display:block;flex:0 0 var(--card-img-h);background:#14181f}
+.movie-card .mc-banner{height:var(--card-img-h);flex:0 0 var(--card-img-h);box-sizing:border-box;align-items:center;justify-content:center}
+.trip-card .tc-body{display:flex!important;flex:1;flex-direction:column}
+.movie-card .mc-body{flex:1;display:flex;flex-direction:column}
 .trip-card .tc-row,.movie-card .tc-row{margin-top:auto;padding-top:12px}
-body.tv .trip-card img,body.tv .movie-card .mc-photo,body.tv .movie-card .mc-poster,body.tv .movie-card .mc-banner{height:210px}
+@media(max-width:640px){:root{--card-img-h:300px}}
+body.tv{--card-img-h:400px}
+body.tv .trip-card .imgwrap,body.tv .movie-card .mc-photo,body.tv .movie-card .mc-poster,body.tv .movie-card .mc-banner{height:var(--card-img-h);flex-basis:var(--card-img-h)}
+body.tv .trip-card img{height:100%}
 </style>
 </head>
 <body>
