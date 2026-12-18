@@ -1,0 +1,8 @@
+{
+  "description": "A 2027 vacation planner website with an annual calendar page showing all 12 months with trips pinned on their dates, plus a page for each trip with its dates, total cost, hotel and bedroom images, attractions and things to do.",
+  "entry": "index.html",
+  "name": "2027 Vacation Calendar",
+  "platformVersion": 15,
+  "runtime": "static",
+  "slug": "2027-vacation-calendar"
+}

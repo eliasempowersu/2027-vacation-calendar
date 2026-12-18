@@ -1,0 +1,358 @@
+{
+  "ok": true,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-00b4c52a-0c82-4539-adea-5c423b926dba/",
+  "duration_ms": 9952.024082,
+  "output_dir": "/home/hatch/workspace/ts-spaces/2027-vacation-calendar/audits/2026-12-17T20-41-19Z-226885527",
+  "nav_status": 200,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/2027-vacation-calendar/audits/2026-12-17T20-41-19Z-226885527/screenshot.png",
+      "fullpage_screenshot_path": "/home/hatch/workspace/ts-spaces/2027-vacation-calendar/audits/2026-12-17T20-41-19Z-226885527/screenshot-full.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/2027-vacation-calendar/audits/2026-12-17T20-41-19Z-226885527/screenshot-mobile.png"
+    }
+  },
+  "targets": null,
+  "mobile_layout": {
+    "viewport_width": 390,
+    "scroll_width": 390,
+    "overflow_px": 0,
+    "widest_selector": null,
+    "verdict": "pass"
+  },
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [
+      {
+        "tag": "span",
+        "text": "Rosie & Ezra's big one",
+        "kind": "text_truncated",
+        "overflow_px": 69,
+        "bbox": [
+          263,
+          1228,
+          43,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "visiting Julie's family ♡",
+        "kind": "text_truncated",
+        "overflow_px": 75,
+        "bbox": [
+          169,
+          1268,
+          43,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "auntie time + ocean air",
+        "kind": "text_truncated",
+        "overflow_px": 70,
+        "bbox": [
+          169,
+          1308,
+          43,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "brand-new park energy",
+        "kind": "text_truncated",
+        "overflow_px": 73,
+        "bbox": [
+          263,
+          1308,
+          43,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "anytime trip — Fun Cards",
+        "kind": "text_truncated",
+        "overflow_px": 88,
+        "bbox": [
+          793,
+          1188,
+          43,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "cheaper — but home 1:30am",
+        "kind": "text_truncated",
+        "overflow_px": 99,
+        "bbox": [
+          557,
+          1268,
+          43,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "in-law week, winning dates",
+        "kind": "text_truncated",
+        "overflow_px": 89,
+        "bbox": [
+          945,
+          2537,
+          43,
+          11
+        ]
+      }
+    ],
+    "mobile": [
+      {
+        "tag": "span",
+        "text": "Rosie & Ezra's big one",
+        "kind": "text_truncated",
+        "overflow_px": 71,
+        "bbox": [
+          129,
+          1546,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "visiting Julie's family ♡",
+        "kind": "text_truncated",
+        "overflow_px": 77,
+        "bbox": [
+          39,
+          1586,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "auntie time + ocean air",
+        "kind": "text_truncated",
+        "overflow_px": 72,
+        "bbox": [
+          39,
+          1626,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "brand-new park energy",
+        "kind": "text_truncated",
+        "overflow_px": 75,
+        "bbox": [
+          129,
+          1626,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "anytime trip — Fun Cards",
+        "kind": "text_truncated",
+        "overflow_px": 90,
+        "bbox": [
+          265,
+          2274,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "cheaper — but home 1:30am",
+        "kind": "text_truncated",
+        "overflow_px": 101,
+        "bbox": [
+          39,
+          2354,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "in-law week, winning dates",
+        "kind": "text_truncated",
+        "overflow_px": 91,
+        "bbox": [
+          39,
+          5152,
+          41,
+          11
+        ]
+      }
+    ]
+  },
+  "images": {
+    "total": 20,
+    "broken": [],
+    "duplicate": [
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-00b4c52a-0c82-4539-adea-5c423b926dba/assets/disney.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-00b4c52a-0c82-4539-adea-5c423b926dba/assets/jamaica.jpg",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-00b4c52a-0c82-4539-adea-5c423b926dba/assets/san-antonio.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-00b4c52a-0c82-4539-adea-5c423b926dba/assets/grenada.jpg",
+        "count": 2
+      }
+    ],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-00b4c52a-0c82-4539-adea-5c423b926dba/assets/disney.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-00b4c52a-0c82-4539-adea-5c423b926dba/assets/jamaica.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-00b4c52a-0c82-4539-adea-5c423b926dba/assets/san-antonio.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-00b4c52a-0c82-4539-adea-5c423b926dba/assets/san-diego.webp",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-00b4c52a-0c82-4539-adea-5c423b926dba/assets/universal.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-00b4c52a-0c82-4539-adea-5c423b926dba/assets/greenville.jpg"
+    ],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [],
+  "console_warnings": [],
+  "external_fetch_failures": 2,
+  "external_fetch_failure_samples": [
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@500;600;700&family=Jost:wght@400;500;600&display=swap)",
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@500;600;700&family=Jost:wght@400;500;600&display=swap)"
+  ],
+  "blocked_requests": [],
+  "external_requests": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@500;600;700&family=Jost:wght@400;500;600&display=swap",
+      "method": "GET",
+      "resource_type": "stylesheet"
+    }
+  ],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 3944,
+      "bytes_down": 4661
+    },
+    {
+      "host": "fonts.googleapis.com",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 0,
+      "bytes_down": 0,
+      "policy_denied": true
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 34,
+  "aria_snapshot": "- banner:\n  - text: The David Family · Personal Archive · 2027\n  - heading \"Our 2027 — A Year of Journeys\" [level=1]:\n    - text: Our 2027 —\n    - emphasis: A Year of Journeys\n  - paragraph: One planner, twelve months, and every adventure we're dreaming about — pinned, penned, and priced. Tap any pin to open the trip.\n  - text: \"✈ Elias & Julie Rosie, 11 Ezra, 9 Home base: Forest, Virginia plan · pin · pack · go →\"\n  - button \"The Plan — Amex first, then the journeys →\"\n  - figure \"the big one — Disney, Jan 12!\":\n    - img \"Cinderella Castle at Magic Kingdom, Orlando\"\n    - text: the big one — Disney, Jan 12!\n  - figure \"curry goat country ♡\":\n    - img \"All-inclusive resorts on the turquoise coast of Montego Bay, Jamaica\"\n    - text: curry goat country ♡\n  - figure \"River Walk evenings\":\n    - img \"San Antonio River Walk at dusk with colorful umbrellas\"\n    - text: River Walk evenings\n  - text: 17 Trip pages 4 Months with trips 4 + 2 Family · Couples $776–$4,990 Trip estimates\n  - group \"Filter trips\":\n    - button \"All trips\"\n    - button \"Family visits\"\n    - button \"Just-us family\"\n    - button \"Caribbean\"\n    - button \"Couples getaways\"\n- heading \"The Annual Calendar\" [level=2]\n- paragraph: Every month of 2027, the way it looks in the planner.\n- text: — pins are trips, ink is us —\n- heading \"January\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11\n- 'button \"January 12: Disney World\"':\n  - img\n  - text: 12 Rosie & Ezra's big one\n- text: 13 14 15 16\n- 'button \"January 17: San Antonio\"':\n  - img\n  - text: 17 visiting Julie's family ♡\n- text: 18 19 20 21 22 23\n- 'button \"January 24: San Diego\"':\n  - img\n  - text: 24 auntie time + ocean air\n- text: \"25\"\n- 'button \"January 26: Universal Orlando\"':\n  - img\n  - text: 26 brand-new park energy\n- text: \"27\"\n- 'button \"January 28: 5 trips\"':\n  - img\n  - text: \"28\"\n- text: 29 30 31\n- img\n- text: Jan 12 —\n- button \"Disney World\"\n- text: · Rosie & Ezra's big one!\n- img\n- text: Jan 17 —\n- button \"San Antonio\"\n- text: · visiting Julie's family ♡\n- img\n- text: Jan 24 —\n- button \"San Diego\"\n- text: · auntie time + ocean air\n- img\n- text: Jan 26 —\n- button \"Universal Orlando\"\n- text: · brand-new park energy!\n- img\n- text: Jan 28 —\n- button \"Greenville\"\n- text: · our top couples pick!\n- img\n- text: Jan 28 —\n- button \"Charlotte\"\n- text: · city + spa weekend\n- img\n- text: Jan 28 —\n- button \"Asheville\"\n- text: · mountains & Biltmore\n- img\n- text: Jan 28 —\n- button \"Raleigh\"\n- text: · shortest drive of all!\n- img\n- text: Jan 28 —\n- button \"Washington, DC\"\n- text: · go in winter — trust us\n- img\n- text: couples window — pick one of five ↓\n- heading \"February\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11\n- 'button \"February 12: Busch Gardens\"':\n  - img\n  - text: 12 anytime trip — Fun Cards\n- text: 13 14 15 16 17 18 19 20\n- 'button \"February 21: El Paso — Runner-Up Week\"':\n  - img\n  - text: 21 cheaper — but home 1:30am\n- text: 22 23 24 25 26 27 28\n- img\n- text: Feb 12 —\n- button \"Busch Gardens\"\n- text: · anytime trip — Fun Cards!\n- img\n- text: Feb 21 —\n- button \"El Paso — Runner-Up Week\"\n- text: · cheaper — but home 1:30am!\n- img\n- text: Busch Gardens Fun Cards run Feb 12 – Sep 6 — go anytime!\n- heading \"March\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 nothing pinned yet — dreaming of spring break…\n- heading \"April\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14\n- 'button \"April 15: 5 trips\"':\n  - img\n  - text: \"15\"\n- text: 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30\n- img\n- text: Apr 15 —\n- button \"Greenville\"\n- text: · our top couples pick!\n- img\n- text: Apr 15 —\n- button \"Charlotte\"\n- text: · city + spa weekend\n- img\n- text: Apr 15 —\n- button \"Asheville\"\n- text: · mountains & Biltmore\n- img\n- text: Apr 15 —\n- button \"Raleigh\"\n- text: · shortest drive of all!\n- img\n- text: Apr 15 —\n- button \"Washington, DC\"\n- text: · go in winter — trust us\n- img\n- text: couples spring window — pick one ↓\n- heading \"May\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 nothing pinned yet — dreaming\n- heading \"June\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 nothing pinned yet — dreaming of summer\n- heading \"July\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 nothing pinned yet — dreaming\n- heading \"August\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 nothing pinned yet — dreaming of one more beach day\n- heading \"September\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6\n- 'button \"September 7: 6 trips\"':\n  - img\n  - text: \"7\"\n- text: 8 9 10 11\n- 'button \"September 12: El Paso\"':\n  - img\n  - text: 12 in-law week, winning dates\n- text: 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30\n- img\n- text: Sep 7 —\n- button \"Jamaica — Ocean Coral Spring\"\n- text: · curry goat country!\n- img\n- text: Sep 7 —\n- button \"Jamaica — Royalton Blue Waters\"\n- text: · freshly rebuilt — our pick!\n- img\n- text: Sep 7 —\n- button \"Punta Cana\"\n- text: · proven AI value\n- img\n- text: Sep 7 —\n- button \"Bahamas — Atlantis Access\"\n- text: · sleep budget, play Atlantis!\n- img\n- text: Sep 7 —\n- button \"Grenada — True Blue Bay\"\n- text: · the spice island ♡\n- img\n- text: Sep 7 —\n- button \"Grenada — Coyaba Beach Resort\"\n- text: · AI + real Grenadian food\n- img\n- text: Sep 12 —\n- button \"El Paso\"\n- text: · in-law week, winning dates\n- img\n- text: Caribbean week — pick one island ↓\n- heading \"October\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 nothing pinned yet — dreaming of fall leaves\n- heading \"November\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 nothing pinned yet — dreaming of cozy weekends\n- heading \"December\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 nothing pinned yet — dreaming of Christmas lights\n- heading \"Every Trip, Pinned & Penned\" [level=2]\n- paragraph: Tap a card to open its page — hotel, room, cost, and things to do.\n- button \"Cinderella Castle at Magic Kingdom, Orlando Just-Us Family Vacation Disney World Jan 12–16, 2027 Disney's All-Star Movies Resort ~$3,095 est. total · Family of 4 Rosie & Ezra's big one!\":\n  - img \"Cinderella Castle at Magic Kingdom, Orlando\"\n  - text: Just-Us Family Vacation\n  - heading \"Disney World\" [level=3]\n  - text: Jan 12–16, 2027 Disney's All-Star Movies Resort ~$3,095 est. total · Family of 4 Rosie & Ezra's big one!\n- button \"San Antonio River Walk at dusk Family Visit — Julie's sister-in-law San Antonio Jan 17–24, 2027 Element by Marriott San Antonio Riverwalk $2,563 est. total · Family of 4 visiting Julie's family ♡ Fund starts late 2027\":\n  - img \"San Antonio River Walk at dusk\"\n  - text: Family Visit — Julie's sister-in-law\n  - heading \"San Antonio\" [level=3]\n  - text: Jan 17–24, 2027 Element by Marriott San Antonio Riverwalk $2,563 est. total · Family of 4 visiting Julie's family ♡\n  - img\n  - text: Fund starts late 2027\n- button \"La Jolla Cove coastline in San Diego, California Family Visit — Julie's aunt San Diego Jan 24–31, 2027 The DEXTRO Little Italy, BW Premier Collection $2,420 est. total · Family of 4 auntie time + ocean air\":\n  - img \"La Jolla Cove coastline in San Diego, California\"\n  - text: Family Visit — Julie's aunt\n  - heading \"San Diego\" [level=3]\n  - text: Jan 24–31, 2027 The DEXTRO Little Italy, BW Premier Collection $2,420 est. total · Family of 4 auntie time + ocean air\n- button \"Entrance portal of Universal Epic Universe, Orlando Just-Us Family Vacation Universal Orlando Late Jan 2027 Universal Terra Luna Resort ~$3,095 est. total · Family of 4 brand-new park energy!\":\n  - img \"Entrance portal of Universal Epic Universe, Orlando\"\n  - text: Just-Us Family Vacation\n  - heading \"Universal Orlando\" [level=3]\n  - text: Late Jan 2027 Universal Terra Luna Resort ~$3,095 est. total · Family of 4 brand-new park energy!\n- button \"Best Value Falls Park waterfall at dawn in downtown Greenville, South Carolina Couples Getaway — Elias + Julie Greenville Winter Jan 28–31 Hotel Hartness $776 / $851 est. total · Couples · 2 our top couples pick!\":\n  - text: Best Value\n  - img \"Falls Park waterfall at dawn in downtown Greenville, South Carolina\"\n  - text: Couples Getaway — Elias + Julie\n  - heading \"Greenville\" [level=3]\n  - text: Winter Jan 28–31 Hotel Hartness $776 / $851 est. total · Couples · 2 our top couples pick!\n- button \"Charlotte, North Carolina skyline at dusk Couples Getaway — Elias + Julie Charlotte Winter Jan 28–31 JW Marriott Charlotte $1,340 / $1,392 est. total · Couples · 2 city + spa weekend\":\n  - img \"Charlotte, North Carolina skyline at dusk\"\n  - text: Couples Getaway — Elias + Julie\n  - heading \"Charlotte\" [level=3]\n  - text: Winter Jan 28–31 JW Marriott Charlotte $1,340 / $1,392 est. total · Couples · 2 city + spa weekend\n- button \"Biltmore Estate in Asheville, North Carolina Couples Getaway — Elias + Julie Asheville Winter Jan 28–31 The Restoration Asheville $994 / $1,708 est. total · Couples · 2 mountains & Biltmore\":\n  - img \"Biltmore Estate in Asheville, North Carolina\"\n  - text: Couples Getaway — Elias + Julie\n  - heading \"Asheville\" [level=3]\n  - text: Winter Jan 28–31 The Restoration Asheville $994 / $1,708 est. total · Couples · 2 mountains & Biltmore\n- button \"Downtown Raleigh, North Carolina skyline at dusk Couples Getaway — Elias + Julie Raleigh Winter Jan 28–31 The Casso, Raleigh — Tribute Portfolio $934 / $1,177 est. total · Couples · 2 shortest drive of all!\":\n  - img \"Downtown Raleigh, North Carolina skyline at dusk\"\n  - text: Couples Getaway — Elias + Julie\n  - heading \"Raleigh\" [level=3]\n  - text: Winter Jan 28–31 The Casso, Raleigh — Tribute Portfolio $934 / $1,177 est. total · Couples · 2 shortest drive of all!\n- button \"The Wharf waterfront in Washington, DC at sunset Couples Getaway — Elias + Julie Washington, DC Winter Jan 28–31 Pendry Washington DC — The Wharf $1,402 / $2,895 est. total · Couples · 2 go in winter — trust us\":\n  - img \"The Wharf waterfront in Washington, DC at sunset\"\n  - text: Couples Getaway — Elias + Julie\n  - heading \"Washington, DC\" [level=3]\n  - text: Winter Jan 28–31 Pendry Washington DC — The Wharf $1,402 / $2,895 est. total · Couples · 2 go in winter — trust us\n- button \"Roller coasters above the trees at Busch Gardens Williamsburg Just-Us Family Vacation — Drive Trip Busch Gardens Flexible Spark by Hilton Williamsburg Historic Area ~$890 est. total · Family of 4 anytime trip — Fun Cards! Anytime — one good commission month\":\n  - img \"Roller coasters above the trees at Busch Gardens Williamsburg\"\n  - text: Just-Us Family Vacation — Drive Trip\n  - heading \"Busch Gardens\" [level=3]\n  - text: Flexible Spark by Hilton Williamsburg Historic Area ~$890 est. total · Family of 4 anytime trip — Fun Cards!\n  - img\n  - text: Anytime — one good commission month\n- button \"All-inclusive resorts on Montego Bay, Jamaica Caribbean — All-Inclusive Jamaica — Ocean Coral Spring Sep 7–11, 2027 Ocean Coral Spring — All Inclusive ~$3,580 est. total · Family of 4 curry goat country! The 2027 big trip — saving May–Aug\":\n  - img \"All-inclusive resorts on Montego Bay, Jamaica\"\n  - text: Caribbean — All-Inclusive\n  - heading \"Jamaica — Ocean Coral Spring\" [level=3]\n  - text: Sep 7–11, 2027 Ocean Coral Spring — All Inclusive ~$3,580 est. total · Family of 4 curry goat country!\n  - img\n  - text: The 2027 big trip — saving May–Aug\n- button \"Top Pick Resort coast near Falmouth, Jamaica Caribbean — All-Inclusive Jamaica — Royalton Blue Waters Sep 7–11, 2027 Royalton Blue Waters Montego Bay — All Inclusive ~$3,880 est. total · Family of 4 freshly rebuilt — our pick! The 2027 big trip — saving May–Aug\":\n  - text: Top Pick\n  - img \"Resort coast near Falmouth, Jamaica\"\n  - text: Caribbean — All-Inclusive\n  - heading \"Jamaica — Royalton Blue Waters\" [level=3]\n  - text: Sep 7–11, 2027 Royalton Blue Waters Montego Bay — All Inclusive ~$3,880 est. total · Family of 4 freshly rebuilt — our pick!\n  - img\n  - text: The 2027 big trip — saving May–Aug\n- button \"Bavaro Beach in Punta Cana, Dominican Republic Caribbean — All-Inclusive Punta Cana Sep 7–11, 2027 Sunscape Coco Punta Cana — All Inclusive ~$3,821 est. total · Family of 4 proven AI value\":\n  - img \"Bavaro Beach in Punta Cana, Dominican Republic\"\n  - text: Caribbean — All-Inclusive\n  - heading \"Punta Cana\" [level=3]\n  - text: Sep 7–11, 2027 Sunscape Coco Punta Cana — All Inclusive ~$3,821 est. total · Family of 4 proven AI value\n- button \"Atlantis resort on Paradise Island, Bahamas Caribbean — Not All-Inclusive Bahamas — Atlantis Access Sep 7–11, 2027 Comfort Suites Paradise Island ~$3,250 est. total · Family of 4 sleep budget, play Atlantis!\":\n  - img \"Atlantis resort on Paradise Island, Bahamas\"\n  - text: Caribbean — Not All-Inclusive\n  - heading \"Bahamas — Atlantis Access\" [level=3]\n  - text: Sep 7–11, 2027 Comfort Suites Paradise Island ~$3,250 est. total · Family of 4 sleep budget, play Atlantis!\n- button \"Grand Anse Beach, Grenada Caribbean — Spice Island · Not All-Inclusive Grenada — True Blue Bay Sep 7–11, 2027 True Blue Bay Boutique Resort ~$4,190 est. total · Family of 4 the spice island ♡\":\n  - img \"Grand Anse Beach, Grenada\"\n  - text: Caribbean — Spice Island · Not All-Inclusive\n  - heading \"Grenada — True Blue Bay\" [level=3]\n  - text: Sep 7–11, 2027 True Blue Bay Boutique Resort ~$4,190 est. total · Family of 4 the spice island ♡\n- button \"Grand Anse Beach, Grenada Caribbean — Spice Island · All-Inclusive Grenada — Coyaba Beach Resort Sep 7–11, 2027 Coyaba Beach Resort ~$4,790–$4,990 est. total · Family of 4 AI + real Grenadian food\":\n  - img \"Grand Anse Beach, Grenada\"\n  - text: Caribbean — Spice Island · All-Inclusive\n  - heading \"Grenada — Coyaba Beach Resort\" [level=3]\n  - text: Sep 7–11, 2027 Coyaba Beach Resort ~$4,790–$4,990 est. total · Family of 4 AI + real Grenadian food\n- button \"Franklin Mountains desert landscape, El Paso, Texas Family Visit — Julie's in-laws El Paso Sep 12–19, 2027 The Hotel at Sunland Park Casino, Ascend Collection $2,829 est. total · Family of 4 in-law week, winning dates September fork — Elias & Julie decide\":\n  - img \"Franklin Mountains desert landscape, El Paso, Texas\"\n  - text: Family Visit — Julie's in-laws\n  - heading \"El Paso\" [level=3]\n  - text: Sep 12–19, 2027 The Hotel at Sunland Park Casino, Ascend Collection $2,829 est. total · Family of 4 in-law week, winning dates\n  - img\n  - text: September fork — Elias & Julie decide\n- contentinfo:\n  - text: good plans, better days — same family, new stories, a wider world\n  - paragraph:\n    - button \"The Plan — how the trips get paid for, Amex first →\"\n  - paragraph: Dream board — prices are Dec 2026 research estimates, nothing booked yet. Totals are full-trip estimates including flights, hotel, parking & tickets where noted.",
+  "document_text": {
+    "path": "/home/hatch/workspace/ts-spaces/2027-vacation-calendar/audits/2026-12-17T20-41-19Z-226885527/document-text.txt",
+    "chars": 11997,
+    "truncated": false,
+    "visible_words": 1536
+  },
+  "audit_session_id": "d37f1338-1848-4aba-b096-101a7aa946b7",
+  "readiness": {
+    "desktop": {
+      "settled": true,
+      "settle_ms": 965,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    },
+    "mobile": {
+      "settled": true,
+      "settle_ms": 772,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    }
+  },
+  "color_scheme": {
+    "declared": "light dark",
+    "media_dependent": null,
+    "dark_frame": false
+  },
+  "mobile_ms": 4933.630091,
+  "cold_launch_ms": 2282.77559,
+  "desktop_ms": 6742.036532,
+  "quality_probes_telemetry": {
+    "probes_measured": true,
+    "probes_desktop_complete": true,
+    "probes_mobile_complete": true,
+    "probes_timed_out": false,
+    "probes_surfaced": false,
+    "probes_ms": 230,
+    "contrast_light_count": 5,
+    "contrast_dark_count": 5,
+    "mobile_small_text_count": 10,
+    "mobile_small_targets_count": 10,
+    "unnamed_controls_count": 0,
+    "unlabeled_inputs_count": 0,
+    "hidden_focus_outline_count": 0,
+    "broken_local_images_count": 0,
+    "narrow_column": false,
+    "width_utilization_pct": 82,
+    "wide_inputs_count": 0,
+    "raw_emoji_tofu_count": 0,
+    "clickable_non_semantic_count": 0,
+    "tablet_overflow_px": 0,
+    "landscape_overflow_px": 0,
+    "landscape_header_ratio_pct": 0,
+    "ui_alignment_leads_count": 0,
+    "blocking_defect_count": 30
+  },
+  "browser_launches": 1,
+  "audit_path": "shared-concurrent",
+  "diagnostics": {
+    "audit_path": "shared-concurrent",
+    "concurrent_ran": true,
+    "concurrent_desktop_retry": false,
+    "concurrent_mobile_retry": false,
+    "shared_launch_failed": false,
+    "nav_retries": 0,
+    "settle_retries": 0,
+    "mobile_overflow_px": 0,
+    "phone_bar": "scrolling_document"
+  }
+}
