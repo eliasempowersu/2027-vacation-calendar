@@ -71,6 +71,11 @@ h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif}
 .month-card.has-trips{border-color:var(--sage)}
 .month-card::before{content:"";position:absolute;top:-9px;left:50%;transform:translateX(-50%) rotate(-2deg);width:74px;height:20px;background:rgba(214,198,150,.55);border-radius:2px}
 .month-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px}
+.month-tally{font-family:'Caveat',cursive;font-size:1.08rem;font-weight:600;line-height:1.3;color:var(--brass);background:var(--brass-soft);border:1px dashed var(--brass);border-radius:10px;padding:7px 11px 8px;margin:2px 0 10px;transform:rotate(-.4deg)}
+.month-tally b{color:var(--sage-deep)}
+@media (prefers-color-scheme: dark){.month-tally b{color:#e8c491}}
+.month-tally.warn{color:#9a3426;border-color:#b4503f;background:rgba(180,80,63,.12)}
+body.tv .month-tally{font-size:1.25rem}
 .month-head h3{margin:0;font-size:1.55rem;font-weight:600}
 .month-head .yr{color:var(--ink-soft);font-size:.8rem;letter-spacing:.18em}
 .dow{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:.62rem;letter-spacing:.08em;color:var(--ink-soft);text-transform:uppercase;padding-bottom:4px;border-bottom:1px dashed var(--line)}
@@ -373,26 +378,26 @@ body.tv .trip-card img{height:100%}
       <div class="hero-top">
         <div class="hero-kicker">The David Family · Personal Archive · 2027</div>
         <h1>Our 2027 —<br><em>A Year of Journeys</em></h1>
-        <p class="hero-sub">One planner, twelve months, and every adventure we're dreaming about — pinned, penned, and priced. Tap any pin to open the trip.</p>
+        <p class="hero-sub">Re-planned around the vacation bucket — trips, a $125 date night every month, and every family movie night all draw from the same fund, tallied in pen at the top of each month. Tap any pin to open the trip.</p>
         <div class="hero-family">
           <span class="fam-pill">✈ Elias &amp; Julie</span>
           <span class="fam-pill">Rosie, 11</span>
           <span class="fam-pill">Ezra, 9</span>
           <span class="fam-pill">Home base: Forest, Virginia</span>
         </div>
-        <div class="hero-note hand">plan · pin · pack · go →</div>
-        <div class="hero-plan-row"><button class="plan-cta" data-plan="1">The Plan — how the trips get paid for →</button><span class="hero-fund" id="fundHeroNote" role="img" aria-label="Entertainment fund: $750 of $12,000 saved"><span>✎ $<span id="fundSavedHero">750</span> / $12,000 saved</span><span class="hero-fund-bar" aria-hidden="true"><span class="hero-fund-fill" id="fundFillHero" style="width:6.25%"></span></span></span></div>
+        <div class="hero-note hand">our year, month by month →</div>
+        <div class="hero-plan-row"><button class="plan-cta" data-plan="1">The Plan — how the trips get paid for →</button><span class="hero-fund" id="fundHeroNote" role="img" aria-label="Vacation bucket: $750 saved to start, grows about $984 a month"><span>✎ Vacation bucket: $<span id="fundSavedHero">750</span> to start · + ~$984/mo</span><span class="hero-fund-bar" aria-hidden="true"><span class="hero-fund-fill" id="fundFillHero" style="width:6.25%"></span></span></span></div>
       </div>
       <div class="hero-collage">
         <figure class="tall"><img src="assets/disney.jpg" alt="Cinderella Castle at Magic Kingdom, Orlando"><figcaption>the big one — Disney, Dec 5!</figcaption></figure>
-        <figure><img src="assets/jamaica.jpg" alt="All-inclusive resorts on the turquoise coast of Montego Bay, Jamaica"><figcaption>curry goat country ♡</figcaption></figure>
+        <figure><img src="assets/jamaica.jpg" alt="All-inclusive resorts on the turquoise coast of Montego Bay, Jamaica"><figcaption>dream board — curry goat country ♡</figcaption></figure>
         <figure><img src="assets/san-antonio.jpg" alt="San Antonio River Walk at dusk with colorful umbrellas"><figcaption>River Walk evenings</figcaption></figure>
       </div>
       <div class="stats">
-        <div class="stat"><b>21</b><span>Trip pages</span></div>
-        <div class="stat"><b>10</b><span>Months with trips</span></div>
-        <div class="stat"><b>4 + 2</b><span>Family · Couples</span></div>
-        <div class="stat"><b>$776–$4,990</b><span>Trip estimates</span></div>
+        <div class="stat"><b>5</b><span>Scheduled trips</span></div>
+        <div class="stat"><b>2</b><span>Vacation weeks</span></div>
+        <div class="stat"><b>12</b><span>Date nights · $125 ea</span></div>
+        <div class="stat"><b>~$763</b><span>Left at year-end</span></div>
       </div>
       <div class="legend" id="filters" role="group" aria-label="Filter trips">
         <button class="chipbtn active" data-filter="all">All trips</button>
@@ -419,6 +424,46 @@ body.tv .trip-card img{height:100%}
       <p>Tap a card to open its page — hotel, room, cost, and things to do.</p>
     </div>
     <div class="trip-grid" id="tripGrid"></div>
+
+    <div class="section-head">
+      <h2>Dream Board — Next in Line</h2>
+      <p>Researched, priced, and loved — but <b>not scheduled in 2027</b>. They come back when the bucket and a vacation week can carry them.</p>
+      <div class="hand">— not pinned on the calendar above —</div>
+    </div>
+    <div class="phase-grid" style="margin-top:18px">
+      <section class="phase-card">
+        <span class="phase-tag">Alternate · The One Family-Visit Slot</span>
+        <h3>San Diego</h3>
+        <div class="phase-amt">~$2,420–$2,644</div>
+        <p>One of three choices for the year&rsquo;s <b>single family-visit slot</b> (San Antonio holds it now). Its cheapest window is January — but in Jan 2027 the bucket can&rsquo;t pay for it, so if it&rsquo;s ever picked it waits for a January the fund covers.</p>
+        <span class="hand">alternate for the family-visit slot</span>
+        <p style="margin-top:10px"><button class="plan-open" data-open="san-diego">Open the San Diego page →</button></p>
+      </section>
+      <section class="phase-card">
+        <span class="phase-tag">Alternate · The One Family-Visit Slot</span>
+        <h3>El Paso</h3>
+        <div class="phase-amt">~$2,829 · Sep 12–19</div>
+        <p>The other alternate for the year&rsquo;s <b>single family-visit slot</b>. If San Antonio falls through, El Paso Sep 12–19 slides into the same vacation week at ~$2,829 — same slot, same week, not a second trip.</p>
+        <span class="hand">same week, same money</span>
+        <p style="margin-top:10px"><button class="plan-open" data-open="elpaso">Open the El Paso page →</button></p>
+      </section>
+      <section class="phase-card">
+        <span class="phase-tag">Alternate · The One Just-Us Big-Trip Slot</span>
+        <h3>Universal Orlando</h3>
+        <div class="phase-amt">~$3,059 · Early September</div>
+        <p>Not a second big trip — one of four choices for the year&rsquo;s <b>single just-us big-trip slot</b> (Disney holds it now, alongside a Caribbean all-inclusive and a US all-inclusive resort). Universal enters <b>only if Disney is dropped</b> — early September (~$3,059 Park-to-Park). September is peak hurricane season in Florida: refundable rates only.</p>
+        <span class="hand">the understudy, not a co-headliner</span>
+        <p style="margin-top:10px"><button class="plan-open" data-open="universal">Open the Universal page →</button></p>
+      </section>
+      <section class="phase-card">
+        <span class="phase-tag">The One Just-Us Big-Trip Slot · 7 Choices</span>
+        <h3>One slot, seven ways to spend it</h3>
+        <div class="phase-amt">Disney holds it — ~$4,100</div>
+        <p><b>Disney</b> ~$4,100 (current pick, Dec 5–9) · <b>Universal</b> ~$3,059 (early Sep) · <b>voco Sandpiper, FL</b> ~$3,000 (Dec 5–9, true all-inclusive) · <b>Rocking Horse Ranch, NY</b> ~$2,800 (Dec, drive — cold-weather trip) · <b>Woodloch, PA</b> ~$2,950 (Dec, drive) · <b>Ocean Coral Spring, Jamaica</b> ~$3,900 (Dec 5–9) · <b>Sunscape Coco, Punta Cana</b> ~$4,000 (Dec). Sandpiper and the Caribbean pair include all food; Disney/Universal are before food — Disney&rsquo;s true cost with park food is ~$4,400–$4,600.</p>
+        <span class="hand">one trip gets picked — the rest wait</span>
+        <p style="margin-top:10px"><button class="plan-open" data-open="jamaica-ocean">Ocean Coral Spring →</button> · <button class="plan-open" data-open="puntacana">Sunscape Coco →</button></p>
+      </section>
+    </div>
   </div>
 
   <!-- ================= DETAIL VIEW ================= -->
@@ -429,24 +474,47 @@ body.tv .trip-card img{height:100%}
     <button class="backlink" data-back="1">← Back to the calendar</button>
     <div class="section-head" style="margin-top:2px">
       <div class="hero-kicker">The David Family · The Money Page</div>
-      <h2>The Plan — the $12,000 entertainment year</h2>
-      <p class="plan-intro">The new rule: 10% of household income goes to fun — a $12,000 Vacation Travel, Concerts &amp; Movies budget for 2027. Trips, concert nights, and family movie nights all draw from the same fund, in cash.</p>
+      <h2>The Plan — the money behind the year</h2>
+      <p class="plan-intro">The vacation bucket starts at $750 and grows ~$984 a month (10% of household income). Everything fun draws from it — the trips, a $125 date night every month, and every family movie night at ~$75 — tallied by hand at the top of each month.</p>
       <p class="hand" style="font-size:1.3rem;color:var(--brass);margin:14px auto 0;max-width:660px;transform:rotate(-.6deg)">✎ planner note — the Amex is handled separately; it's not part of this fund.</p>
     </div>
 
     <section class="fund-box" aria-label="Entertainment fund tracker">
-      <span class="phase-tag">The Fund · Saved So Far</span>
-      <h3>In the bank now</h3>
+      <span class="phase-tag">Vacation Bucket · Saved So Far</span>
+      <h3>In the bucket now — $750 to start, + ~$984/mo</h3>
       <div class="fund-row">
-        <div class="fund-amt">$<span id="fundSavedBig">750</span> <small>of $12,000</small></div>
-        <label class="fund-edit">Saved so far&nbsp;$<input id="fundInput" type="number" inputmode="numeric" min="0" max="12000" step="5" value="750" aria-label="Saved so far, in dollars — tap to update"></label>
+        <div class="fund-amt">$<span id="fundSavedBig">750</span> <small>starting balance · Dec 2026</small></div>
+        <label class="fund-edit">Saved so far&nbsp;$<input id="fundInput" type="number" inputmode="numeric" min="0" max="12558" step="5" value="750" aria-label="Saved so far, in dollars — tap to update"></label>
       </div>
-      <div class="fund-bar" role="progressbar" aria-label="Entertainment fund progress" aria-valuemin="0" aria-valuemax="12000" aria-valuenow="750" id="fundBar"><div class="fund-fill" id="fundFill" style="width:6.25%"></div></div>
-      <div style="font-size:.88rem;color:var(--ink-soft)"><span id="fundPct">6%</span> of the $12,000 year is in the bank.</div>
+      <div class="fund-bar" role="progressbar" aria-label="Entertainment fund progress" aria-valuemin="0" aria-valuemax="12558" aria-valuenow="750" id="fundBar"><div class="fund-fill" id="fundFill" style="width:6.25%"></div></div>
+      <div style="font-size:.88rem;color:var(--ink-soft)"><span id="fundPct">6%</span> of the year&rsquo;s ~$12,558 in bucket savings ($750 + 12 × ~$984) is in the bank at the start. Total draws for the year: ~$11,795 (trips $9,470 + date nights $1,500 + movies $525 + concert $300), leaving ~$763 standing.</div>
       <div class="fund-stats">
-        <span class="fund-stat">Still to save for the full year: <b id="fundToGo">$11,250</b></span>
-        <span class="fund-stat">Still to save to cover the committed year (~$7,910): <b id="fundToCommitted">$7,160</b></span>
-        <span class="fund-stat">Doable today: <b id="fundDoable">24 board items</b></span>
+        <span class="fund-stat">Bucket growth: <b>~$984 / month</b></span>
+        <span class="fund-stat">Five scheduled trips total: <b>~$9,470</b></span>
+        <span class="fund-stat">Date nights: <b>12 × $125 = $1,500</b></span>
+        <span class="fund-stat">Family movies: <b>7 × ~$75 = ~$525</b></span>
+        <span class="fund-stat">Raleigh concert (Jun 9): <b>~$300 · 4 tickets</b></span>
+        <span class="fund-stat">Year-end balance after everything: <b>~$763</b></span>
+        <span class="fund-stat">Doable today at $750: <b id="fundDoable">board items under $750</b></span>
+      </div>
+      <div style="margin-top:16px;overflow:hidden">
+        <h4 style="margin:0 0 8px;font-family:'Cormorant Garamond',serif;font-size:1.3rem">The fund line — every month, every draw</h4>
+        <ul class="trim-list">
+          <li><span class="apin">●</span><span><b>Start — Dec 2026: $750</b> · then +$984 every month. Every month below also draws the <b>$125 date night</b>.</span></li>
+          <li><span class="apin">●</span><span><b>January: $750 → $615</b> · +$984 in · out $1,119 — Asheville $994 + date night $125.</span></li>
+          <li><span class="apin">●</span><span><b>February: $615 → $1,474</b> · +$984 in · out $125 — date night only. Rebuild month.</span></li>
+          <li><span class="apin">●</span><span><b>March: $1,474 → $2,258</b> · +$984 in · out $200 — date night $125 (Elias&rsquo;s birthday-getaway month) + Sonic the Hedgehog 4 $75.</span></li>
+          <li><span class="apin">●</span><span><b>April: $2,258 → $2,191</b> · +$984 in · out $1,051 — Greenville $851 + date night $125 + Adventures in Odyssey $75.</span></li>
+          <li><span class="apin">●</span><span><b>May: $2,191 → $2,150</b> · +$984 in · out $1,025 — Busch Gardens $900 (Julie&rsquo;s birthday weekend) + date night $125 (her birthday-getaway month).</span></li>
+          <li><span class="apin">●</span><span><b>June: $2,150 → $2,484</b> · +$984 in · out $650 — date night $125 + three family movies $225 (Dragon 2 · Spider-Verse · Shrek 5) + Forrest Frank + Phil Wickham concert ~$300 (4 tickets, Raleigh — June&rsquo;s family event).</span></li>
+          <li><span class="apin">●</span><span><b>July: $2,484 → $3,343</b> · +$984 in · out $125 — date night only (Skyline rooftop dinner). Man of Tomorrow is June&rsquo;s date-night movie night, riding inside June&rsquo;s $125.</span></li>
+          <li><span class="apin">●</span><span><b>August: $3,343 → $1,502</b> · +$984 in · out $2,825 — San Antonio family visit $2,625 + date night $125 + The Bluey Movie $75.</span></li>
+          <li><span class="apin">●</span><span><b>September: $1,502 → $2,361</b> · +$984 in · out $125 — date night only. Rebuild month.</span></li>
+          <li><span class="apin">●</span><span><b>October: $2,361 → $3,220</b> · +$984 in · out $125 — date night only. Rebuild month.</span></li>
+          <li><span class="apin">●</span><span><b>November: $3,220 → $4,004</b> · +$984 in · out $200 — date night $125 + Frozen III $75 (Thanksgiving week).</span></li>
+          <li><span class="apin">●</span><span><b>December: $4,004 → $763</b> · +$984 in · out $4,225 — Disney big trip $4,100 + date night $125 (the Avengers: Secret Wars movie night rides inside it).</span></li>
+          <li><span class="apin">●</span><span><b>Year ends: ~$763</b> · five trips, 12 date nights, 7 family movie nights and the Raleigh concert — all paid in full, nothing owed, and no month ever dips below zero (January&rsquo;s $615 is the thinnest floor).</span></li>
+        </ul>
       </div>
       <div class="fund-legend"><span class="gdot" style="margin-right:0"></span><span><b>Green dot = doable today</b> — the item's full cost fits inside what's saved. Dots on the cards and calendar update the moment the saved amount changes.</span></div>
     </section>
@@ -456,54 +524,54 @@ body.tv .trip-card img{height:100%}
       <h3>Two weeks off — everything else is a weekend</h3>
       <p>Elias gets <b>2 weeks of vacation</b> for 2027, and he works Monday–Saturday — so a full week away costs about <b>6 days off</b>, and the year holds roughly <b>12 days off</b> in total. Only <b>two full trips</b> may spend them. Everything else on the board fits inside a Saturday–Sunday weekend — heading out Friday night after work is fine, no time off needed.</p>
       <div class="vac-grid">
-        <div class="vac-slot"><small>Vacation Week 1 · Spoken for</small><b>San Antonio — Jan 17–24</b><span>The family week with Julie's sister-in-law · ~6 days off</span></div>
-        <div class="vac-slot"><small>Vacation Week 2 · The Big-Trip Slot</small><b>Disney — Dec 5–9</b><span>~4 days off (Mon–Thu) · or Universal, late Jan — 5 days off. One slot, one trip.</span></div>
+        <div class="vac-slot"><small>Vacation Week 1 · The One Family-Visit Trip</small><b>Family visit — Julie&rsquo;s family: San Antonio, Aug 29–Sep 5</b><span>Exactly ONE family-visit trip this year. Current pick: San Antonio (Julie&rsquo;s sister-in-law) · Sun–Sun · ~6 days off. The other choices for this same single slot: <b>San Diego</b> (Julie&rsquo;s aunt) or <b>El Paso</b> (the in-laws) — alternates only, not extra trips.</span></div>
+        <div class="vac-slot"><small>Vacation Week 2 · The One Just-Us Big Trip</small><b>Just us big trip: Disney — Dec 5–9</b><span>Exactly ONE big just-us trip this year, ~4 days off. Seven choices for this single slot: <b>Disney</b> (current pick, ~$4,100) · <b>Universal</b> (~$3,059, early Sep) · <b>voco Sandpiper, FL</b> (~$3,000, Dec 5–9, true all-inclusive) · <b>Rocking Horse Ranch, NY</b> (~$2,800, Dec drive trip) · <b>Woodloch, PA</b> (~$2,950, Dec drive trip) · <b>Ocean Coral Spring, Jamaica</b> (~$3,900, Dec 5–9) · <b>Sunscape Coco, Punta Cana</b> (~$4,000, Dec). One gets picked; the rest stay alternates. <b>Food note:</b> Sandpiper and both Caribbean resorts include all meals — Disney and Universal prices are <i>before</i> food (Disney&rsquo;s true cost with park food: ~$4,400–$4,600).</span></div>
         <div class="vac-slot"><small>The Rest of the Board</small><b>Weekends only</b><span>Couples getaways, birthday weekends, the anniversary, Busch Gardens — all Friday-night-to-Sunday, no days off.</span></div>
       </div>
-      <p style="margin-top:12px">The dream-board weeks — <b>El Paso</b> (Sep 12–19), <b>San Diego</b> (Jan 24–31), and the <b>Caribbean week</b> (Sep 7–11) — are full weeks too. Each is tagged on its card: <i>"Dream board — needs a vacation week (both are spoken for)."</i> One of them can only go if it swaps with San Antonio or the big trip.</p>
+      <p style="margin-top:12px"><b>How the two slots work:</b> the family-visit slot holds <b>one</b> trip — San Antonio is the pick, San Diego and El Paso are its alternates. The just-us slot holds <b>one</b> big trip — Disney is the pick, Universal, a Caribbean all-inclusive, and a US all-inclusive resort are its alternates. Nothing outside the two slots is a 2027 trip.</p>
     </div>
 
     <div class="timeline" aria-label="Plan timeline">
-      <span class="tl-step"><b>$12,000</b> · the year's entertainment budget</span><span class="tl-arrow">→</span>
-      <span class="tl-step"><b>~$5,330</b> · committed year</span><span class="tl-arrow">→</span>
-      <span class="tl-step"><b>~$6,670</b> · headroom for the dream board</span><span class="tl-arrow">→</span>
-      <span class="tl-step"><b>All year</b> · trips · concerts · movies</span>
+      <span class="tl-step"><b>$750</b> · bucket start</span><span class="tl-arrow">→</span>
+      <span class="tl-step"><b>+ ~$984/mo</b> · all year</span><span class="tl-arrow">→</span>
+      <span class="tl-step"><b>~$11,795</b> · trips + date nights + movies</span><span class="tl-arrow">→</span>
+      <span class="tl-step"><b>~$763</b> · left at year-end</span>
     </div>
 
     <div class="phase-grid">
       <section class="phase-card">
-        <span class="phase-tag">The Budget · The 10% Rule</span>
-        <h3>Vacation Travel, Concerts &amp; Movies</h3>
-        <div class="phase-amt">$12,000 for 2027</div>
-        <p>Ten percent of household income, set aside for fun — about $1,000 a month. One fund covers the whole entertainment picture: the trips, concert nights like the Raleigh stadium night, and family movie nights out with the kids.</p>
-        <span class="hand">one fund for all the fun</span>
+        <span class="phase-tag">The Bucket · The 10% Rule</span>
+        <h3>The Vacation Bucket</h3>
+        <div class="phase-amt">$750 start · + ~$984/mo</div>
+        <p>Ten percent of household income goes to the vacation bucket in Ally — $750 already there, then about $984 a month.</p>
+        <span class="hand">the tally, month by month</span>
       </section>
       <section class="phase-card">
-        <span class="phase-tag">Committed Year</span>
-        <h3>One Big Trip + Two Couples Getaways</h3>
-        <div class="phase-amt">~$5,330 of the $12,000</div>
-        <p><button class="plan-open" data-open="disney">Disney World at Christmas</button> (Dec 5–9, ~$4,100) is the big trip, and the couples pair — <button class="plan-open" data-open="couples-asheville">Asheville</button> in winter and <button class="plan-open" data-open="couples-greenville">Greenville</button> in spring — runs ~$1,230 together as 2-night weekends. That's the year, committed.</p>
-        <span class="hand">the year we promised ourselves</span>
+        <span class="phase-tag">Scheduled Year · Five Trips</span>
+        <h3>Two Weeks + Three Weekends</h3>
+        <div class="phase-amt">~$11,795 with date nights, movies &amp; the concert</div>
+        <p><button class="plan-open" data-open="couples-asheville">Asheville</button> Jan 28–31 ($994) · <button class="plan-open" data-open="couples-greenville">Greenville</button> Apr 15–18 ($851) · <button class="plan-open" data-open="busch">Busch Gardens</button> May 14–16 (~$900, Julie&rsquo;s birthday weekend) · <button class="plan-open" data-open="san-antonio">San Antonio</button> Aug 29–Sep 5 (~$2,625, Week 1) · <button class="plan-open" data-open="disney">Disney</button> Dec 5–9 (~$4,100, Week 2).</p>
+        <span class="hand">five trips, every one paid for</span>
       </section>
       <section class="phase-card">
-        <span class="phase-tag">Headroom</span>
-        <h3>~$6,670 Still Open</h3>
-        <div class="phase-amt">~$6,670 of dream-board room</div>
-        <p>What's left after the committed year is dream-board money: <button class="plan-open" data-open="jamaica-ocean">Jamaica</button> in September (~$3,580), the <button class="plan-open" data-open="forrest-frank">Forrest Frank + Phil Wickham</button> concert night in Raleigh, <button class="plan-open" data-open="busch">Busch Gardens</button> anytime (~$890), and movie nights with the kids — all drawn from the same fund.</p>
-        <span class="hand">room to say yes ♡</span>
+        <span class="phase-tag">Year-End</span>
+        <h3>~$763 Left Standing</h3>
+        <div class="phase-amt">~$763 at Dec 31</div>
+        <p>After all five trips, all 12 date nights ($1,500), all 7 family movie nights ($525) and the Raleigh concert ($300), the bucket still holds ~$763 — a head start on 2028, not a balance owed. No month dips below zero along the way.</p>
+        <span class="hand">finish the year ahead ♡</span>
       </section>
     </div>
 
     <div class="plan-wide">
-      <span class="phase-tag">The Headroom · ~$6,670</span>
-      <h3>Where the rest of the $12,000 can go</h3>
-      <p>The committed year leaves about $6,670 of the fund open. Nothing here is booked — it's the menu the headroom can cover, one pick at a time:</p>
+      <span class="phase-tag">Dream Board · Not Scheduled in 2027</span>
+      <h3>Next in line — not on the 2027 calendar</h3>
+      <p>These are researched and priced, but they are <b>not scheduled in 2027</b> — the bucket and the two vacation weeks cannot carry them this year. Nothing here is booked:</p>
       <ul class="trim-list">
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Jamaica in September</b> — <button class="plan-open" data-open="jamaica-ocean">Sep 7–11</button> (~$3,580), the big dream-board trip, fits the headroom on its own.</span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Concert night</b> — <button class="plan-open" data-open="forrest-frank">Forrest Frank + Phil Wickham</button>, Tue Jun 9 at Carter-Finley Stadium, Raleigh. Tickets to be priced.</span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Busch Gardens</b> — <button class="plan-open" data-open="busch">Williamsburg</button> runs ~$890 with Fun Cards. Anytime the family wants it.</span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Movies</b> — family movie nights with the kids, drawn from the same fund. About <b>$70 for the family</b> per trip (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited — prices are estimates). The 2027 slate, pinned on the calendar: Mar 19 — Sonic the Hedgehog 4 · Apr 9 — Adventures in Odyssey: The Movie · Jun 11 — How to Train Your Dragon 2 · Jun 18 — Spider-Man: Beyond the Spider-Verse · Jun 30 — Shrek 5 · Aug 6 — The Bluey Movie · Nov 24 — Frozen III (Thanksgiving week).<br><span style="font-size:.85rem;color:var(--ink-soft)">Studio release dates checked Dec 2026 — dates can move.</span></span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Date Nights</b> — one restaurant date night a month for Elias + Julie, on the Saturday of the third weekend (if that weekend is busy, it slides to the following Friday night), at a different nice Lynchburg spot each time, dinner for two <b>under $100</b>: The Dahlia (Jan) · Isabella's Italian Trattoria (Feb) · Waterstone Pizza (Apr) · Truss Restaurant (Jun) · Skyline, The Virginian rooftop (Jul) · The Crown's Ember (Aug) · El Jefe Taqueria (Sep) · The Neighbors Place (Oct) · Dish (Nov) · Bootleggers (Dec). In March and May there is no restaurant night — the birthday getaways are those months' date nights. RA Bistro and Bentley's on Bedford stay on the list as alternates. Plus two movie date nights at about <b>$45 each</b> (1 ticket + $30 concessions; Julie's ticket is free with Regal Unlimited — prices are estimates): Jul 9 — Man of Tomorrow · Dec 17 — Avengers: Secret Wars.<br><span style="font-size:.85rem;color:var(--ink-soft)">Pen note: William &amp; Henry and Shoemakers were left out of the restaurant rotation — two steakhouse dinners there typically run over $100. Studio release dates checked Dec 2026 — dates can move.</span></span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>San Diego — alternate for the one family-visit slot.</b> <button class="plan-open" data-open="san-diego">San Diego</button> (~$2,420–$2,644) — one of three choices for the single family-visit trip (San Antonio holds the slot). Its cheap window is January, which the 2027 bucket can&rsquo;t pay for.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Concert night — June&rsquo;s family event.</b> <button class="plan-open" data-open="forrest-frank">Forrest Frank + Phil Wickham</button>, Tue Jun 9 at Carter-Finley Stadium, Raleigh — a family concert outing at a <b>~$300 planning figure (4 tickets)</b>, drawn from the bucket in June alongside that month&rsquo;s $125 date night and three June movies.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>El Paso — alternate for the one family-visit slot.</b> <button class="plan-open" data-open="elpaso">El Paso</button> Sep 12–19 (~$2,829) slides into the same slot if San Antonio changes. <b>The just-us big-trip slot — seven choices, one trip.</b> Disney holds it (~$4,100). Alternates: <button class="plan-open" data-open="universal">Universal</button> early Sep (~$3,059) · voco Sandpiper FL (~$3,000, Dec 5–9, meals included) · Rocking Horse Ranch NY (~$2,800, Dec drive) · Woodloch PA (~$2,950, Dec drive) · <button class="plan-open" data-open="jamaica-ocean">Ocean Coral Spring, Jamaica</button> (~$3,900, Dec 5–9, meals included) · <button class="plan-open" data-open="puntacana">Sunscape Coco, Punta Cana</button> (~$4,000, Dec, meals included). Disney/Universal prices are before food — Disney&rsquo;s true cost is ~$4,400–$4,600.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Movies — we&rsquo;re watching every one.</b> A standing family activity: every movie on the list gets a family outing in its release month at <b>~$75 per outing</b> (family of 4; real Regal nights run $54–$95; Julie&rsquo;s ticket is free with Regal Unlimited). <b>7 movies × ~$75 = ~$525</b>, drawn from the bucket and shown in each month&rsquo;s tally. The 2027 slate, pinned on the calendar: Mar 19 — Sonic the Hedgehog 4 · Apr 9 — Adventures in Odyssey: The Movie · Jun 11 — How to Train Your Dragon 2 · Jun 18 — Spider-Man: Beyond the Spider-Verse · Jun 30 — Shrek 5 · Aug 6 — The Bluey Movie · Nov 24 — Frozen III (Thanksgiving week).<br><span style="font-size:.85rem;color:var(--ink-soft)">Studio release dates checked Dec 2026 — dates can move.</span></span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Date Nights — every month, $125.</b> One date night a month for Elias + Julie at a <b>$125 budget</b> — <b>12 × $125 = $1,500 for the year</b>, drawn from the bucket and shown in each month&rsquo;s tally. On the Saturday of the third weekend (sliding to the following Friday night if that weekend is busy), at a different nice Lynchburg spot each time: The Dahlia (Jan) · Isabella's Italian Trattoria (Feb) · Waterstone Pizza (Apr) · Truss Restaurant (Jun) · Skyline, The Virginian rooftop (Jul) · The Crown's Ember (Aug) · El Jefe Taqueria (Sep) · The Neighbors Place (Oct) · Dish (Nov) · Bootleggers (Dec). In March and May the birthday getaways <b>are</b> those months&rsquo; date nights — still counted at $125 in the tally. RA Bistro and Bentley's on Bedford stay on the list as alternates. Two months the date night is a movie night, riding inside the same $125 (Julie&rsquo;s ticket is free with Regal Unlimited): Jul 9 — Man of Tomorrow · Dec 17 — Avengers: Secret Wars.<br><span style="font-size:.85rem;color:var(--ink-soft)">Pen note: William &amp; Henry and Shoemakers were left out of the restaurant rotation — two steakhouse dinners there typically run over $100. Studio release dates checked Dec 2026 — dates can move.</span></span></li>
       </ul>
     </div>
 
@@ -512,34 +580,35 @@ body.tv .trip-card img{height:100%}
       <h3>What the nights out cost in 2027</h3>
       <p>Julie has <b>Regal Unlimited</b>, so her ticket is free every time. All prices below are estimates.</p>
       <ul class="trim-list">
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Restaurant date nights — up to $1,000 for the year.</b> On the Saturday of the third weekend each month — sliding to the following Friday night if that weekend is busy — at a different nice Lynchburg restaurant each time, dinner for two under $100: <b>10 date nights × up to $100 = up to $1,000</b>. March and May have no restaurant night — the birthday getaways are those months' date nights, so the year still holds 12 date nights in all. The rotation: The Dahlia, Isabella's Italian Trattoria, Waterstone Pizza, Truss Restaurant, Skyline (The Virginian rooftop), The Crown's Ember, El Jefe Taqueria, The Neighbors Place, Dish, and Bootleggers. RA Bistro and Bentley's on Bedford stay on the list as alternates. William &amp; Henry and Shoemakers were left out — two steakhouse dinners there typically run over $100.</span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Family movies (Movies category) — about $70 each.</b> Tickets for 3 of us: Elias adult ~$15 + Rosie child ~$12 + Ezra child ~$12 = ~$39, plus $30 in concessions = about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited). <b>7 family movies × ~$70 = ~$490</b> for the year: Sonic the Hedgehog 4, Adventures in Odyssey: The Movie, How to Train Your Dragon 2, Spider-Man: Beyond the Spider-Verse, Shrek 5, The Bluey Movie, and Frozen III.</span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Date nights (Date Nights category) — about $45 each.</b> Just Elias + Julie: 1 adult ticket ~$15 (Julie's ticket is free with Regal Unlimited) + $30 in concessions = about $45 per date night. <b>2 date nights × ~$45 = ~$90</b> for the year: Man of Tomorrow (Jul 9) and Avengers: Secret Wars (Dec 17).</span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>All 2027 movies together: about $580</b> (~$490 + ~$90) — drawn from the $12,000 Vacation Travel, Concerts &amp; Movies budget.</span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Birthday getaways — $1,000 for the year.</b> Elias's birthday (Thu Mar 25) and Julie's birthday (Sat May 15) each become a <b>$500 birthday getaway</b> — just the two of them, in the Couples category, and each one <b>is that month's date night</b> (March and May have no separate restaurant night). Julie's is the <b>for KING + COUNTRY weekend in Wilmington</b>: Fri May 7 – Sun May 9, built around the concert at Live Oak Bank Pavilion on Sun May 9 — the weekend before her birthday. Tickets are announced but not yet on sale. Aiming for Wilmington for now — Julie may want something different when it gets closer. <b>2 × $500 = $1,000</b>.</span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Committed trips — ~$5,330.</b> Disney World at Christmas (~$4,100) plus the Asheville winter + Greenville spring couples pair (~$1,230 as 2-night weekends), as above.</span></li>
-        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>The running total against the $12,000 budget:</b> committed trips ~$5,330 + restaurant date nights up to $1,000 + birthday getaways $1,000 + family movies ~$490 + movie date nights ~$90 = <b>~$7,910 of $12,000</b> — about <b>$4,090 of headroom left</b> for the dream board (Jamaica, the Raleigh concert night, Busch Gardens), with the <b>anniversary weekend (Jul 30 – Aug 1) still to price</b> once a city is picked from the couples list.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Date nights — $125 every month, $1,500 for the year.</b> On the Saturday of the third weekend each month — sliding to the following Friday night if that weekend is busy — at a different nice Lynchburg restaurant each time, on a <b>$125 budget</b>: <b>12 date nights × $125 = $1,500</b>, drawn from the bucket monthly. March and May&rsquo;s date nights are the birthday getaways — counted at the same $125 line in those months&rsquo; tallies. The rotation: The Dahlia, Isabella's Italian Trattoria, Waterstone Pizza, Truss Restaurant, Skyline (The Virginian rooftop), The Crown's Ember, El Jefe Taqueria, The Neighbors Place, Dish, and Bootleggers. RA Bistro and Bentley's on Bedford stay on the list as alternates. William &amp; Henry and Shoemakers were left out of the rotation when the budget was $100; at $125 they&rsquo;re still tight for two steakhouse dinners, so they stay alternates.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Family movies (Movies category) — about $75 each, and we&rsquo;re watching every one.</b> A standing family activity, priced from real Regal nights of $54–$95 for the family of 4 (Julie&rsquo;s ticket is free with Regal Unlimited). <b>7 family movies × ~$75 = ~$525</b> for the year, drawn from the bucket in each release month: Sonic the Hedgehog 4, Adventures in Odyssey: The Movie, How to Train Your Dragon 2, Spider-Man: Beyond the Spider-Verse, Shrek 5, The Bluey Movie, and Frozen III.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Movie date nights — inside the $125.</b> In July and December the monthly date night is a movie night for Elias + Julie — Man of Tomorrow (Jul 9) and Avengers: Secret Wars (Dec 17) — and it rides inside that month&rsquo;s $125 date-night budget, not on top of it.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>All 2027 family movies together: ~$525</b> (7 × ~$75) — drawn from the bucket, month by month, in the tallies.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Birthday getaways.</b> Elias's birthday (Thu Mar 25) and Julie's birthday (Sat May 15) each get a <b>$500 birthday getaway</b> — just the two of them, in the Couples category — and each one <b>is that month's date night</b>: in the bucket tally, March and May draw the standard $125 date-night line for them (March and May have no separate restaurant night). Julie's is the <b>for KING + COUNTRY weekend in Wilmington</b>: Fri May 7 – Sun May 9, built around the concert at Live Oak Bank Pavilion on Sun May 9 — the weekend before her birthday. Tickets are announced but not yet on sale. Aiming for Wilmington for now — Julie may want something different when it gets closer. <b>2 × $500 = $1,000</b>.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Scheduled vacation trips — ~$9,470.</b> Asheville $994 + Busch Gardens ~$900 + Greenville $851 + San Antonio ~$2,625 + Disney ~$4,100, per the fund line above — all drawn from the same bucket as the date nights and movies.</span></li>
+        <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>The bucket total, all-in:</b> trips ~$9,470 + date nights $1,500 + family movies ~$525 + the Raleigh concert ~$300 = <b>~$11,795 drawn</b> against $750 + 12 × ~$984 = ~$12,558 saved across the year = <b>~$763 left at year-end</b>. Every month stays positive — January&rsquo;s $615 is the thinnest floor.</span></li>
       </ul>
     </div>
 
     <div class="fork-box">
-      <span class="phase-tag">The Big Trip · Committed</span>
-      <h3>Disney at Christmas is the big one</h3>
-      <p><button class="plan-open" data-open="disney">Disney World at Christmas</button> (Dec 5–9, 2027, ~$4,100) is the committed big trip inside the $12,000. <button class="plan-open" data-open="universal">Universal Orlando</button> stays on the board as the alternate finalist — if the family swaps, it takes the same big-trip slot, not a second one on top of it.</p>
-      <span class="hand">✎ one big trip — Disney's the pick, Universal's the understudy</span>
+      <span class="phase-tag">The One Just-Us Big Trip · Week 2</span>
+      <h3>One big trip, seven choices — Disney holds the slot</h3>
+      <p><button class="plan-open" data-open="disney">Disney World at Christmas</button> (Dec 5–9, 2027, ~$4,100) is the current pick for the year&rsquo;s single just-us big trip — by December the bucket covers it in full, even after every date night, movie and the concert. The other six choices for the same slot: <button class="plan-open" data-open="universal">Universal Orlando</button> (early September, ~$3,059) · <b>voco Sandpiper All-Inclusive, Port St. Lucie FL</b> (~$3,000, Dec 5–9 — the former Club Med, now IHG&rsquo;s first US all-inclusive; all meals included) · <b>Rocking Horse Ranch, Highland NY</b> (~$2,800, December drive trip — all meals, horseback riding and the indoor waterpark; a cold-weather trip) · <b>Woodloch, Hawley PA</b> (~$2,950, December drive trip — 3-meal plan, 30+ activities daily) · <button class="plan-open" data-open="jamaica-ocean">Ocean Coral Spring, Jamaica</button> (~$3,900, Dec 5–9, all-inclusive, dry season) · <button class="plan-open" data-open="puntacana">Sunscape Coco, Punta Cana</button> (~$4,000, December, all-inclusive). One trip gets taken; the rest stay alternates.</p>
+      <p style="margin-top:10px"><b>The food note:</b> Sandpiper and the two Caribbean resorts include every meal in their price. Disney and Universal do not — Disney&rsquo;s $4,100 is before food, so its true cost with park food runs <b>~$4,400–$4,600</b> (Universal&rsquo;s true cost ~$3,400–$3,550). On a true-cost basis, Sandpiper is the value pick and Ocean Coral Spring still lands under Disney.</p>
+      <span class="hand">✎ one big trip — Disney's the pick, six understudies wait</span>
     </div>
 
     <div class="fork-box">
-      <span class="phase-tag">Planner Note · September</span>
-      <h3>September: Jamaica fits the headroom</h3>
-      <p><button class="plan-open" data-open="jamaica-ocean">Jamaica</button> (Sep 7–11, ~$3,580) fits inside the ~$6,670 headroom with room to spare for concert and movie nights. <button class="plan-open" data-open="elpaso">El Paso</button> (Sep 12–19, ~$2,829) is September's other dream — both together would run past the headroom, so at this budget September is a pick-one.</p>
-      <span class="hand">✎ headroom covers one September trip — pick the pin</span>
+      <span class="phase-tag">Planner Note · Why San Antonio Moved</span>
+      <h3>January was the borrowing trap</h3>
+      <p><button class="plan-open" data-open="san-antonio">San Antonio</button> in January cost $2,563 but the bucket held only $1,734 — that gap is borrowing. Moved to Aug 29–Sep 5 it costs ~$2,625 (same $1,474 airfare, August is the city&rsquo;s cheapest hotel month) and August's bucket covers it in full (see that month's tally). Honest trade-off: late-August San Antonio averages ~97°F.</p>
+      <span class="hand">✎ $60 more, paid in full — instead of $829 borrowed</span>
     </div>
 
     <div class="plan-wide">
       <span class="phase-tag">The Math</span>
-      <h3>Where the $12,000 comes from</h3>
-      <p>It's the 10% line in the household rule — about $1,000 of every ~$10,000 month, set aside for this fund before anything else spends it. The small trims below are what make the whole budget breathe:</p>
+      <h3>Where the ~$984 a month comes from</h3>
+      <p>It's the 10% vacation line in the household rule — 10% of every check into the Ally Vacation bucket, about $984 a month on household income, set aside before anything else spends it.</p>
       <ul class="trim-list">
         <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>T-Mobile</b> runs ~$328/mo — a plan review could free ~$100.</span></li>
         <li><span class="apin"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s-7-6.1-7-11.5A7 7 0 0 1 19 10.5C19 15.9 12 22 12 22z" fill="#b4503f" stroke="#8f3a2c" stroke-width="1"/><circle cx="12" cy="10.5" r="2.6" fill="#fdfbf4"/></svg></span><span><b>Food &amp; drink</b> runs ~$1,540/mo — trimming $200 still eats well.</span></li>
@@ -551,8 +620,8 @@ body.tv .trip-card img{height:100%}
 
     <div class="slow-box">
       <span class="hand">pen note — the order of things</span>
-      <h3>Committed first, headroom second</h3>
-      <p>The committed year (~$5,330) is what the fund guarantees. Everything in the headroom — Jamaica, the Raleigh concert night, Busch Gardens, movie nights — is the gravy: if a month runs tight, headroom picks slide, never the committed trips, and nothing goes on a card.</p>
+      <h3>Scheduled first</h3>
+      <p>The five scheduled trips (~$9,470), 12 date nights ($1,500), 7 family movie nights (~$525) and the Raleigh concert (~$300) are what the bucket guarantees, in the order the money arrives — ~$11,795 in all, ending the year ~$763 ahead. Slot alternates wait for a swap or 2028.</p>
     </div>
 
     <button class="backlink" data-back="1">← Back to the calendar</button>
@@ -561,7 +630,7 @@ body.tv .trip-card img{height:100%}
   <footer>
     <div class="hand">good plans, better days — same family, new stories, a wider world</div>
     <p><button class="footlink" data-plan="1">The Plan — how the trips get paid for →</button></p>
-    <p>Dream board — prices are Dec 2026 research estimates, nothing booked yet.<br>Totals are full-trip estimates including flights, hotel, parking &amp; tickets where noted.</p>
+    <p>Prices are Dec 2026 research estimates, nothing booked yet.<br>Totals are full-trip estimates including flights, hotel, parking &amp; tickets where noted.</p>
   </footer>
 </div>
 
@@ -585,25 +654,25 @@ function birthdaysInMonth(m){ var out=[]; for(var i=0;i<BIRTHDAYS.length;i++) if
 var FILM_SVG = '<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="rgba(122,139,111,0.16)" stroke="#7a8b6f" stroke-width="1.6"/><path d="M7.5 5v14M16.5 5v14M3 9.2h4.5M3 14.8h4.5M16.5 9.2H21M16.5 14.8H21" stroke="#7a8b6f" stroke-width="1.3"/></svg>';
 var HEART_SM_SVG = '<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 20.5C6.2 16.6 3.5 13.2 3.5 9.6 3.5 6.9 5.5 5 8 5c1.6 0 3.1.8 4 2.1C12.9 5.8 14.4 5 16 5c2.5 0 4.5 1.9 4.5 4.6 0 3.6-2.7 7-8.5 10.9z" fill="rgba(180,80,63,0.18)" stroke="#b4503f" stroke-width="1.6" stroke-linejoin="round"/></svg>';
 var MOVIES=[
-  {m:2,d:19,title:"Sonic the Hedgehog 4",short:"Sonic 4",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$70",costNote:"about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate"},
-  {m:3,d:9,title:"Adventures in Odyssey: The Movie",short:"Odyssey",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$70",costNote:"about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate"},
-  {m:5,d:11,title:"How to Train Your Dragon 2",short:"Dragon 2",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$70",costNote:"about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate"},
-  {m:5,d:18,title:"Spider-Man: Beyond the Spider-Verse",short:"Spider-Verse",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$70",costNote:"about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate"},
-  {m:5,d:30,title:"Shrek 5",short:"Shrek 5",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$70",costNote:"about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate"},
-  {m:6,d:9,title:"Man of Tomorrow",short:"Man of Tomorrow",cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"~$45",costNote:"about $45 per date night (1 ticket + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate"},
-  {m:7,d:6,title:"The Bluey Movie",short:"Bluey",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$70",costNote:"about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate"},
-  {m:10,d:24,title:"Frozen III",short:"Frozen III",note:"(Thanksgiving week)",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$70",costNote:"about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate"},
-  {m:11,d:17,title:"Avengers: Secret Wars",short:"Secret Wars",cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"~$45",costNote:"about $45 per date night (1 ticket + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate"},
-  {m:0,d:16,title:"The Dahlia",short:"The Dahlia",dinner:true,flag:"Night before San Antonio — early and local.",cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:1,d:20,title:"Isabella's Italian Trattoria",short:"Isabella's",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:3,d:17,title:"Waterstone Pizza",short:"Waterstone",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:5,d:19,title:"Truss Restaurant",short:"Truss",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:6,d:17,title:"Skyline (The Virginian rooftop)",short:"Skyline",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:7,d:21,title:"The Crown's Ember",short:"Crown's Ember",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:8,d:18,title:"El Jefe Taqueria",short:"El Jefe",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:9,d:16,title:"The Neighbors Place",short:"Neighbors Place",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:10,d:20,title:"Dish",short:"Dish",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"},
-  {m:11,d:18,title:"Bootleggers",short:"Bootleggers",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"Under $100",costNote:"dinner for two under $100 — monthly date-night budget"}
+  {m:2,d:19,title:"Sonic the Hedgehog 4",short:"Sonic 4",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$75",costNote:"about $75 for the family of 4 — a family movie outing, drawn from the bucket (real Regal nights run $54–$95; Julie's ticket is free with Regal Unlimited) — estimate"},
+  {m:3,d:9,title:"Adventures in Odyssey: The Movie",short:"Odyssey",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$75",costNote:"about $75 for the family of 4 — a family movie outing, drawn from the bucket (real Regal nights run $54–$95; Julie's ticket is free with Regal Unlimited) — estimate"},
+  {m:5,d:11,title:"How to Train Your Dragon 2",short:"Dragon 2",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$75",costNote:"about $75 for the family of 4 — a family movie outing, drawn from the bucket (real Regal nights run $54–$95; Julie's ticket is free with Regal Unlimited) — estimate"},
+  {m:5,d:18,title:"Spider-Man: Beyond the Spider-Verse",short:"Spider-Verse",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$75",costNote:"about $75 for the family of 4 — a family movie outing, drawn from the bucket (real Regal nights run $54–$95; Julie's ticket is free with Regal Unlimited) — estimate"},
+  {m:5,d:30,title:"Shrek 5",short:"Shrek 5",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$75",costNote:"about $75 for the family of 4 — a family movie outing, drawn from the bucket (real Regal nights run $54–$95; Julie's ticket is free with Regal Unlimited) — estimate"},
+  {m:6,d:9,title:"Man of Tomorrow",short:"Man of Tomorrow",cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"$125",costNote:"this month's date night — $125 budget, drawn from the bucket (movie night for two; Julie's ticket is free with Regal Unlimited)"},
+  {m:7,d:6,title:"The Bluey Movie",short:"Bluey",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$75",costNote:"about $75 for the family of 4 — a family movie outing, drawn from the bucket (real Regal nights run $54–$95; Julie's ticket is free with Regal Unlimited) — estimate"},
+  {m:10,d:24,title:"Frozen III",short:"Frozen III",note:"(Thanksgiving week)",cat:"movies",catLabel:"Movies — Family Movie Night",cost:"~$75",costNote:"about $75 for the family of 4 — a family movie outing, drawn from the bucket (real Regal nights run $54–$95; Julie's ticket is free with Regal Unlimited) — estimate"},
+  {m:11,d:17,title:"Avengers: Secret Wars",short:"Secret Wars",cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"$125",costNote:"this month's date night — $125 budget, drawn from the bucket (movie night for two; Julie's ticket is free with Regal Unlimited)"},
+  {m:0,d:16,title:"The Dahlia",short:"The Dahlia",dinner:true,flag:"January date night — early and local.",cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"$125",costNote:"dinner for two — $125 monthly date-night budget, drawn from the bucket"},
+  {m:1,d:20,title:"Isabella's Italian Trattoria",short:"Isabella's",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"$125",costNote:"dinner for two — $125 monthly date-night budget, drawn from the bucket"},
+  {m:3,d:17,title:"Waterstone Pizza",short:"Waterstone",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"$125",costNote:"dinner for two — $125 monthly date-night budget, drawn from the bucket"},
+  {m:5,d:19,title:"Truss Restaurant",short:"Truss",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"$125",costNote:"dinner for two — $125 monthly date-night budget, drawn from the bucket"},
+  {m:6,d:17,title:"Skyline (The Virginian rooftop)",short:"Skyline",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"$125",costNote:"dinner for two — $125 monthly date-night budget, drawn from the bucket"},
+  {m:7,d:21,title:"The Crown's Ember",short:"Crown's Ember",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"$125",costNote:"dinner for two — $125 monthly date-night budget, drawn from the bucket"},
+  {m:8,d:18,title:"El Jefe Taqueria",short:"El Jefe",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"$125",costNote:"dinner for two — $125 monthly date-night budget, drawn from the bucket"},
+  {m:9,d:16,title:"The Neighbors Place",short:"Neighbors Place",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"$125",costNote:"dinner for two — $125 monthly date-night budget, drawn from the bucket"},
+  {m:10,d:20,title:"Dish",short:"Dish",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"$125",costNote:"dinner for two — $125 monthly date-night budget, drawn from the bucket"},
+  {m:11,d:18,title:"Bootleggers",short:"Bootleggers",dinner:true,cat:"date-nights",catLabel:"Date Nights — Elias + Julie",cost:"$125",costNote:"dinner for two — $125 monthly date-night budget, drawn from the bucket"}
 ];
 var POSTERS={
   "Sonic the Hedgehog 4":"assets/posters/poster-sonic4.jpg",
@@ -631,31 +700,31 @@ var DN_PHOTOS={
   "Bootleggers":"assets/food/dn-bootleggers.jpg"
 };
 var VTAGS={
-  "san-antonio":{full:"Vacation Week 1",short:"Vacation Week 1",cls:"vac"},
-  "disney":{full:"Vacation Week 2",short:"Vacation Week 2",cls:"vac"},
-  "universal":{full:"Vacation Week 2 · alternate for the slot",short:"Vacation Week 2 alt",cls:"vac"},
-  "couples-greenville":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
-  "couples-charlotte":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
-  "couples-asheville":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
-  "couples-raleigh":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
-  "couples-dc":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
+  "san-antonio":{full:"Vacation Week 1 · The One Family-Visit Trip · Scheduled",short:"the family-visit trip",cls:"vac"},
+  "disney":{full:"Vacation Week 2 · The One Just-Us Big Trip · Scheduled",short:"the just-us big trip",cls:"vac"},
+  "universal":{full:"Alternate for the one just-us big-trip slot — not scheduled in 2027",short:"big-trip alternate",cls:"warn"},
+  "couples-greenville":{full:"Weekend — no time off · Scheduled",short:"weekend — scheduled",cls:"wknd"},
+  "couples-asheville":{full:"Weekend — no time off · Scheduled",short:"weekend — scheduled",cls:"wknd"},
+  "busch":{full:"Weekend — no time off · Julie's Birthday Weekend · Scheduled",short:"Julie's birthday weekend",cls:"wknd"},
+  "couples-charlotte":{full:"Dream board — not scheduled in 2027",short:"dream board — not scheduled",cls:"warn"},
+  "couples-raleigh":{full:"Dream board — not scheduled in 2027",short:"dream board — not scheduled",cls:"warn"},
+  "couples-dc":{full:"Dream board — not scheduled in 2027",short:"dream board — not scheduled",cls:"warn"},
   "bday-elias":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
   "bday-julie":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
   "anniversary":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
-  "busch":{full:"Weekend — no time off",short:"weekend — no time off",cls:"wknd"},
-  "elpaso":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
-  "elpaso-runnerup":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
-  "san-diego":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
-  "jamaica-ocean":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
-  "jamaica-royalton":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
-  "puntacana":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
-  "bahamas":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
-  "grenada-trueblue":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
-  "grenada-coyaba":{full:"Dream board — needs a vacation week (both are spoken for)",short:"needs a vacation week",cls:"warn"},
+  "elpaso":{full:"Alternate for the one family-visit slot — not scheduled in 2027",short:"family-visit alternate",cls:"warn"},
+  "elpaso-runnerup":{full:"Alternate for the one family-visit slot — not scheduled in 2027",short:"family-visit alternate",cls:"warn"},
+  "san-diego":{full:"Alternate for the one family-visit slot — not scheduled in 2027",short:"family-visit alternate",cls:"warn"},
+  "jamaica-ocean":{full:"Alternate for the one just-us big-trip slot — not scheduled in 2027",short:"big-trip alternate",cls:"warn"},
+  "jamaica-royalton":{full:"Dream board — not scheduled in 2027",short:"dream board — not scheduled",cls:"warn"},
+  "puntacana":{full:"Alternate for the one just-us big-trip slot — not scheduled in 2027",short:"big-trip alternate",cls:"warn"},
+  "bahamas":{full:"Dream board — not scheduled in 2027",short:"dream board — not scheduled",cls:"warn"},
+  "grenada-trueblue":{full:"Dream board — not scheduled in 2027",short:"dream board — not scheduled",cls:"warn"},
+  "grenada-coyaba":{full:"Dream board — not scheduled in 2027",short:"dream board — not scheduled",cls:"warn"},
   "forrest-frank":{full:"Weeknight show — needs an early-out or a swap, not a weekend",short:"weeknight show",cls:"warn"}
 };
 function vtagCard(t){ var v=VTAGS[t.id]; return v?'<span class="vtag vtag-'+v.cls+'" style="display:inline-block">'+v.full+'</span>':''; }
-var FUND_GOAL=12000, FUND_COMMITTED=7910, SAVED_FUND=750, curFilter='all';
+var FUND_GOAL=12558, FUND_COMMITTED=11495, SAVED_FUND=750, curFilter='all';
 function costNum(s){ if(!s) return null; var m=String(s).replace(/,/g,'').match(/\$(\d+(?:\.\d+)?)/); return m?parseFloat(m[1]):null; }
 function affordable(costStr){ var n=costNum(costStr); return n!==null && n<=SAVED_FUND; }
 function gdotHTML(){ return '<span class="gdot" title="Doable today — fits inside what\'s saved" aria-label="Doable today"></span>'; }
@@ -665,93 +734,93 @@ function moviesFor(m,d,filter){ var out=[]; for(var i=0;i<MOVIES.length;i++) if(
 function moviesInMonth(m,filter){ var out=[]; for(var i=0;i<MOVIES.length;i++) if(MOVIES[i].m===m&&movieMatchesFilter(MOVIES[i],filter)) out.push(MOVIES[i]); out.sort(function(a,b){return a.d-b.d;}); return out; }
 
 var TRIPS = [
-{id:"disney", name:"Disney World", dest:"Orlando, Florida", cat:"just-us", catLabel:"Just-Us Family Vacation",
- dates:"Dec 5–9, 2027 · 4 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
- cost:"~$4,100", costNote:"estimated total before food · park tickets included",
+{id:"disney", name:"Disney World", dest:"Orlando, Florida", cat:"just-us", catLabel:"Just Us — The Big Trip · Current Pick: Disney",
+ dates:"Sun Dec 5 – Thu Dec 9, 2027 · 4 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
+ cost:"~$4,100", costNote:"estimated total before food (~$4,400–$4,600 true cost with park food) · park tickets included · the one just-us big trip — Universal, voco Sandpiper, Rocking Horse Ranch, Woodloch, Ocean Coral Spring & Sunscape Coco are alternates for this same slot",
  hotel:"Disney's All-Star Movies Resort", hotelNote:"Refurbished rooms — queen bed + pull-down bed, free park transport & Early Entry. Alt pick: Drury Plaza Hotel Orlando (opened 2022, free breakfast).",
  link:"https://www.expedia.co.uk/Orlando-Hotels-Disneys-All-Star-Movies-Resort.h200707.Hotel-Information",
  img:"assets/disney.jpg", imgAlt:"Cinderella Castle at Magic Kingdom, Orlando", room:"assets/bedroom1.webp",
- note:"Disney at Christmas — a whole year to save for it", plan:"Committed year — from the $12k entertainment budget", pins:[{m:11,d:5}], badge:"Big-Trip Finalist",
+ note:"Disney at Christmas — the big-trip pick", plan:"Vacation Week 2 · The just-us big trip — paid in full by December", pins:[{m:11,d:5}], badge:"Week 2 · Scheduled",
  attractions:["Magic Kingdom — castle day, fireworks night","EPCOT — eat around the world","Hollywood Studios — Star Wars: Galaxy's Edge","Animal Kingdom — safari at rope drop","Disney Springs — a no-ticket rest day with shopping & treats"],
  extra:"Moved to early December — value-season prices, the parks dressed for Christmas, and time to save all year. Lean plan: 3 park days + 1 resort day, base tickets (no Park Hopper). The ~$4,100 breaks down like this: All-Star Movies room ~$1,040 (4 nights, tax included), 3-day base tickets ~$2,226 for the 4 of us (tax included), and transport ~$834. That transport line is Allegiant flights Roanoke → Orlando Sanford ~$360 + bags ~$200 + rental car & parking ~$275 — the rental car is included in this number. Uber version: Disney's own buses are free between All-Star Movies and the parks, so you could skip the rental and Uber from Orlando Sanford airport instead (~$60–80 each way) — saves roughly $135 but you lose the car for groceries and off-site food. In-park food isn't in the total — budget ~$75–$125/day."},
 
-{id:"san-antonio", name:"San Antonio", dest:"San Antonio, Texas", cat:"family-visit", catLabel:"Family Visit — Julie's sister-in-law",
- dates:"Jan 17–24, 2027 · 7 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
- cost:"$2,563", costNote:"estimated total · flights + hotel + parking",
+{id:"san-antonio", name:"San Antonio", dest:"San Antonio, Texas", cat:"family-visit", catLabel:"Family Visit — Julie's Family · The One Family-Visit Trip",
+ dates:"Sun Aug 29 – Sun Sep 5, 2027 · 7 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
+ cost:"~$2,625", costNote:"estimated total · flights + hotel + parking · the one family-visit trip — San Diego & El Paso are alternates for this same slot",
  hotel:"Element by Marriott San Antonio Riverwalk", hotelNote:"2-queen room, breakfast included. Opened Dec 2022 right on the River Walk — 9.2/10 guest rating.",
  link:"https://www.expedia.com/San-Antonio-Hotels-Element-San-Antonio-Riverwalk.h83445300.Hotel-Information",
  img:"assets/san-antonio.jpg", imgAlt:"San Antonio River Walk at dusk", room:"assets/bedroom2.webp",
- note:"visiting Julie's family ♡", plan:"Dream board — next in line for the fund", pins:[{m:0,d:17}],
+ note:"the one family visit — Julie's family ♡ · ~97°F!", plan:"Vacation Week 1 · The family-visit trip — bucket covers it in Aug", pins:[{m:7,d:29}],
  attractions:["The Alamo — go early, then the gardens","River Walk — boat tour & riverside dinners","San Antonio Missions — the other four missions, a UNESCO site","Tower of the Americas — sunset over the city","Natural Bridge Caverns — underground adventure day","Pearl District — weekend market & great food"],
- extra:"Winner week flies Roanoke → San Antonio on Delta via Atlanta ($1,474 for 4). Hotel $1,010 for the week with breakfast — the cheapest family-visit trip on the board."},
+ extra:"MOVED from Jan 17–24: January cost $2,563 but the bucket held only $1,734 — that gap was borrowing. This week flies Roanoke → San Antonio on Delta via Atlanta at the same $1,474 for 4, and August is San Antonio's cheapest hotel month (hotel ~$1,070 est. for this week — re-price to confirm). Honest trade-off: late-August San Antonio averages ~97°F — early starts, River Walk evenings, and indoor middays. August's tally: $3,343 in + $984 − $2,625 trip − $125 date night − $75 Bluey movie = $1,502 left, paid in full."},
 
 {id:"san-diego", name:"San Diego", dest:"San Diego, California", cat:"family-visit", catLabel:"Family Visit — Julie's aunt",
- dates:"Jan 24–31, 2027 · 7 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
+ dates:"Not scheduled in 2027 · First in line — Jan 2028", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
  cost:"$2,420", costNote:"estimated total · flights + hotel + parking",
  hotel:"The DEXTRO Little Italy, BW Premier Collection", hotelNote:"2-queen room in Little Italy. Whole property renovated, completed May 2025 — minutes from the airport, Balboa Park & the waterfront.",
  link:"https://www.expedia.com/San-Diego-Hotels-Four-Points-By-Sheraton-San-Diego-Downtown-Little-Italy.h170338.Hotel-Information",
  img:"assets/san-diego.webp", imgAlt:"La Jolla Cove coastline in San Diego, California", room:"assets/bedroom1.webp",
- note:"auntie time + ocean air", pins:[{m:0,d:24}],
+ note:"alternate — the family-visit slot", plan:"Alternate for the one family-visit slot — not a separate trip", pins:[],
  attractions:["San Diego Zoo — pandas & the skyfari","Balboa Park — museums, gardens & Spanish architecture","USS Midway — the kids run the flight deck","Coronado Beach — golden sand, Hotel del Coronado","Old Town — California's birthplace, tacos included","La Jolla Cove — sea lions & sunset"],
- extra:"Cheapest true total flies Richmond → San Diego (~$351/person). Book the Saturday-night red-eye home so the 2-hour drive lands Sunday morning. Charlottesville departure is the no-compromise option at $2,644."},
+ extra:"NOT SCHEDULED IN 2027. Its cheapest window is January, but in Jan 2027 the bucket holds $1,734 against a $2,420–$2,644 trip — it cannot be paid for without borrowing. September was tested and lost on price, and December holds Disney with no third vacation week. An alternate for the family-visit slot: if it's ever picked, it waits for a January the bucket can cover. Cheapest true total flies Richmond → San Diego (~$351/person) with a Saturday-night red-eye home."},
 
 {id:"universal", name:"Universal Orlando", dest:"Orlando, Florida", cat:"just-us", catLabel:"Just-Us Family Vacation",
- dates:"Jan 25–29, 2027 · 4 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
- cost:"~$2,800", costNote:"estimated total before food · base tickets included",
+ dates:"Not scheduled in 2027 · Alternate only — early Sep 2027 if Disney is dropped", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
+ cost:"~$3,059", costNote:"Park-to-Park estimate · alternate only — not scheduled in 2027",
  hotel:"Universal Terra Luna Resort", hotelNote:"Brand new — opened 2025 next to Epic Universe. Early park admission included, ~$170/night off-season.",
  link:"https://www.expedia.co.kr/en/Orlando-Hotels-Universal-Terra-Luna-Resort.h101636958.Hotel-Information",
  img:"assets/universal.jpg", imgAlt:"Entrance portal of Universal Epic Universe, Orlando", room:"assets/bedroom2.webp",
- note:"brand-new park energy!", plan:"Big-trip finalist — alternate for the big-trip slot", pins:[{m:0,d:26}], badge:"Big-Trip Finalist",
+ note:"alternate — the big-trip slot", plan:"Alternate for the one just-us big-trip slot — not a second trip", pins:[], badge:"Alternate Only",
  attractions:["Epic Universe — a whole new park, one full day","Islands of Adventure — Hogsmeade & Jurassic World","Universal Studios — Diagon Alley & the classics","CityWalk — dinner & mini-golf after the parks"],
- extra:"The base build, Jan 25–29: Terra Luna room ~$698 (tax included), Special 3-Day base tickets $1,265 for 4 — one Epic Universe day plus 2 more park days, 1 park per day, no hopping — and transport ~$837 (Allegiant flights ~$340 + bags $200 + rental car & parking ~$297). Want Park-to-Park hopping instead? That version runs ~$3,059 total. Same Roanoke → Sanford flight play as Disney."},
+ extra:"NOT SCHEDULED IN 2027 — alternate only. Late-January Universal (~$3,059) is unpayable in January (bucket $1,734), so the old Week 2 slot is gone. If Disney is ever dropped, Universal enters in early September at ~$3,059 Park-to-Park (Terra Luna + 3-day tickets + transport, as researched) and frees ~$1,040 vs Disney. Trade-off: September is peak hurricane season in Florida — refundable rates only."},
 
 {id:"couples-greenville", name:"Greenville", dest:"Greenville, South Carolina", cat:"couples", catLabel:"Couples Getaway — Elias + Julie",
- dates:"Fri–Sun weekend · 2 nights · Winter late Jan or Spring mid-Apr, 2027", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
- cost:"$517 / $567", costNote:"2-night weekend estimate · winter / spring",
+ dates:"Thu Apr 15 – Sun Apr 18, 2027 · 3 nights", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
+ cost:"$851", costNote:"3-night spring estimate · Hotel Hartness · April tally: $2,258 + $984 − $851 trip − $125 date night − $75 movie = $2,191 left",
  hotel:"Hotel Hartness", hotelNote:"Spa H on site — 6 treatment rooms & couples suites, on a 180-acre nature preserve. 9.8/10, opened 2023, free parking. Best value on the whole couples list.",
  link:"https://www.expedia.com/Greenville-Hotels-Hotel-Hartness.h89689223.Hotel-Information",
  img:"assets/greenville.jpg", imgAlt:"Falls Park waterfall at dawn in downtown Greenville, South Carolina", room:"assets/bedroom1.webp",
- note:"our top couples pick!", pins:[{m:0,d:29},{m:0,d:30},{m:0,d:31},{m:3,d:16},{m:3,d:17},{m:3,d:18}], badge:"Best Value",
+ note:"spring at Hotel Hartness ♡", plan:"Couples #2 · Scheduled — April", pins:[{m:3,d:15},{m:3,d:16},{m:3,d:17},{m:3,d:18}], badge:"Scheduled",
  attractions:["Falls Park on the Reedy — a waterfall in the middle of downtown","Main Street shopping — boutiques & the Liberty Bridge stroll","Furman University Golf Club — Kris Spence renovation","The Preserve at Verdae — former Nationwide Tour course","Haywood Mall — the Upstate's biggest shopping"],
- extra:"Drive ~4 hrs 40 from Forest, VA. Grand Bohemian Lodge Greenville (on the falls itself) is the scenic splurge: $908 winter / $1,241 spring (2-night estimates)."},
+ extra:"Drive ~4 hrs 40 from Forest, VA. Spring at Hotel Hartness (3 nights) is $851 — near its winter floor ($776 for the shorter stay) and the cheapest couples destination in both seasons. Paired with Asheville in winter, this is the cheapest researched couples pairing: $1,845 combined. April's tally ends at $2,191 after the date night and the Odyssey movie."},
 
 {id:"couples-charlotte", name:"Charlotte", dest:"Charlotte, North Carolina", cat:"couples", catLabel:"Couples Getaway — Elias + Julie",
- dates:"Fri–Sun weekend · 2 nights · Winter late Jan or Spring mid-Apr, 2027", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
+ dates:"Not scheduled in 2027 · Dream-board couples option", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
  cost:"$893 / $928", costNote:"2-night weekend estimate · winter / spring",
  hotel:"JW Marriott Charlotte", hotelNote:"Spa by JW on site with a couples room, rooftop pool, opened 2021 in Uptown. 9.4/10 — the most season-proof pricing on the list.",
  link:"https://www.expedia.com/Charlotte-Hotels-JW-Marriott-Charlotte.h59177778.Hotel-Information",
  img:"assets/charlotte.webp", imgAlt:"Charlotte, North Carolina skyline at dusk", room:"assets/bedroom2.webp",
- note:"city + spa weekend", pins:[{m:0,d:29},{m:0,d:30},{m:0,d:31},{m:3,d:16},{m:3,d:17},{m:3,d:18}],
+ note:"dream board — not scheduled in 2027", plan:"Dream board — not scheduled in 2027", pins:[],
  attractions:["SouthPark Mall — Charlotte's luxury shopping row","NASCAR Hall of Fame — Uptown, an easy afternoon","Uptown museums — Mint Museum & Bechtler","Golf at Ballantyne — resort golf just south of the city","Dean's Italian Steakhouse — dinner at the hotel"],
  extra:"Drive ~3 hrs 10. Spring twist: the Grand Bohemian Charlotte drops to $833 in spring (2-night estimate) — cheaper than the JW, with a rooftop bar."},
 
 {id:"couples-asheville", name:"Asheville", dest:"Asheville, North Carolina", cat:"couples", catLabel:"Couples Getaway — Elias + Julie",
- dates:"Fri–Sun weekend · 2 nights · Winter late Jan or Spring mid-Apr, 2027", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
- cost:"$663 / $1,139", costNote:"2-night weekend estimate · winter / spring",
+ dates:"Thu Jan 28 – Sun Jan 31, 2027 · 3 nights", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
+ cost:"$994", costNote:"3-night winter estimate · The Restoration · January tally: $750 + $984 − $994 trip − $125 date night = $615 left",
  hotel:"The Restoration Asheville", hotelNote:"Suite-style rooms downtown, opened 2023 — 9.8/10, the highest guest score on this whole board. Rooftop terrace & a speakeasy bowling bar in the basement.",
  link:"https://www.expedia.com/Asheville-Hotels-The-Restoration-Asheville.h75600240.Hotel-Information",
  img:"assets/asheville.jpg", imgAlt:"Biltmore Estate in Asheville, North Carolina", room:"assets/bedroom1.webp",
- note:"mountains & Biltmore", pins:[{m:0,d:29},{m:0,d:30},{m:0,d:31},{m:3,d:16},{m:3,d:17},{m:3,d:18}],
+ note:"winter — Asheville's cheapest window", plan:"Couples #1 · Scheduled — January, Asheville's cheapest window", pins:[{m:0,d:28},{m:0,d:29},{m:0,d:30},{m:0,d:31}], badge:"Scheduled",
  attractions:["Biltmore Estate — the house, gardens & winery","Blue Ridge Parkway — pull-offs & short hikes","Biltmore Village shopping — at the estate gates","Grove Park Inn golf course — 1926 Donald Ross design","Downtown Asheville — galleries, Grove Arcade, great food"],
- extra:"Drive ~4 hrs 10. Winter is the value play; for spring, the Grand Bohemian Lodge Asheville ($927, 2-night estimate) beats The Restoration and has the full spa."},
+ extra:"Drive ~4 hrs 10. Winter is Asheville's cheapest window by far — $994 for 3 nights at The Restoration vs $1,708 in spring — and it is the one couples trip the bucket can already pay for in January. January's tally ends at $615 after the date night — the thinnest floor of the year."},
 
 {id:"couples-raleigh", name:"Raleigh", dest:"Raleigh, North Carolina", cat:"couples", catLabel:"Couples Getaway — Elias + Julie",
- dates:"Fri–Sun weekend · 2 nights · Winter late Jan or Spring mid-Apr, 2027", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
+ dates:"Not scheduled in 2027 · Dream-board couples option", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
  cost:"$623 / $785", costNote:"2-night weekend estimate · winter / spring",
  hotel:"The Casso, Raleigh — Tribute Portfolio", hotelNote:"Design-forward boutique at the edge of downtown, opened 2020. Cheapest parking on the couples list ($20/night). Spa day trip: The Umstead Spa in Cary, ~25 min.",
  link:"https://www.expedia.com/Raleigh-Hotels-Origin-Raleigh.h45620959.Hotel-Information",
  img:"assets/raleigh.webp", imgAlt:"Downtown Raleigh, North Carolina skyline at dusk", room:"assets/bedroom2.webp",
- note:"shortest drive of all!", pins:[{m:0,d:29},{m:0,d:30},{m:0,d:31},{m:3,d:16},{m:3,d:17},{m:3,d:18}],
+ note:"dream board — not scheduled in 2027", plan:"Dream board — not scheduled in 2027", pins:[],
  attractions:["North Hills shopping — Midtown's open-air luxury district","NC Museum of Art — free, with a sculpture park","Pullen Park — carousel & a slow afternoon","Lonnie Poole Golf Course — Arnold Palmer design at NC State","Crabtree Valley Mall — 10 minutes away"],
  extra:"Drive ~2 hrs 30 — the closest getaway on the board. The Umstead Hotel & Spa is the splurge alternative ($1,779 winter / $1,273 spring, 2-night estimates, free parking)."},
 
 {id:"couples-dc", name:"Washington, DC", dest:"Washington, DC — The Wharf", cat:"couples", catLabel:"Couples Getaway — Elias + Julie",
- dates:"Fri–Sun weekend · 2 nights · Winter late Jan or Spring mid-Apr, 2027", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
+ dates:"Not scheduled in 2027 · Dream-board couples option", travelers:"2 travelers — Elias & Julie", travelersShort:"Couples · 2",
  cost:"$935 / $1,930", costNote:"2-night weekend estimate · winter / spring — winter is the value play",
  hotel:"Pendry Washington DC — The Wharf", hotelNote:"Spa Pendry on site — one of only three Forbes Four-Star spas in DC. Opened 2022 on the District Wharf waterfront. 9.2/10.",
  link:"https://www.expedia.com/Washington-Hotels-Pendry-Washington-Dc-The-Wharf.h78793229.Hotel-Information",
  img:"assets/dc.jpg", imgAlt:"The Wharf waterfront in Washington, DC at sunset", room:"assets/bedroom1.webp",
- note:"go in winter — trust us", pins:[{m:0,d:29},{m:0,d:30},{m:0,d:31},{m:3,d:16},{m:3,d:17},{m:3,d:18}],
+ note:"dream board — not scheduled in 2027", plan:"Dream board — not scheduled in 2027", pins:[],
  attractions:["The Wharf — waterfront dining & shops at your door","National Mall museums — free, endless, pick two","Tysons Galleria shopping — DC's luxury mall run","Georgetown — cobblestones, cupcakes & the canal","CityCenterDC — Gucci, Dior & the downtown row"],
  extra:"Drive ~3 hrs 30. Spring cherry-blossom season doubles the Pendry and quadruples the Waldorf Astoria (~$5,331 for a 2-night weekend!) — DC is a winter trip. Golf: East Potomac Golf Links, ~10 min."},
 
@@ -782,109 +851,109 @@ var TRIPS = [
  hotel:"Pick from the couples list — Asheville, Greenville, Raleigh, Charlotte or DC",
  hotelNote:"Out Friday night, all day Saturday away, back home Sunday. The anniversary itself is Monday, Aug 2 — this weekend right before it is the celebration.",
  img:"assets/anniversary-dinner.jpg", imgAlt:"A candlelit anniversary dinner for two", room:"assets/bedroom1.webp",
- note:"our anniversary weekend ♡", plan:"Anniversary — from the $12k entertainment budget", pins:[{m:6,d:30},{m:6,d:31},{m:7,d:1}],
+ note:"our anniversary weekend ♡", plan:"Anniversary — from the entertainment budget", pins:[{m:6,d:30},{m:6,d:31},{m:7,d:1}],
  attractions:["Out Friday night — dinner to open the weekend","Saturday away — the whole day, just the two of us","Back home Sunday, Aug 1","Anniversary day itself: Monday, Aug 2"],
  extra:"The anniversary is Monday, Aug 2, 2027, so the getaway takes the weekend right before it: out Friday night Jul 30, Saturday away, home Sunday Aug 1. Pick the city from the couples list — the price is still to be set."},
 
-{id:"busch", name:"Busch Gardens", dest:"Williamsburg, Virginia", cat:"just-us", catLabel:"Just-Us Family Vacation — Drive Trip",
- dates:"Flexible · Fun Card season Feb 12–Sep 6, 2027 · 3–4 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
- cost:"~$890", costNote:"estimated total · Fun Cards included",
+{id:"busch", name:"Busch Gardens", dest:"Williamsburg, Virginia", cat:"just-us", catLabel:"Just-Us Family Vacation — Julie's Birthday Trip",
+ dates:"Fri May 14 – Sun May 16, 2027 · Julie's Birthday Weekend · 2 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
+ cost:"~$900", costNote:"estimated total · Fun Cards included · May tally: $2,191 + $984 − $900 trip − $125 date night = $2,150 left",
  hotel:"Spark by Hilton Williamsburg Historic Area", hotelNote:"Opened 2025, free hot breakfast, ~10 min to the park. 4.8/5 on Hilton.",
  link:"https://www.expedia.com/Williamsburg-Hotels-Spark-By-Hilton-Williamsburg-Historic-Area.h8021.Hotel-Information",
  img:"assets/busch.jpg", imgAlt:"Roller coasters above the trees at Busch Gardens Williamsburg", room:"assets/bedroom2.webp",
- note:"anytime trip — Fun Cards!", plan:"Headroom pick — from the $12k fund", pins:[{m:1,d:12}],
- attractions:["Busch Gardens — coasters through the trees, all season long","Water Country USA — add the 2-Park Fun Card for +$20/person","Colonial Williamsburg — a day in the 1700s (~$102 for 4)","Jamestown — ships, fort & the first settlement"],
- extra:"The budget champion: 2027 Fun Cards ($105/person) mean unlimited Busch Gardens visits Feb 12–Sep 6. ~2 hrs 51 drive, $65 multi-day parking pass, ~$42 gas round trip. Summer version runs ~$1,150–$1,450."},
+ note:"Julie's birthday weekend! ♡", plan:"Julie's Birthday Weekend · Scheduled — May", pins:[{m:4,d:14},{m:4,d:15},{m:4,d:16}], badge:"Julie's Birthday",
+ attractions:["Julie's birthday — Saturday May 15, celebrated at the park","Busch Gardens — coasters through the trees, all season long","Water Country USA — add the 2-Park Fun Card for +$20/person","Colonial Williamsburg — a day in the 1700s (~$102 for 4)","Jamestown — ships, fort & the first settlement"],
+ extra:"MOVED from Mar 19–21 — March is too cold for a park weekend. Now it lands on Julie's birthday weekend: Fri May 14 – Sun May 16, with her birthday on Saturday May 15, as a family birthday trip in warm May weather. Still ~$900 with Fun Cards. 2027 Fun Cards ($105/person) mean unlimited Busch Gardens visits Feb 12–Sep 6, so the same cards cover a return encore weekend later in the year for $0 more in tickets (hotel + gas only, ~$350–450). May's tally ends at $2,150 after the birthday-weekend date night. ~2 hrs 51 drive."},
 
 {id:"elpaso-runnerup", name:"El Paso — Runner-Up Week", dest:"El Paso, Texas", cat:"family-visit", catLabel:"Family Visit — Julie's in-laws",
- dates:"Feb 21–28, 2027 · 7 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
+ dates:"Not scheduled in 2027 · Swap option — Sep 12–19", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
  cost:"$2,772", costNote:"estimated total · flights + hotel + parking",
  hotel:"The Hotel at Sunland Park Casino, Ascend Collection", hotelNote:"2-queen room, 9.0/10. Built 2017, fully renovated 2025, at El Paso's west edge.",
  link:"https://www.expedia-aarp.com/Las-Cruces-Hotels-The-Hotel-At-Sunland-Park-Casino-El-Paso.h18168289.Hotel-Information",
  img:"assets/elpaso.jpg", imgAlt:"Franklin Mountains and Chihuahuan Desert near El Paso, Texas", room:"assets/bedroom1.webp",
- note:"cheaper — but home 1:30am!", pins:[{m:1,d:21}], linkTo:"elpaso",
+ note:"swap option — not scheduled in 2027", pins:[], linkTo:"elpaso",
  attractions:["Franklin Mountains State Park — desert trails in the city","El Paso Museum of Art — downtown, free","Mission Trail — Ysleta, Socorro & San Elizario","Scenic Drive overlook — the whole valley at sunset","Wyler Aerial Tramway — up Ranger Peak","Hueco Tanks — ancient rock art & bouldering"],
  extra:"$58 cheaper than the September week on paper — but the return lands Richmond at 11:25 PM with a ~2-hour drive home. That's why September wins. See the main El Paso page."},
 
 {id:"jamaica-ocean", name:"Jamaica — Ocean Coral Spring", dest:"Falmouth, Jamaica", cat:"caribbean", catLabel:"Caribbean — All-Inclusive",
- dates:"Sep 7–11, 2027 · 4 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra · passports needed", travelersShort:"Family of 4",
- cost:"~$3,580", costNote:"estimated total · all-inclusive — cheapest true AI in the Caribbean set",
+ dates:"Alternate for the big-trip slot · Dec 5–9, 2027 window priced · Not scheduled", travelers:"4 travelers — Elias, Julie, Rosie & Ezra · passports needed", travelersShort:"Family of 4",
+ cost:"~$3,900", costNote:"Dec 5–9 estimate · all-inclusive — all meals & drinks included",
  hotel:"Ocean Coral Spring — All Inclusive", hotelNote:"Opened Dec 2019: lazy river, water park, bowling alley, big modern rooms. ~35 min from Montego Bay airport.",
  link:"https://www.expedia.com/Montego-Bay-Hotels-Ocean-Coral-Spring-Resort-All-Inclusive.h37135707.Hotel-Information",
  img:"assets/jamaica.jpg", imgAlt:"All-inclusive resorts on Montego Bay, Jamaica", room:"assets/bedroom2.webp",
- note:"curry goat country!", plan:"Dream board — fits the $12k headroom", pins:[{m:8,d:7}],
+ note:"big-trip alternate — food included!", plan:"Alternate for the one just-us big-trip slot — not a second trip", pins:[],
  attractions:["Dunn's River Falls — climb the terraced falls","Martha Brae rafting — bamboo raft, jungle river","Scotchies jerk pit — the famous off-resort lunch, ~$6–14 a plate","Luminous Lagoon — the water glows at night","Falmouth heritage walk — Georgian port town"],
- extra:"Flights Richmond → Montego Bay ~$350/person in September. Jamaica is US Level 2 — the Falmouth resort corridor isn't in the advisory's named areas. September = hurricane season: flexible rates + insurance (~$150–$250) are a must."},
+ extra:"December 5–9 re-price (Dec 2026 all-inclusive research): ~$3,900 all-in — resort ~$2,200 + flights Richmond → Montego Bay ~$385/person + bags, transfers & parking. Early December is dry season at a shoulder price; the September version runs ~$3,580 in hurricane season. All meals and drinks are included — unlike Disney, whose $4,100 is before food (~$4,400–$4,600 true). Jamaica is US Level 2 — the Falmouth resort corridor is not in the advisory named areas. Passports for all four are not in the total (~$470 if none held)."},
 
 {id:"jamaica-royalton", name:"Jamaica — Royalton Blue Waters", dest:"Falmouth, Jamaica", cat:"caribbean", catLabel:"Caribbean — All-Inclusive",
- dates:"Sep 7–11, 2027 · 4 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra · passports needed", travelersShort:"Family of 4",
+ dates:"Not scheduled in 2027 · Dream board", travelers:"4 travelers — Elias, Julie, Rosie & Ezra · passports needed", travelersShort:"Family of 4",
  cost:"~$3,880", costNote:"estimated total · all-inclusive",
  hotel:"Royalton Blue Waters Montego Bay — All Inclusive", hotelNote:"Reopened Sep 2026 after Hurricane Melissa with redesigned rooms — effectively the newest rooms in Jamaica. 11 restaurants, including a dedicated West Indian restaurant.",
  link:"https://www.expedia.com/Montego-Bay-Hotels-Royalton-Blue-Waters-Resort-Spa-All-Inclusive.h15437215.Hotel-Information",
  img:"assets/jamaica-royalton.jpg", imgAlt:"Royalton Blue Waters — the lazy river, pools and beach at Falmouth, Jamaica", room:"assets/bedroom1.webp",
- note:"freshly rebuilt — our pick!", plan:"Dream board — fits the $12k headroom", pins:[{m:8,d:7}], badge:"Top Pick",
+ note:"freshly rebuilt — dream board", plan:"Dream board — not scheduled in 2027", pins:[], badge:"Dream Board",
  attractions:["Dunn's River Falls — climb the terraced falls","Martha Brae rafting — bamboo raft, jungle river","Scotchies jerk pit — pimento-wood jerk, the real thing","Luminous Lagoon — glowing water night trip","West Indian restaurant on site — curry goat without leaving"],
  extra:"Our Caribbean pick for this family: freshly rebuilt rooms, the best food story (curry goat & jerk are the national cuisine), Level 2 advisory, and still in the $2–4k target. 5-night version ~$4,400."},
 
 {id:"puntacana", name:"Punta Cana", dest:"Punta Cana, Dominican Republic", cat:"caribbean", catLabel:"Caribbean — All-Inclusive",
- dates:"Sep 7–11, 2027 · 4 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra · passports needed", travelersShort:"Family of 4",
- cost:"~$3,821", costNote:"estimated total · all-inclusive",
+ dates:"Alternate for the big-trip slot · December 2027 window priced · Not scheduled", travelers:"4 travelers — Elias, Julie, Rosie & Ezra · passports needed", travelersShort:"Family of 4",
+ cost:"~$4,000", costNote:"December estimate · all-inclusive — all meals & drinks included",
  hotel:"Sunscape Coco Punta Cana — All Inclusive", hotelNote:"Fully remodeled, reopened Nov 2023 (Hyatt). Water park + kids club, 8.2/10. Upgrade pick: Dreams Flora (~$4,700–$4,900).",
  link:"https://www.expedia.ca/Punta-Cana-Hotels-Sunscape-Coco-Punta-Cana-All-Inclusive.h136894320.Hotel-Information",
  img:"assets/puntacana.jpg", imgAlt:"Bavaro Beach in Punta Cana, Dominican Republic", room:"assets/bedroom2.webp",
- note:"proven AI value", pins:[{m:8,d:7}],
+ note:"big-trip alternate — food included!", plan:"Alternate for the one just-us big-trip slot — not a second trip", pins:[],
  attractions:["Saona Island catamaran — the postcard day trip","Hoyo Azul cenote — swim in the blue hole","Scape Park — ziplines, caves & waterfalls","Bavaro Beach — the resort's own white sand","Indigenous Eyes Ecological Park — lagoons & trails"],
- extra:"Flights Richmond → Punta Cana ~$520/person. Honest food note: Dominican cooking is flavorful but mild — no curry tradition. That's why Jamaica ranks ahead for this family."},
+ extra:"December re-price (Dec 2026 all-inclusive research): ~$4,000 all-in — resort ~$1,500 + flights Richmond → Punta Cana ~$575/person + bags, transfers & parking. Early December is cheap at the resort (rates jump after Dec 20); the September version ran ~$3,821. All meals and drinks included — unlike Disney, whose $4,100 is before food. Honest food note: Dominican cooking is flavorful but mild — no curry tradition. That is why Jamaica ranks ahead for this family. Passports not in the total."},
 
 {id:"bahamas", name:"Bahamas — Atlantis Access", dest:"Paradise Island, Bahamas", cat:"caribbean", catLabel:"Caribbean — Not All-Inclusive",
- dates:"Sep 7–11, 2027 · 4 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra · passports needed", travelersShort:"Family of 4",
+ dates:"Not scheduled in 2027 · Dream board", travelers:"4 travelers — Elias, Julie, Rosie & Ezra · passports needed", travelersShort:"Family of 4",
  cost:"~$3,250", costNote:"estimated total · breakfast incl. + Atlantis access; food estimated in",
  hotel:"Comfort Suites Paradise Island", hotelNote:"The clever play: free hot breakfast AND full Atlantis Aquaventure waterpark access every day of the stay. The hotel itself is plain — the days are spent at Atlantis.",
  link:"https://www.expedia.com/Paradise-Island-Hotels-Comfort-Suites-Paradise-Island.h13636.Hotel-Information",
  img:"assets/bahamas.webp", imgAlt:"Atlantis resort on Paradise Island, Bahamas", room:"assets/bedroom1.webp",
- note:"sleep budget, play Atlantis!", pins:[{m:8,d:7}],
+ note:"sleep budget, play Atlantis!", plan:"Dream board — not scheduled in 2027", pins:[],
  attractions:["Atlantis Aquaventure — the waterpark, included with your stay","Queen's Staircase — 66 steps carved from limestone","Nassau Straw Market — local crafts downtown","Ardastra Gardens — the marching flamingos","Cable Beach — calm water, easy afternoon"],
  extra:"Nassau has NO family all-inclusive — both AI resorts are adults-only. Cheapest flights in the Caribbean set (~$348/person from Richmond). Food is tasty but mild — not a curry island."},
 
 {id:"grenada-trueblue", name:"Grenada — True Blue Bay", dest:"True Blue, Grenada", cat:"caribbean", catLabel:"Caribbean — Spice Island · Not All-Inclusive",
- dates:"Sep 7–11, 2027 · 4 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra · passports needed", travelersShort:"Family of 4",
+ dates:"Not scheduled in 2027 · Dream board", travelers:"4 travelers — Elias, Julie, Rosie & Ezra · passports needed", travelersShort:"Family of 4",
  cost:"~$4,190", costNote:"estimated total · food estimated in (~$600)",
  hotel:"True Blue Bay Boutique Resort", hotelNote:"Family-run eco boutique: four pools, a waterslide, House of Chocolate bakery on site. Wednesday street-food night is the most authentic eating at any hotel on this board. Not on a swimming beach — free shuttle to Grand Anse.",
  link:"https://www.expedia.com/St-Georges-Hotels-True-Blue-Bay-Resort.h443069.Hotel-Information",
  img:"assets/grenada.jpg", imgAlt:"Grand Anse Beach, Grenada", room:"assets/bedroom2.webp",
- note:"the spice island ♡", pins:[{m:8,d:7}],
+ note:"the spice island ♡", plan:"Dream board — not scheduled in 2027", pins:[],
  attractions:["Grand Anse Beach — two miles of white sand","Underwater Sculpture Park — snorkel the statues","Spice plantation tour — nutmeg, cinnamon & cocoa at Belmont Estate","Annandale Falls — swim under the falls","St. George's Market Square — Saturday spice market","Fort George — harbor views & history"],
  extra:"Airfare is the story: Richmond → Grenada ~$657/person eats half the budget before the hotel. In return you get the calmest, most spice-soaked island in the set — oil down, curried goat, roti, nutmeg ice cream."},
 
 {id:"grenada-coyaba", name:"Grenada — Coyaba Beach Resort", dest:"Grand Anse, Grenada", cat:"caribbean", catLabel:"Caribbean — Spice Island · All-Inclusive",
- dates:"Sep 7–11, 2027 · 4 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra · passports needed", travelersShort:"Family of 4",
+ dates:"Not scheduled in 2027 · Dream board", travelers:"4 travelers — Elias, Julie, Rosie & Ezra · passports needed", travelersShort:"Family of 4",
  cost:"~$4,790–$4,990", costNote:"estimated total · all-inclusive",
  hotel:"Coyaba Beach Resort", hotelNote:"True all-inclusive in gardens right on Grand Anse beach. The AI where the food is actually Grenadian — curried chicken, roti & local breakfasts. Kitchen rebuilt in a 2026 expansion.",
  link:"https://www.coyaba.com",
  img:"assets/grenada-coyaba.jpg", imgAlt:"Coyaba Beach Resort on Grand Anse Beach, Grenada", room:"assets/bedroom1.webp",
- note:"AI + real Grenadian food", pins:[{m:8,d:7}],
+ note:"AI + real Grenadian food", plan:"Dream board — not scheduled in 2027", pins:[],
  attractions:["Grand Anse Beach — step from breakfast onto the sand","Underwater Sculpture Park — snorkel the statues","Spice plantation tour — nutmeg country up close","Annandale Falls — swim under the falls","St. George's Market Square — spices to bring home","Fort George — sunset over the harbor"],
  extra:"Book the 2027 promo rate ($179/adult + $77/child per night) if it holds — and pack light: two checked bags (~$140) can tip this one over the $5,000 ceiling."},
 
 {id:"elpaso", name:"El Paso", dest:"El Paso, Texas", cat:"family-visit", catLabel:"Family Visit — Julie's in-laws",
- dates:"Sep 12–19, 2027 · 7 nights", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
+ dates:"Not scheduled in 2027 · Named swap — Sep 12–19 if San Antonio changes", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
  cost:"$2,829", costNote:"estimated total · flights + hotel + parking",
  hotel:"The Hotel at Sunland Park Casino, Ascend Collection", hotelNote:"2-queen room, 9.0/10 (1,396 reviews). Built 2017, fully renovated 2025. Brand-new alternative: avid hotel El Paso East (opened 2025, 9.4/10) — trip total $3,008.",
  link:"https://www.expedia-aarp.com/Las-Cruces-Hotels-The-Hotel-At-Sunland-Park-Casino-El-Paso.h18168289.Hotel-Information",
  img:"assets/elpaso.jpg", imgAlt:"Franklin Mountains desert landscape, El Paso, Texas", room:"assets/bedroom2.webp",
- note:"in-law week, winning dates", plan:"Dream board — fits the $12k headroom", pins:[{m:8,d:12}],
+ note:"alternate — the family-visit slot", plan:"Alternate for the one family-visit slot — not a separate trip", pins:[],
  attractions:["Franklin Mountains State Park — desert trails in the city","El Paso Museum of Art — downtown, free","Mission Trail — Ysleta, Socorro & San Elizario missions","Scenic Drive overlook — the valley & Juárez at sunset","Wyler Aerial Tramway — gondolas up Ranger Peak","Hueco Tanks — pictographs & world-class bouldering"],
- extra:"Flies Roanoke → El Paso on American via Dallas ($520/person), lands home 4:50 PM Sunday — fully inside the return rule. January weeks were never priced (fare search limit) — a re-check could beat this."},
+ extra:"NOT SCHEDULED IN 2027 — the named swap for San Antonio. El Paso's prices barely move by season (only ~10% between cheapest and priciest months), so there is no cheaper window to wait for; the issue is the calendar and the bucket. Its Sep 12–19 week ($2,829, Roanoke → El Paso on American via Dallas, home 4:50 PM Sunday) sits one week after San Antonio's Aug 29–Sep 5 week — if San Antonio falls through, El Paso slides into that same slot (still fits that month's tally). The Feb 21–28 alternative ($2,772) exceeds the February bucket and lands home ~1:30 AM, so it is out."},
 
 {id:"forrest-frank", name:"Forrest Frank + Phil Wickham", dest:"Raleigh, North Carolina", cat:"just-us", catLabel:"Concert Night — Just-Us Family",
  dates:"Tue Jun 9, 2027 · One night", travelers:"4 travelers — Elias, Julie, Rosie & Ezra", travelersShort:"Family of 4",
- cost:"Tickets to be priced", costNote:"tickets not yet priced — see Ticketmaster for the on-sale",
+ cost:"~$300", costNote:"planning figure — 4 tickets, drawn from the bucket in June (June's family event)",
  hotel:"Carter-Finley Stadium, Raleigh", hotelNote:"The Jesus Generation World Tour — one big open-air stadium night, about 150 miles from home. Drive up for the show; head home after, or make it a Raleigh overnight.",
  link:"https://www.ticketmaster.com/search?q=Forrest+Frank+Phil+Wickham+Carter-Finley+Stadium+Raleigh",
  img:"assets/carter-finley.jpg", imgAlt:"Carter-Finley Stadium in Raleigh, North Carolina", room:"assets/bedroom2.webp",
- note:"Raleigh stadium night!", plan:"Concert night — from the $12k entertainment fund", pins:[{m:5,d:9}], badge:"Concert Night",
+ note:"Raleigh stadium night!", plan:"June's family event — ~$300 from the bucket", pins:[{m:5,d:9}], badge:"Concert Night",
  attractions:["Forrest Frank + Phil Wickham — live, one stage","The Jesus Generation World Tour — Carter-Finley Stadium","A stadium night under the lights with Rosie & Ezra","~150-mile drive from Forest, VA — an easy concert road trip"],
- extra:"Tickets aren't priced yet — when the on-sale posts, seats come out of the $12,000 Vacation Travel, Concerts & Movies fund, same as the trips and the movie nights. Carter-Finley Stadium is NC State's open-air stadium in Raleigh."}
+ extra:"Priced at a ~$300 planning figure for 4 tickets — drawn from the bucket in June, alongside that month's $125 date night and the three June movies (June tally: $2,150 in + $984 − $650 out = $2,484 left). When the on-sale posts real prices, the tally adjusts to the actuals. Carter-Finley Stadium is NC State's open-air stadium in Raleigh."}
 ];
 
 var GALLERY={"disney":{ext:["disney-ext1.jpg","disney-ext2.jpg"],fun:["disney-fun1.jpg"],room:["disney-room1.jpg"]},"san-antonio":{ext:["san-antonio-ext1.jpg","san-antonio-ext2.jpg"],fun:["san-antonio-fun1.jpg"],room:["san-antonio-room1.jpg"]},"san-diego":{ext:["san-diego-ext1.jpg","san-diego-ext2.jpg"],fun:["san-diego-fun1.jpg"],room:["san-diego-room1.jpg"]},"universal":{ext:["universal-ext1.jpg","universal-ext2.jpg"],fun:["universal-fun1.jpg"],room:["universal-room1.jpg"]},"couples-greenville":{ext:["couples-greenville-ext1.jpg","couples-greenville-ext2.jpg"],fun:["couples-greenville-fun1.jpg"],room:["couples-greenville-room1.jpg"]},"couples-charlotte":{ext:["couples-charlotte-ext1.jpg","couples-charlotte-ext2.jpg"],fun:["couples-charlotte-fun1.jpg"],room:["couples-charlotte-room1.jpg"]},"couples-asheville":{ext:["couples-asheville-ext1.jpg","couples-asheville-ext2.jpg"],fun:["couples-asheville-fun1.jpg"],room:["couples-asheville-room1.jpg"]},"couples-raleigh":{ext:["couples-raleigh-ext1.jpg","couples-raleigh-ext2.jpg"],fun:["couples-raleigh-fun1.jpg"],room:["couples-raleigh-room1.jpg"]},"couples-dc":{ext:["couples-dc-ext1.jpg","couples-dc-ext2.jpg"],fun:["couples-dc-fun1.jpg"],room:["couples-dc-room1.jpg"]},"busch":{ext:["busch-ext1.jpg"],fun:["busch-fun1.jpg"],room:["busch-room1.jpg"]},"elpaso":{ext:["elpaso-ext1.jpg","elpaso-ext2.jpg"],fun:["elpaso-fun1.jpg"],room:["elpaso-room1.jpg"]},"jamaica-ocean":{ext:["jamaica-ocean-ext1.jpg","jamaica-ocean-ext2.jpg"],fun:["jamaica-ocean-fun1.jpg"],room:["jamaica-ocean-room1.jpg"]},"jamaica-royalton":{ext:["jamaica-royalton-ext1.jpg","jamaica-royalton-ext2.jpg"],fun:["jamaica-royalton-fun1.jpg"],room:["jamaica-royalton-room1.jpg"]},"puntacana":{ext:["puntacana-ext1.jpg","puntacana-ext2.jpg"],fun:["puntacana-fun1.jpg"],room:["puntacana-room1.jpg"]},"bahamas":{ext:["bahamas-ext1.jpg"],fun:["bahamas-fun1.jpg"],room:["bahamas-room1.jpg"]},"grenada-trueblue":{ext:["grenada-trueblue-ext1.jpg","grenada-trueblue-ext2.jpg"],fun:["grenada-trueblue-fun1.jpg"],room:["grenada-trueblue-room1.jpg"]},"grenada-coyaba":{ext:["grenada-coyaba-ext1.jpg","grenada-coyaba-ext2.jpg"],fun:["grenada-coyaba-fun1.jpg"],room:["grenada-coyaba-room1.jpg"]}};
@@ -936,10 +1005,7 @@ var EMPTY_NOTES = {
  9:"nothing pinned yet — dreaming of fall leaves", 10:"nothing pinned yet — dreaming of cozy weekends",
  11:"nothing pinned yet — dreaming of Christmas lights"
 };
-var SHARED_NOTES = {
- "0-29":"couples weekend — pick one of five ↓", "3-16":"couples spring weekend — pick one ↓",
- "8-7":"Caribbean week — pick one island ↓"
-};
+var SHARED_NOTES = {};
 
 function tripById(id){ for(var i=0;i<TRIPS.length;i++) if(TRIPS[i].id===id) return TRIPS[i]; return null; }
 function targetId(t){ return t.linkTo || t.id; }
@@ -952,12 +1018,34 @@ function pinsFor(m,d,filter){
   }
   return out;
 }
-var SHARED_NOTE_CAT = { "0-29":"couples", "3-16":"couples", "8-7":"caribbean" };
+var SHARED_NOTE_CAT = {};
 function sharedNoteVisible(key,filter){
   if(!filter || filter==='all') return true;
   return SHARED_NOTE_CAT[key]===filter;
 }
 
+var DN_BUDGET=125, MOVIE_OUTING=75, MONTH_ADD=984, FUND_START=750;
+var TRIP_DRAWS={0:[["Asheville trip",994]],3:[["Greenville trip",851]],4:[["Busch Gardens",900]],5:[["Forrest Frank + Phil Wickham concert",300]],7:[["San Antonio — family visit",2625]],11:[["Disney — big trip",4100]]};
+var TALLIES=(function(){
+  var out=[], bal=FUND_START;
+  for(var m=0;m<12;m++){
+    var draws=[["date night",DN_BUDGET]];
+    var fams=[]; for(var i=0;i<MOVIES.length;i++) if(MOVIES[i].m===m && MOVIES[i].cat==='movies') fams.push(MOVIES[i]);
+    for(var f=0;f<fams.length;f++) draws.push([[fams[f].short," movie"].join(''),MOVIE_OUTING]);
+    var td=TRIP_DRAWS[m]||[]; for(var t=0;t<td.length;t++) draws.push(td[t]);
+    var total=0; for(var k=0;k<draws.length;k++) total+=draws[k][1];
+    var after=bal+MONTH_ADD-total;
+    out.push({before:bal,draws:draws,total:total,after:after});
+    bal=after;
+  }
+  return out;
+})();
+function tallyHTML(m){
+  var T=TALLIES[m];
+  var parts=[]; for(var i=0;i<T.draws.length;i++) parts.push(T.draws[i][0]+' '+money(T.draws[i][1]));
+  var warn=T.after<0;
+  return '<div class="month-tally'+(warn?' warn':'')+'" aria-label="Fund tally for '+MONTHS[m]+': starts at '+money(T.before)+', plus $984 in, '+money(T.total)+' out, '+money(T.after)+' left">✎ in '+money(T.before)+' · +$984 · out '+money(T.total)+' — '+parts.join(' · ')+' → <b>'+money(T.after)+' left</b>'+(warn?' · ⚠ over — this month doesn\'t fit the fund yet':'')+'</div>';
+}
 function buildCalendar(filter){
   var grid=document.getElementById('calGrid'); var html='';
   for(var m=0;m<12;m++){
@@ -975,6 +1063,7 @@ function buildCalendar(filter){
     var hasMovies=monthMovies.length>0;
     html+='<section class="month-card'+((hasTrips||hasBirthday||hasMovies)?' has-trips':'')+'" data-month="'+m+'">';
     html+='<div class="month-head"><h3>'+MONTHS[m]+'</h3><span class="yr">2027</span></div>';
+    html+=tallyHTML(m);
     html+='<div class="dow"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div><div class="days">';
     for(var b=0;b<startDow;b++) html+='<div class="day blank">·</div>';
     for(var d=1;d<=daysIn;d++){
@@ -1007,7 +1096,10 @@ function buildCalendar(filter){
       var sharedDone={};
       for(var s in SHARED_NOTES){ var parts=s.split('-'); if(+parts[0]===m && !sharedDone[s] && sharedNoteVisible(s,filter)){ sharedDone[s]=1;
         html+='<div class="note-line"><span class="npin">'+PIN_SVG+'</span><span>'+SHARED_NOTES[s]+'</span></div>'; } }
-      if(m===1 && (!filter || filter==='all' || filter==='just-us')) html+='<div class="note-line"><span class="npin">'+PIN_SVG+'</span><span>Busch Gardens Fun Cards run Feb 12 – Sep 6 — go anytime!</span></div>';
+      if(m===1 && (!filter || filter==='all')) html+='<div class="note-line"><span class="npin">'+PIN_SVG+'</span><span>February — no trip: rebuild month, bucket back to $1,474 after the date night</span></div>';
+      if(m===2 && (!filter || filter==='all' || filter==='date-nights')) html+='<div class="note-line"><span class="mheart">'+HEART_SM_SVG+'</span><span>Mar — date night $125: Elias&rsquo;s birthday-getaway month (the getaway is March&rsquo;s date night)</span></div>';
+      if(m===4 && (!filter || filter==='all' || filter==='date-nights')) html+='<div class="note-line"><span class="mheart">'+HEART_SM_SVG+'</span><span>May — date night $125: Julie&rsquo;s birthday-getaway month (the getaway is May&rsquo;s date night)</span></div>';
+      if(m===4 && (!filter || filter==='all' || filter==='just-us')) html+='<div class="note-line"><span class="npin">'+PIN_SVG+'</span><span>Busch Gardens is Julie&rsquo;s birthday weekend — Fun Cards run Feb 12 – Sep 6, so a return visit later costs $0 more in tickets</span></div>';
       for(var mi=0;mi<monthMovies.length;mi++){ var mv=monthMovies[mi]; var isDN2=mv.cat==='date-nights'; html+='<div class="note-line movie-line">'+(isDN2?'<span class="mheart">'+HEART_SM_SVG+'</span>':'<span class="mfilm">'+FILM_SVG+'</span>')+(affordable(mv.cost)?'<span class="note-gdot" title="Doable today"></span>':'')+'<span>'+MONTHS[m].slice(0,3)+' '+mv.d+' — '+(isDN2?'date night':'movie night')+' · '+mv.catLabel+': '+mv.title+(mv.note?' '+mv.note:'')+(mv.flag?' — '+mv.flag:'')+' — '+mv.costNote+'</span></div>'; }
     } else {
       html+='<div class="empty-note">'+(EMPTY_NOTES[m]||'nothing pinned yet — dreaming')+'</div>';
@@ -1035,7 +1127,7 @@ function buildCards(filter){
   for(var mi2=0;mi2<MOVIES.length;mi2++){ var mv2=MOVIES[mi2];
     if(!movieMatchesFilter(mv2,filter)) continue;
     var isDNc=mv2.cat==='date-nights';
-    var detail = mv2.dinner ? ('Monthly date night — the Saturday of the third weekend, just Elias + Julie at a nice Lynchburg table. Budget: dinner for two under $100.' + (mv2.flag ? ' ' + mv2.flag : '')) : (isDNc ? 'Just Elias + Julie. Tickets: Elias ~$15, Julie free with Regal Unlimited, plus $30 in concessions. Prices are estimates.' : 'Family of 4 at the movies. Tickets: Elias ~$15 + Rosie ~$12 + Ezra ~$12 = ~$39, plus $30 in concessions. Julie\'s ticket is free with Regal Unlimited. Prices are estimates.');
+    var detail = mv2.dinner ? ('Monthly date night — the Saturday of the third weekend, just Elias + Julie at a nice Lynchburg table. Budget: $125 for the night, drawn from the bucket.' + (mv2.flag ? ' ' + mv2.flag : '')) : (isDNc ? 'This month\'s date night is a movie night — just Elias + Julie, inside the $125 date-night budget drawn from the bucket. Julie\'s ticket is free with Regal Unlimited.' : 'A standing family activity — we\'re watching every movie on the list. Family of 4 outing at ~$75, drawn from the bucket in its release month (real Regal nights run $54–$95; Julie\'s ticket is free with Regal Unlimited).');
     var posterImg = mv2.dinner ? (DN_PHOTOS[mv2.title]?'<img class="mc-photo" src="'+DN_PHOTOS[mv2.title]+'" alt="'+mv2.title+' — Lynchburg restaurant photo" loading="lazy">':'') : (POSTERS[mv2.title]?'<img class="mc-poster" src="'+POSTERS[mv2.title]+'" alt="'+mv2.title+' — official movie poster" loading="lazy">':'');
     html+='<div class="movie-card'+(isDNc?' datenight-card':'')+'">'
       +(posterImg || ('<div class="mc-banner">'+(isDNc?HEART_SM_SVG:FILM_SVG)+'<span style="font-family:Caveat,cursive;font-size:1.35rem;color:var(--brass)">'+(mv2.dinner?'date night — dinner for two ♡':(isDNc?'date night ♡':'family movie night'))+'</span></div>'))
@@ -1043,7 +1135,7 @@ function buildCards(filter){
       +'<h3>'+(affordable(mv2.cost)?gdotHTML():'')+mv2.title+'</h3><span class="tc-dates">'+MONTHS[mv2.m]+' '+mv2.d+', 2027</span>'
       +'<div class="mc-detail">'+detail+'</div>'
       +'<div class="tc-row"><span class="mc-cost">'+mv2.cost+'<small>est. total · '+(isDNc?'Elias + Julie':'Family of 4')+'</small></span><span class="tc-note">'+mv2.costNote+'</span></div>'
-      +'<span class="plan-badge">'+PIN_SVG+'<span>From the $12k entertainment budget</span></span>'
+      +'<span class="plan-badge">'+PIN_SVG+'<span>Drawn from the vacation bucket — see the month tally</span></span>'
       +'</div></div>';
   }
   wrap.innerHTML=html || '<p style="color:var(--ink-soft)">No trips in this group yet.</p>';
@@ -1052,10 +1144,10 @@ function buildCards(filter){
 function showTrip(id){
   var t=tripById(id); if(!t) return;
   var also='';
-  if(t.id==='disney') also='<div class="alt-box"><span class="hand">pen note — the same trip, other windows</span>January 24–28, 2027 runs ~$3,675 (room $657 · tickets ~$2,181 · transport ~$837). September 12–16, 2027 runs ~$3,385 (room $817 · tickets ~$1,734 · transport ~$834) — it ends on Rosie\'s Sep 16 birthday, but mid-September is peak hurricane season. December stays the pick: Christmas in the parks, and a whole year to save for it.</div>';
-  if(t.id==='elpaso') also='<div class="alt-box"><span class="hand">pen note — the runner-up week</span>Feb 21–28, 2027 prices at $2,772 — $58 cheaper, but the flight home lands at 11:25 PM with a 2-hour drive. September stays the pick.</div>';
-  if(t.id.indexOf('couples-')===0) also='<div class="alt-box"><span class="hand">weekends only — no time off</span>Any Friday-night-to-Sunday weekend works; the penciled windows are winter (Fri Jan 29 – Sun Jan 31, 2027) and spring (Fri Apr 16 – Sun Apr 18, 2027). All five couples cities share the rule — pick one city per weekend. Prices are 2-night weekend estimates.</div>';
-  if(t.cat==='caribbean') also='<div class="alt-box"><span class="hand">Caribbean week — Sep 7–11, 2027</span>Six stays, one island to pick: Jamaica ×2, Punta Cana, Bahamas, Grenada ×2. Passports for all four travelers are the longest lead-time item — start them early. September is hurricane season everywhere in the Caribbean: flexible rates + travel insurance.</div>';
+  if(t.id==='disney') also='<div class="alt-box"><span class="hand">pen note — why December, not the cheaper September</span>September Disney runs ~$3,385 (~$715 cheaper, lowest prices of the year) but it collides with San Antonio\'s window, uses the second vacation week early, and lands in peak hurricane season. December stays the pick: Christmas in the parks, and December\'s tally covers the ~$4,100 cost plus that month\'s date night, ending the year ~$763 ahead.</div>';
+  if(t.id==='elpaso') also='<div class="alt-box"><span class="hand">pen note — the named swap</span>Not scheduled in 2027. If San Antonio falls through, this Sep 12–19 week ($2,829) slides into the same Vacation Week 1 slot. The Feb 21–28 alternative ($2,772) is out: it exceeds the February bucket and lands home ~1:30 AM.</div>';
+  if(t.id.indexOf('couples-')===0) also='<div class="alt-box"><span class="hand">the scheduled couples pair</span>Only two couples trips are scheduled in 2027: Asheville Thu Jan 28 – Sun Jan 31 ($994, winter) and Greenville Thu Apr 15 – Sun Apr 18 ($851, spring) — the cheapest researched pairing at $1,845 combined. Charlotte, Raleigh and DC stay on the dream board, not scheduled in 2027.</div>';
+  if(t.cat==='caribbean') also='<div class="alt-box"><span class="hand">pen note — the big-trip slot</span>Ocean Coral Spring (Jamaica, ~$3,900) and Sunscape Coco (Punta Cana, ~$4,000) are two of the seven choices for the year\'s single just-us big-trip slot — Disney holds the slot, and only one trip gets taken. Both include all food; Disney\'s $4,100 does not (~$4,400–$4,600 true cost). The other Caribbean stays (Royalton, Bahamas, Grenada ×2) stay on the dream board. Passports for all four are the longest lead-time item.</div>';
   var attrs='';
   for(var i=0;i<t.attractions.length;i++) attrs+='<li><span class="apin">'+PIN_SVG+'</span><span>'+t.attractions[i]+'</span></li>';
   document.getElementById('detailView').innerHTML =
@@ -1128,11 +1220,11 @@ function updateFund(fromInput){
   document.getElementById('fundFill').style.width=(v/FUND_GOAL*100)+'%';
   var fh=document.getElementById('fundFillHero'); if(fh) fh.style.width=(v/FUND_GOAL*100)+'%';
   var sh=document.getElementById('fundSavedHero'); if(sh) sh.textContent=Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,',');
-  var hn=document.getElementById('fundHeroNote'); if(hn) hn.setAttribute('aria-label','Entertainment fund: $'+Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,',')+' of $12,000 saved');
+  var hn=document.getElementById('fundHeroNote'); if(hn) hn.setAttribute('aria-label','Vacation bucket: $'+Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,',')+' saved, grows about $984 a month');
   document.getElementById('fundBar').setAttribute('aria-valuenow',Math.round(v));
   document.getElementById('fundPct').textContent=Math.round(v/FUND_GOAL*100)+'%';
-  document.getElementById('fundToGo').textContent=money(Math.max(0,FUND_GOAL-v));
-  document.getElementById('fundToCommitted').textContent=money(Math.max(0,FUND_COMMITTED-v));
+  var _tg=document.getElementById('fundToGo'); if(_tg) _tg.textContent=money(Math.max(0,FUND_GOAL-v));
+  var _tc=document.getElementById('fundToCommitted'); if(_tc) _tc.textContent=money(Math.max(0,FUND_COMMITTED-v));
   var dc=doableCount();
   document.getElementById('fundDoable').textContent=dc+(dc===1?' board item':' board items');
   buildCalendar(curFilter); buildCards(curFilter);

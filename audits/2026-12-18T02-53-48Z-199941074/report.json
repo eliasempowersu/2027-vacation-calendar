@@ -1,0 +1,694 @@
+{
+  "ok": true,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/",
+  "duration_ms": 13472.531023,
+  "output_dir": "/home/hatch/workspace/ts-spaces/2027-vacation-calendar/audits/2026-12-18T02-53-48Z-199941074",
+  "nav_status": 200,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/2027-vacation-calendar/audits/2026-12-18T02-53-48Z-199941074/screenshot.png",
+      "fullpage_screenshot_path": "/home/hatch/workspace/ts-spaces/2027-vacation-calendar/audits/2026-12-18T02-53-48Z-199941074/screenshot-full.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/2027-vacation-calendar/audits/2026-12-18T02-53-48Z-199941074/screenshot-mobile.png"
+    }
+  },
+  "targets": null,
+  "mobile_layout": {
+    "viewport_width": 390,
+    "scroll_width": 390,
+    "overflow_px": 0,
+    "widest_selector": null,
+    "verdict": "pass"
+  },
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [
+      {
+        "tag": "span",
+        "text": "winter — Asheville's cheapest window",
+        "kind": "text_truncated",
+        "overflow_px": 132,
+        "bbox": [
+          515,
+          1663,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "winter — Asheville's cheapest window",
+        "kind": "text_truncated",
+        "overflow_px": 132,
+        "bbox": [
+          574,
+          1663,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "winter — Asheville's cheapest window",
+        "kind": "text_truncated",
+        "overflow_px": 132,
+        "bbox": [
+          634,
+          1663,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "winter — Asheville's cheapest window",
+        "kind": "text_truncated",
+        "overflow_px": 132,
+        "bbox": [
+          277,
+          1703,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "spring at Hotel Hartness ♡",
+        "kind": "text_truncated",
+        "overflow_px": 79,
+        "bbox": [
+          989,
+          2078,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "spring at Hotel Hartness ♡",
+        "kind": "text_truncated",
+        "overflow_px": 79,
+        "bbox": [
+          1048,
+          2078,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "spring at Hotel Hartness ♡",
+        "kind": "text_truncated",
+        "overflow_px": 79,
+        "bbox": [
+          1108,
+          2078,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "spring at Hotel Hartness ♡",
+        "kind": "text_truncated",
+        "overflow_px": 79,
+        "bbox": [
+          751,
+          2118,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "for KING + COUNTRY in Wilmington",
+        "kind": "text_truncated",
+        "overflow_px": 137,
+        "bbox": [
+          574,
+          2580,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "for KING + COUNTRY in Wilmington",
+        "kind": "text_truncated",
+        "overflow_px": 137,
+        "bbox": [
+          634,
+          2580,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "for KING + COUNTRY in Wilmington",
+        "kind": "text_truncated",
+        "overflow_px": 137,
+        "bbox": [
+          277,
+          2620,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Julie's birthday weekend",
+        "kind": "text_truncated",
+        "overflow_px": 68,
+        "bbox": [
+          574,
+          2620,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Julie's birthday weekend",
+        "kind": "text_truncated",
+        "overflow_px": 68,
+        "bbox": [
+          277,
+          2660,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Raleigh stadium night",
+        "kind": "text_truncated",
+        "overflow_px": 54,
+        "bbox": [
+          929,
+          2580,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Spider-Verse",
+        "kind": "text_truncated",
+        "overflow_px": 5,
+        "bbox": [
+          1048,
+          2620,
+          55,
+          10
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Man of Tomorrow",
+        "kind": "text_truncated",
+        "overflow_px": 35,
+        "bbox": [
+          574,
+          3297,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "our anniversary weekend ♡",
+        "kind": "text_truncated",
+        "overflow_px": 83,
+        "bbox": [
+          574,
+          3417,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "our anniversary weekend ♡",
+        "kind": "text_truncated",
+        "overflow_px": 83,
+        "bbox": [
+          634,
+          3417,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "our anniversary weekend ♡",
+        "kind": "text_truncated",
+        "overflow_px": 83,
+        "bbox": [
+          751,
+          3257,
+          55,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Crown's Ember",
+        "kind": "text_truncated",
+        "overflow_px": 23,
+        "bbox": [
+          1108,
+          3337,
+          55,
+          11
+        ]
+      }
+    ],
+    "mobile": [
+      {
+        "tag": "span",
+        "text": "The Dahlia",
+        "kind": "text_truncated",
+        "overflow_px": 14,
+        "bbox": [
+          310,
+          2602,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "winter — Asheville's cheapest window",
+        "kind": "text_truncated",
+        "overflow_px": 146,
+        "bbox": [
+          220,
+          2682,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "winter — Asheville's cheapest window",
+        "kind": "text_truncated",
+        "overflow_px": 146,
+        "bbox": [
+          265,
+          2682,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "winter — Asheville's cheapest window",
+        "kind": "text_truncated",
+        "overflow_px": 146,
+        "bbox": [
+          310,
+          2682,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "winter — Asheville's cheapest window",
+        "kind": "text_truncated",
+        "overflow_px": 146,
+        "bbox": [
+          39,
+          2722,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Isabella's",
+        "kind": "text_truncated",
+        "overflow_px": 5,
+        "bbox": [
+          310,
+          3138,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "spring at Hotel Hartness ♡",
+        "kind": "text_truncated",
+        "overflow_px": 93,
+        "bbox": [
+          220,
+          4182,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "spring at Hotel Hartness ♡",
+        "kind": "text_truncated",
+        "overflow_px": 93,
+        "bbox": [
+          265,
+          4182,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "spring at Hotel Hartness ♡",
+        "kind": "text_truncated",
+        "overflow_px": 93,
+        "bbox": [
+          310,
+          4182,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "spring at Hotel Hartness ♡",
+        "kind": "text_truncated",
+        "overflow_px": 93,
+        "bbox": [
+          39,
+          4222,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "for KING + COUNTRY in Wilmington",
+        "kind": "text_truncated",
+        "overflow_px": 151,
+        "bbox": [
+          265,
+          4725,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "for KING + COUNTRY in Wilmington",
+        "kind": "text_truncated",
+        "overflow_px": 151,
+        "bbox": [
+          310,
+          4725,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "for KING + COUNTRY in Wilmington",
+        "kind": "text_truncated",
+        "overflow_px": 151,
+        "bbox": [
+          39,
+          4765,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Julie's birthday weekend",
+        "kind": "text_truncated",
+        "overflow_px": 82,
+        "bbox": [
+          265,
+          4765,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Julie's birthday weekend",
+        "kind": "text_truncated",
+        "overflow_px": 82,
+        "bbox": [
+          39,
+          4805,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Raleigh stadium night",
+        "kind": "text_truncated",
+        "overflow_px": 68,
+        "bbox": [
+          174,
+          5333,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Spider-Verse",
+        "kind": "text_truncated",
+        "overflow_px": 19,
+        "bbox": [
+          265,
+          5373,
+          41,
+          10
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Man of Tomorrow",
+        "kind": "text_truncated",
+        "overflow_px": 49,
+        "bbox": [
+          265,
+          6153,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "our anniversary weekend ♡",
+        "kind": "text_truncated",
+        "overflow_px": 97,
+        "bbox": [
+          265,
+          6273,
+          41,
+          11
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "our anniversary weekend ♡",
+        "kind": "text_truncated",
+        "overflow_px": 97,
+        "bbox": [
+          310,
+          6273,
+          41,
+          11
+        ]
+      }
+    ]
+  },
+  "images": {
+    "total": 59,
+    "broken": [],
+    "duplicate": [
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/family-lake.jpg",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/family-boat.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/family-stars.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/family-sombrero.jpg",
+        "count": 3
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/family-onesie.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/family-park.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/family-arena.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/disney.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/jamaica.jpg",
+        "count": 2
+      },
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/san-antonio.jpg",
+        "count": 2
+      }
+    ],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/family-lake.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/family-boat.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/family-stars.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/family-sombrero.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/family-onesie.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-c8aa6082-760c-4963-9705-2a82e4f0968c/assets/family-park.jpg"
+    ],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [],
+  "console_warnings": [],
+  "external_fetch_failures": 2,
+  "external_fetch_failure_samples": [
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@500;600;700&family=Jost:wght@400;500;600&display=swap)",
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@500;600;700&family=Jost:wght@400;500;600&display=swap)"
+  ],
+  "blocked_requests": [],
+  "external_requests": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@500;600;700&family=Jost:wght@400;500;600&display=swap",
+      "method": "GET",
+      "resource_type": "stylesheet"
+    }
+  ],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 4008,
+      "bytes_down": 4662
+    },
+    {
+      "host": "fonts.googleapis.com",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 0,
+      "bytes_down": 0,
+      "policy_denied": true
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 26,
+  "aria_snapshot": "- figure \"the lake house\":\n  - img \"Julie with Rosie and Ezra on the lake house pool deck, the lake behind them\"\n  - text: the lake house\n- figure \"boat day\":\n  - img \"Pontoon boat day on the lake — Elias holding the little one while Ezra waves\"\n  - text: boat day\n- figure \"to the stars\":\n  - img \"Ezra posing in a spaceship cockpit display\"\n  - text: to the stars\n- figure \"sombrero twins\":\n  - img \"Rosie and Julie in matching sombreros, making faces at the camera\"\n  - text: sombrero twins\n- figure \"onesie night\":\n  - img \"Onesie night — Julie and friends in pajama onesies, smiling indoors\"\n  - text: onesie night\n- figure \"park day\":\n  - img \"Elias and Ezra smiling in a selfie at a theme park\"\n  - text: park day\n- figure \"arena night\":\n  - img \"Black-and-white family group selfie at an arena\"\n  - text: arena night\n- button \"TV mode\":\n  - img\n  - text: TV mode\n- banner:\n  - figure \"the lake house\":\n    - img \"Julie with Rosie and Ezra on the lake house pool deck, the lake behind them\"\n    - text: the lake house\n  - figure \"sombrero twins\":\n    - img \"Rosie and Julie in matching sombreros, making faces at the camera\"\n    - text: sombrero twins\n  - text: The David Family · Personal Archive · 2027\n  - heading \"Our 2027 — A Year of Journeys\" [level=1]:\n    - text: Our 2027 —\n    - emphasis: A Year of Journeys\n  - paragraph: Re-planned around the vacation bucket — a trip is pinned only in a month where the bucket covers it in full. No borrowing. Tap any pin to open the trip.\n  - text: \"✈ Elias & Julie Rosie, 11 Ezra, 9 Home base: Forest, Virginia the bucket decides when →\"\n  - button \"The Plan — how the trips get paid for →\"\n  - 'img \"Vacation bucket: $750 saved, grows about $984 a month\"': \"✎ Vacation bucket: $750 to start · + ~$984/mo\"\n  - figure \"the big one — Disney, Dec 5!\":\n    - img \"Cinderella Castle at Magic Kingdom, Orlando\"\n    - text: the big one — Disney, Dec 5!\n  - figure \"dream board — curry goat country ♡\":\n    - img \"All-inclusive resorts on the turquoise coast of Montego Bay, Jamaica\"\n    - text: dream board — curry goat country ♡\n  - figure \"River Walk evenings\":\n    - img \"San Antonio River Walk at dusk with colorful umbrellas\"\n    - text: River Walk evenings\n  - text: 5 Scheduled trips 2 Vacation weeks 3 Next in line ~$3,088 Left at year-end The Rule · No Borrowing\n  - heading \"The bucket decides when\" [level=3]\n  - paragraph: The vacation bucket starts at $750 and grows ~$984 a month (10% of household income). A trip is pinned only in a month where the balance before the trip covers the trip in full — with money left standing after. January’s family weeks looked good on price, but the bucket held only $1,734 then, so they moved to when they can be paid for, not borrowed for.\n  - group \"Filter trips\":\n    - button \"All trips\"\n    - button \"Family visits\"\n    - button \"Just-us family\"\n    - button \"Caribbean\"\n    - button \"Couples getaways\"\n    - button \"Movies\"\n    - button \"Date Nights\"\n- heading \"The Annual Calendar\" [level=2]\n- paragraph: Every month of 2027, the way it looks in the planner.\n- text: — pins are trips, ink is us —\n- heading \"January\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15\n- img\n- text: 16 The Dahlia 17 18 19 20 21 22 23 24 25 26 27\n- 'button \"January 28: Asheville\"':\n  - img\n  - text: 28 winter — Asheville's cheapest window\n- 'button \"January 29: Asheville\"':\n  - img\n  - text: 29 winter — Asheville's cheapest window\n- 'button \"January 30: Asheville\"':\n  - img\n  - text: 30 winter — Asheville's cheapest window\n- 'button \"January 31: Asheville\"':\n  - img\n  - text: 31 winter — Asheville's cheapest window\n- img\n- text: Jan 28 —\n- button \"Asheville\"\n- text: · winter — Asheville's cheapest window · weekend — scheduled\n- img\n- text: \"Jan 16 — date night · Date Nights — Elias + Julie: The Dahlia — January date night — early and local. — dinner for two under $100 — monthly date-night budget\"\n- heading \"February\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19\n- img\n- text: 20 Isabella's 21 22 23 24 25 26 27 28\n- img\n- text: \"February — no trip: rebuild month, bucket back to $1,724\"\n- img\n- text: \"Feb 20 — date night · Date Nights — Elias + Julie: Isabella's Italian Trattoria — dinner for two under $100 — monthly date-night budget\"\n- heading \"March\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18\n- img\n- text: 19 Sonic 4 20 21 22 23 24 25 Elias 26 27 28 29 30 31 March 25 — Elias's birthday\n- img\n- text: Mar 25 —\n- button \"Elias's Birthday Getaway\"\n- text: · Elias's birthday getaway ♡ · weekend — no time off\n- img\n- text: \"March — no trip: rebuild month, bucket back to $2,708\"\n- img\n- text: \"Mar 19 — movie night · Movies — Family Movie Night: Sonic the Hedgehog 4 — about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate\"\n- heading \"April\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8\n- img\n- text: 9 Odyssey 10 11 12 13 14\n- 'button \"April 15: Greenville\"':\n  - img\n  - text: 15 spring at Hotel Hartness ♡\n- 'button \"April 16: Greenville\"':\n  - img\n  - text: 16 spring at Hotel Hartness ♡\n- 'button \"April 17: Greenville\"':\n  - img\n  - img\n  - text: 17 spring at Hotel Hartness ♡\n- 'button \"April 18: Greenville\"':\n  - img\n  - text: 18 spring at Hotel Hartness ♡\n- text: 19 20 21 22 23 24 25 26 27 28 29 30\n- img\n- text: Apr 15 —\n- button \"Greenville\"\n- text: · spring at Hotel Hartness ♡ · weekend — scheduled\n- img\n- text: \"Apr 9 — movie night · Movies — Family Movie Night: Adventures in Odyssey: The Movie — about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate\"\n- img\n- text: \"Apr 17 — date night · Date Nights — Elias + Julie: Waterstone Pizza — dinner for two under $100 — monthly date-night budget\"\n- heading \"May\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6\n- 'button \"May 7: Julie''s Birthday Getaway\"':\n  - img\n  - text: 7 for KING + COUNTRY in Wilmington\n- 'button \"May 8: Julie''s Birthday Getaway\"':\n  - img\n  - text: 8 for KING + COUNTRY in Wilmington\n- 'button \"May 9: Julie''s Birthday Getaway\"':\n  - img\n  - text: 9 for KING + COUNTRY in Wilmington\n- text: 10 11 12 13\n- 'button \"May 14: Busch Gardens\"':\n  - img\n  - text: 14 Julie's birthday weekend\n- text: 15 Julie ♡\n- 'button \"May 16: Busch Gardens\"':\n  - img\n  - text: 16 Julie's birthday weekend\n- text: 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 May 15 — Julie's Birthday ♡\n- img\n- text: May 7 —\n- button \"Julie's Birthday Getaway\"\n- text: · for KING + COUNTRY in Wilmington! · weekend — no time off\n- img\n- text: May 14 —\n- button \"Busch Gardens\"\n- text: · Julie's birthday weekend! ♡ · Julie's birthday weekend\n- img\n- text: Busch Gardens is Julie’s birthday weekend — Fun Cards run Feb 12 – Sep 6, so a return visit later costs $0 more in tickets\n- heading \"June\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8\n- 'button \"June 9: Forrest Frank + Phil Wickham\"':\n  - img\n  - text: 9 Raleigh stadium night\n- text: \"10\"\n- img\n- text: 11 Dragon 2 12 13 14 15 16 17\n- img\n- text: 18 Spider-Verse\n- img\n- text: 19 Truss 20 21 22 23 24 25 26 27 28 29\n- img\n- text: 30 Shrek 5\n- img\n- text: Jun 9 —\n- button \"Forrest Frank + Phil Wickham\"\n- text: · Raleigh stadium night! · weeknight show\n- img\n- text: \"Jun 11 — movie night · Movies — Family Movie Night: How to Train Your Dragon 2 — about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate\"\n- img\n- text: \"Jun 18 — movie night · Movies — Family Movie Night: Spider-Man: Beyond the Spider-Verse — about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate\"\n- img\n- text: \"Jun 19 — date night · Date Nights — Elias + Julie: Truss Restaurant — dinner for two under $100 — monthly date-night budget\"\n- img\n- text: \"Jun 30 — movie night · Movies — Family Movie Night: Shrek 5 — about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate\"\n- heading \"July\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8\n- img\n- text: 9 Man of Tomorrow 10 11 12 13 14 15 16\n- img\n- text: 17 Skyline 18 19 20 21 22 23 24 25 26 27 28 29\n- 'button \"July 30: Anniversary Weekend\"':\n  - img\n  - text: 30 our anniversary weekend ♡\n- 'button \"July 31: Anniversary Weekend\"':\n  - img\n  - text: 31 our anniversary weekend ♡\n- img\n- text: Jul 30 —\n- button \"Anniversary Weekend\"\n- text: · our anniversary weekend ♡ · weekend — no time off\n- img\n- text: \"Jul 9 — date night · Date Nights — Elias + Julie: Man of Tomorrow — about $45 per date night (1 ticket + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate\"\n- img\n- text: \"Jul 17 — date night · Date Nights — Elias + Julie: Skyline (The Virginian rooftop) — dinner for two under $100 — monthly date-night budget\"\n- heading \"August\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa\n- 'button \"August 1: Anniversary Weekend\"':\n  - img\n  - text: 1 our anniversary weekend ♡\n- text: 2 3 4 5\n- img\n- text: 6 Bluey 7 8 9 10 11 12 13 14 15 16 17 18 19 20\n- img\n- text: 21 Crown's Ember 22 23 24 25 26 27 28\n- 'button \"August 29: San Antonio\"':\n  - img\n  - text: 29 visiting Julie's family ♡ · ~97°F — early starts\n- text: 30 31\n- img\n- text: Aug 29 —\n- button \"San Antonio\"\n- text: · visiting Julie's family ♡ · ~97°F — early starts! · Vacation Week 1\n- img\n- text: Aug 1 —\n- button \"Anniversary Weekend\"\n- text: · our anniversary weekend ♡ · weekend — no time off\n- img\n- text: \"Aug 6 — movie night · Movies — Family Movie Night: The Bluey Movie — about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate\"\n- img\n- text: \"Aug 21 — date night · Date Nights — Elias + Julie: The Crown's Ember — dinner for two under $100 — monthly date-night budget\"\n- heading \"September\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 Rosie ★ 17\n- img\n- text: 18 El Jefe 19 20 Ezra 21 22 23 24 25 26 27 28 29 30 September 16 — Rosie's birthday ★ September 20 — Ezra's birthday\n- img\n- text: \"Sep 18 — date night · Date Nights — Elias + Julie: El Jefe Taqueria — dinner for two under $100 — monthly date-night budget\"\n- heading \"October\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15\n- img\n- text: 16 Neighbors Place 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31\n- img\n- text: \"Oct 16 — date night · Date Nights — Elias + Julie: The Neighbors Place — dinner for two under $100 — monthly date-night budget\"\n- heading \"November\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19\n- img\n- text: 20 Dish 21 22 23\n- img\n- text: 24 Frozen III 25 26 27 28 29 30\n- img\n- text: \"Nov 20 — date night · Date Nights — Elias + Julie: Dish — dinner for two under $100 — monthly date-night budget\"\n- img\n- text: \"Nov 24 — movie night · Movies — Family Movie Night: Frozen III (Thanksgiving week) — about $70 for the family (3 tickets + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate\"\n- heading \"December\" [level=3]\n- text: 2027 Su Mo Tu We Th Fr Sa 1 2 3 4\n- 'button \"December 5: Disney World\"':\n  - img\n  - text: 5 Disney at Christmas — paid in full by December\n- text: 6 7 8 9 10 11 12 13 14 15 16\n- img\n- text: 17 Secret Wars\n- img\n- text: 18 Bootleggers 19 20 21 22 23 24 25 26 27 28 29 30 31\n- img\n- text: Dec 5 —\n- button \"Disney World\"\n- text: · Disney at Christmas — paid in full by December · Vacation Week 2\n- img\n- text: \"Dec 17 — date night · Date Nights — Elias + Julie: Avengers: Secret Wars — about $45 per date night (1 ticket + $30 concessions; Julie's ticket is free with Regal Unlimited) — estimate\"\n- img\n- text: \"Dec 18 — date night · Date Nights — Elias + Julie: Bootleggers — dinner for two under $100 — monthly date-night budget\"\n- heading \"Every Trip, Pinned & Penned\" [level=2]\n- paragraph: Tap a card to open its page — hotel, room, cost, and things to do.\n- button \"Week 2 · Scheduled Cinderella Castle at Magic Kingdom, Orlando Just-Us Family Vacation Disney World Sun Dec 5 – Thu Dec 9, 2027 Disney's All-Star Movies Resort ~$4,100 est. total · Family of 4 Disney at Christmas — paid in full by December Vacation Week 2 · Scheduled — bucket $6,204 → $2,104 Vacation Week 2 · Scheduled\":\n  - text: Week 2 · Scheduled\n  - img \"Cinderella Castle at Magic Kingdom, Orlando\"\n  - text: Just-Us Family Vacation\n  - heading \"Disney World\" [level=3]\n  - text: Sun Dec 5 – Thu Dec 9, 2027 Disney's All-Star Movies Resort ~$4,100 est. total · Family of 4 Disney at Christmas — paid in full by December\n  - img\n  - text: Vacation Week 2 · Scheduled — bucket $6,204 → $2,104 Vacation Week 2 · Scheduled\n- button \"San Antonio River Walk at dusk Family Visit — Julie's sister-in-law San Antonio Sun Aug 29 – Sun Sep 5, 2027 Element by Marriott San Antonio Riverwalk ~$2,625 est. total · Family of 4 visiting Julie's family ♡ · ~97°F — early starts! Vacation Week 1 · Scheduled — bucket $5,877 → $3,252 Vacation Week 1 · Scheduled\":\n  - img \"San Antonio River Walk at dusk\"\n  - text: Family Visit — Julie's sister-in-law\n  - heading \"San Antonio\" [level=3]\n  - text: Sun Aug 29 – Sun Sep 5, 2027 Element by Marriott San Antonio Riverwalk ~$2,625 est. total · Family of 4 visiting Julie's family ♡ · ~97°F — early starts!\n  - img\n  - text: Vacation Week 1 · Scheduled — bucket $5,877 → $3,252 Vacation Week 1 · Scheduled\n- button \"La Jolla Cove coastline in San Diego, California Family Visit — Julie's aunt San Diego Not scheduled in 2027 The DEXTRO Little Italy, BW Premier Collection $2,420 est. total · Family of 4 first in line for Jan 2028 Dream board — not scheduled in 2027 · First in line Jan 2028 Dream board — first in line for Jan 2028, not scheduled in 2027\":\n  - img \"La Jolla Cove coastline in San Diego, California\"\n  - text: Family Visit — Julie's aunt\n  - heading \"San Diego\" [level=3]\n  - text: Not scheduled in 2027 The DEXTRO Little Italy, BW Premier Collection $2,420 est. total · Family of 4 first in line for Jan 2028\n  - img\n  - text: Dream board — not scheduled in 2027 · First in line Jan 2028 Dream board — first in line for Jan 2028, not scheduled in 2027\n- button \"Alternate Only Entrance portal of Universal Epic Universe, Orlando Just-Us Family Vacation Universal Orlando Not scheduled in 2027 Universal Terra Luna Resort ~$3,059 est. total · Family of 4 alternate only — if Disney is dropped Dream board — alternate only, not scheduled in 2027 Dream board — alternate only, not scheduled in 2027\":\n  - text: Alternate Only\n  - img \"Entrance portal of Universal Epic Universe, Orlando\"\n  - text: Just-Us Family Vacation\n  - heading \"Universal Orlando\" [level=3]\n  - text: Not scheduled in 2027 Universal Terra Luna Resort ~$3,059 est. total · Family of 4 alternate only — if Disney is dropped\n  - img\n  - text: Dream board — alternate only, not scheduled in 2027 Dream board — alternate only, not scheduled in 2027\n- 'button \"Scheduled Falls Park waterfall at dawn in downtown Greenville, South Carolina Couples Getaway — Elias + Julie Greenville Thu Apr 15 – Sun Apr 18, 2027 Hotel Hartness $851 est. total · Couples · 2 spring at Hotel Hartness ♡ Couples #2 · Scheduled — bucket $3,692 → $2,841 Weekend — no time off · Scheduled\"':\n  - text: Scheduled\n  - img \"Falls Park waterfall at dawn in downtown Greenville, South Carolina\"\n  - text: Couples Getaway — Elias + Julie\n  - heading \"Greenville\" [level=3]\n  - text: Thu Apr 15 – Sun Apr 18, 2027 Hotel Hartness $851 est. total · Couples · 2 spring at Hotel Hartness ♡\n  - img\n  - text: \"Couples #2 · Scheduled — bucket $3,692 → $2,841 Weekend — no time off · Scheduled\"\n- button \"Charlotte, North Carolina skyline at dusk Couples Getaway — Elias + Julie Charlotte Not scheduled in 2027 JW Marriott Charlotte $893 / $928 est. total · Couples · 2 dream board — not scheduled in 2027 Dream board — not scheduled in 2027 Dream board — not scheduled in 2027\":\n  - img \"Charlotte, North Carolina skyline at dusk\"\n  - text: Couples Getaway — Elias + Julie\n  - heading \"Charlotte\" [level=3]\n  - text: Not scheduled in 2027 JW Marriott Charlotte $893 / $928 est. total · Couples · 2 dream board — not scheduled in 2027\n  - img\n  - text: Dream board — not scheduled in 2027 Dream board — not scheduled in 2027\n- 'button \"Scheduled Biltmore Estate in Asheville, North Carolina Couples Getaway — Elias + Julie Asheville Thu Jan 28 – Sun Jan 31, 2027 The Restoration Asheville $994 est. total · Couples · 2 winter — Asheville''s cheapest window Couples #1 · Scheduled — bucket $1,734 → $740 Weekend — no time off · Scheduled\"':\n  - text: Scheduled\n  - img \"Biltmore Estate in Asheville, North Carolina\"\n  - text: Couples Getaway — Elias + Julie\n  - heading \"Asheville\" [level=3]\n  - text: Thu Jan 28 – Sun Jan 31, 2027 The Restoration Asheville $994 est. total · Couples · 2 winter — Asheville's cheapest window\n  - img\n  - text: \"Couples #1 · Scheduled — bucket $1,734 → $740 Weekend — no time off · Scheduled\"\n- button \"Downtown Raleigh, North Carolina skyline at dusk Couples Getaway — Elias + Julie Doable today Raleigh Not scheduled in 2027 The Casso, Raleigh — Tribute Portfolio $623 / $785 est. total · Couples · 2 dream board — not scheduled in 2027 Dream board — not scheduled in 2027 Dream board — not scheduled in 2027\":\n  - img \"Downtown Raleigh, North Carolina skyline at dusk\"\n  - text: Couples Getaway — Elias + Julie\n  - heading \"Doable today Raleigh\" [level=3]: Raleigh\n  - text: Not scheduled in 2027 The Casso, Raleigh — Tribute Portfolio $623 / $785 est. total · Couples · 2 dream board — not scheduled in 2027\n  - img\n  - text: Dream board — not scheduled in 2027 Dream board — not scheduled in 2027\n- button \"The Wharf waterfront in Washington, DC at sunset Couples Getaway — Elias + Julie Washington, DC Not scheduled in 2027 Pendry Washington DC — The Wharf $935 / $1,930 est. total · Couples · 2 dream board — not scheduled in 2027 Dream board — not scheduled in 2027 Dream board — not scheduled in 2027\":\n  - img \"The Wharf waterfront in Washington, DC at sunset\"\n  - text: Couples Getaway — Elias + Julie\n  - heading \"Washington, DC\" [level=3]\n  - text: Not scheduled in 2027 Pendry Washington DC — The Wharf $935 / $1,930 est. total · Couples · 2 dream board — not scheduled in 2027\n  - img\n  - text: Dream board — not scheduled in 2027 Dream board — not scheduled in 2027\n- button \"Peaks of Otter Lodge on Abbott Lake, Blue Ridge Parkway, Virginia — one idea for the birthday weekend Couples Getaway — Birthday Doable today Elias's Birthday Getaway Thu Mar 25, 2027 A short weekend away — pick from the couples list, or somewhere new $500 est. total · Couples · 2 Elias's birthday getaway ♡ Birthday getaway — $500 budget · This month's date night Weekend — no time off\":\n  - img \"Peaks of Otter Lodge on Abbott Lake, Blue Ridge Parkway, Virginia — one idea for the birthday weekend\"\n  - text: Couples Getaway — Birthday\n  - heading \"Doable today Elias's Birthday Getaway\" [level=3]: Elias's Birthday Getaway\n  - text: Thu Mar 25, 2027 A short weekend away — pick from the couples list, or somewhere new $500 est. total · Couples · 2 Elias's birthday getaway ♡\n  - img\n  - text: Birthday getaway — $500 budget · This month's date night Weekend — no time off\n- button \"The Wilmington, North Carolina Riverwalk along the Cape Fear River at golden hour Couples Getaway — Birthday Doable today Julie's Birthday Getaway Fri May 7 – Sun May 9, 2027 Live Oak Bank Pavilion — for KING + COUNTRY, Sun May 9 $500 est. total · Couples · 2 for KING + COUNTRY in Wilmington! Birthday getaway — $500 budget · This month's date night Weekend — no time off\":\n  - img \"The Wilmington, North Carolina Riverwalk along the Cape Fear River at golden hour\"\n  - text: Couples Getaway — Birthday\n  - heading \"Doable today Julie's Birthday Getaway\" [level=3]: Julie's Birthday Getaway\n  - text: Fri May 7 – Sun May 9, 2027 Live Oak Bank Pavilion\n… (aria snapshot truncated at 20000 chars)",
+  "document_text": {
+    "path": "/home/hatch/workspace/ts-spaces/2027-vacation-calendar/audits/2026-12-18T02-53-48Z-199941074/document-text.txt",
+    "chars": 38732,
+    "truncated": false,
+    "visible_words": 4153
+  },
+  "audit_session_id": "e56bdbe2-6ba7-4041-96a5-3813044203f4",
+  "readiness": {
+    "desktop": {
+      "settled": true,
+      "settle_ms": 1226,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    },
+    "mobile": {
+      "settled": true,
+      "settle_ms": 1221,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    }
+  },
+  "color_scheme": {
+    "declared": "light dark",
+    "media_dependent": null,
+    "dark_frame": false
+  },
+  "mobile_ms": 3897.690385,
+  "cold_launch_ms": 3000.411715,
+  "desktop_ms": 9272.463403,
+  "quality_probes_telemetry": {
+    "probes_measured": true,
+    "probes_desktop_complete": true,
+    "probes_mobile_complete": true,
+    "probes_timed_out": false,
+    "probes_surfaced": false,
+    "probes_ms": 441,
+    "contrast_light_count": 6,
+    "contrast_dark_count": 6,
+    "mobile_small_text_count": 10,
+    "mobile_small_targets_count": 10,
+    "unnamed_controls_count": 0,
+    "unlabeled_inputs_count": 0,
+    "hidden_focus_outline_count": 0,
+    "broken_local_images_count": 0,
+    "narrow_column": false,
+    "width_utilization_pct": 99,
+    "wide_inputs_count": 0,
+    "raw_emoji_tofu_count": 0,
+    "clickable_non_semantic_count": 0,
+    "tablet_overflow_px": 0,
+    "landscape_overflow_px": 0,
+    "landscape_header_ratio_pct": 0,
+    "ui_alignment_leads_count": 0,
+    "blocking_defect_count": 32
+  },
+  "browser_launches": 1,
+  "audit_path": "shared-concurrent",
+  "diagnostics": {
+    "audit_path": "shared-concurrent",
+    "concurrent_ran": true,
+    "concurrent_desktop_retry": false,
+    "concurrent_mobile_retry": false,
+    "shared_launch_failed": false,
+    "nav_retries": 0,
+    "settle_retries": 0,
+    "mobile_overflow_px": 0,
+    "phone_bar": "scrolling_document"
+  }
+}
